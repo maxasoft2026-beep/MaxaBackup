@@ -364,7 +364,7 @@ Website¦Website
 CheckUpdates¦Naar updates zoeken
 UpdateChecking¦Zoeken…
 UpToDate¦U hebt de nieuwste versie ({0}).
-UpdateInstalling¦Er wordt een nieuwe versie geïnstalleerd. Dit venster sluit; open MaxaBackup over ongeveer een minuut opnieuw.
+UpdateInstalling¦Er wordt een nieuwe versie geïnstalleerd. Dit venster sluit en gaat over ongeveer een minuut vanzelf weer open.
 UpdateWaits¦Er staat een nieuwe versie klaar. Die wordt geïnstalleerd wanneer er geen back-up of herstel bezig is.
 UpdateFailed¦Het zoeken is niet gelukt. Probeer het later opnieuw.
 H1_T¦Wat MaxaBackup doet

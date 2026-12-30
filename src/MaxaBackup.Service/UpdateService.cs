@@ -37,6 +37,22 @@ public sealed class UpdateService : BackgroundService
         _updater.Apply(setup, version);
     }
 
+    /// <summary>The window that the quiet setup closed comes back by itself (0.8.1).</summary>
+    private void ReopenWindows()
+    {
+        foreach (var session in ReopenList.Take(AppPaths.DataDirectory, DateTime.UtcNow))
+        {
+            if (AppPaths.TestMode) { _logger.LogInformation("Test mode: no window in session {Session}", session); continue; }
+            try
+            {
+                SessionLauncher.StartForUser(session, Path.Combine(AppContext.BaseDirectory, "MaxaBackup.exe"), "--after-update");
+                _logger.LogInformation("The window is open again in session {Session}", session);
+            }
+            // The user logged off meanwhile, or is not an administrator: the backups do not depend on the window.
+            catch (Exception ex) { _logger.LogWarning("The window was not opened again in session {Session}: {Error}", session, ex.Message); }
+        }
+    }
+
     /// <summary>"Check for updates" in the window: does not wait for the window, but never stops a backup.</summary>
     public Task<string> CheckNowAsync(CancellationToken ct) => _updater.CheckAsync(() => _queue.Busy, Install, byHand: true, ct);
 
@@ -46,6 +62,7 @@ public sealed class UpdateService : BackgroundService
         {
             await Task.Delay(TimeSpan.FromSeconds(10), stoppingToken);
             _updater.MarkStarted();
+            ReopenWindows();
             if (AppPaths.TestMode) return;
             await Task.Delay(TimeSpan.FromMinutes(2), stoppingToken);
             while (true)

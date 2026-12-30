@@ -364,7 +364,7 @@ Website¦Webhely
 CheckUpdates¦Frissítések keresése
 UpdateChecking¦Keresés…
 UpToDate¦A legújabb verziót használja ({0}).
-UpdateInstalling¦Új verzió telepítése folyik. Ez az ablak bezárul; körülbelül egy perc múlva nyissa meg újra a MaxaBackup programot.
+UpdateInstalling¦Új verzió telepítése folyik. Ez az ablak bezárul, és körülbelül egy perc múlva magától újra megnyílik.
 UpdateWaits¦Az új verzió készen áll. Akkor települ, amikor nem fut mentés vagy visszaállítás.
 UpdateFailed¦A keresés nem sikerült. Próbálja meg később.
 H1_T¦Mit csinál a MaxaBackup

@@ -364,7 +364,7 @@ Website¦Web
 CheckUpdates¦Zkontrolovat aktualizace
 UpdateChecking¦Kontrola…
 UpToDate¦Máte nejnovější verzi ({0}).
-UpdateInstalling¦Instaluje se nová verze. Toto okno se zavře; otevřete MaxaBackup znovu asi za minutu.
+UpdateInstalling¦Instaluje se nová verze. Toto okno se zavře a asi za minutu se samo znovu otevře.
 UpdateWaits¦Nová verze je připravena. Nainstaluje se, až nepoběží žádná záloha ani obnovení.
 UpdateFailed¦Kontrola se nezdařila. Zkuste to později.
 H1_T¦Co MaxaBackup dělá

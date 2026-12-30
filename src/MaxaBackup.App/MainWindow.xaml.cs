@@ -27,6 +27,7 @@ public partial class MainWindow : Window
     private readonly DispatcherTimer _timer = new() { Interval = TimeSpan.FromSeconds(1) };
     private bool _languageSet;
     private bool _settingLanguage;
+    private readonly bool _afterUpdate = Environment.GetCommandLineArgs().Contains("--after-update");
 
     public MainWindow()
     {
@@ -41,6 +42,8 @@ public partial class MainWindow : Window
         ComputersList.ItemsSource = _computers;
         _timer.Tick += (_, _) => Tick();
         InputManager.Current.PreProcessInput += (_, e) => { if (e.StagingItem.Input is MouseEventArgs or KeyEventArgs) _lastInput = Environment.TickCount64; };
+        // Opened again by the service after an update (0.8.1): it does not take the keyboard from another program.
+        ShowActivated = !_afterUpdate;
         Loaded += async (_, _) =>
         {
             await LoadComputersAsync();
@@ -544,6 +547,8 @@ public partial class MainWindow : Window
         _settingLanguage = true;
         LanguageBox.SelectedIndex = Math.Max(0, LanguageBox.Items.Cast<ComboBoxItem>().ToList().FindIndex(i => (string)i.Tag == settings.Language));
         _settingLanguage = false;
+        // Only now the language of the program is known.
+        if (_afterUpdate) ShowMessage(Ui.F("UpdateDone", "MaxaBackup", VersionText.Text.TrimStart('v')));
     }
 
     private async void LanguageBox_SelectionChanged(object sender, SelectionChangedEventArgs e)

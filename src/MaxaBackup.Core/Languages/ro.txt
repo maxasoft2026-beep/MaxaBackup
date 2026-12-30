@@ -364,7 +364,7 @@ Website¦Site web
 CheckUpdates¦Caută actualizări
 UpdateChecking¦Se caută…
 UpToDate¦Aveți cea mai nouă versiune ({0}).
-UpdateInstalling¦Se instalează o versiune nouă. Această fereastră se închide; deschideți din nou MaxaBackup peste aproximativ un minut.
+UpdateInstalling¦Se instalează o versiune nouă. Această fereastră se închide și se redeschide singură peste aproximativ un minut.
 UpdateWaits¦O versiune nouă este pregătită. Se instalează când nu rulează nicio copiere sau restaurare.
 UpdateFailed¦Căutarea nu a reușit. Încercați mai târziu.
 H1_T¦Ce face MaxaBackup

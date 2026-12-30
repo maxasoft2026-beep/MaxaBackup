@@ -364,7 +364,7 @@ Website¦Situs web
 CheckUpdates¦Periksa pembaruan
 UpdateChecking¦Memeriksa…
 UpToDate¦Anda memiliki versi terbaru ({0}).
-UpdateInstalling¦Versi baru sedang diinstal. Jendela ini akan tertutup; buka lagi MaxaBackup sekitar satu menit kemudian.
+UpdateInstalling¦Versi baru sedang diinstal. Jendela ini akan tertutup dan terbuka lagi dengan sendirinya sekitar satu menit kemudian.
 UpdateWaits¦Versi baru sudah siap. Versi itu diinstal saat tidak ada pencadangan atau pemulihan yang berjalan.
 UpdateFailed¦Pemeriksaan tidak berhasil. Coba lagi nanti.
 H1_T¦Apa yang dilakukan MaxaBackup

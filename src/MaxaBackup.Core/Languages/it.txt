@@ -364,7 +364,7 @@ Website¦Sito web
 CheckUpdates¦Cerca aggiornamenti
 UpdateChecking¦Controllo…
 UpToDate¦Hai l’ultima versione ({0}).
-UpdateInstalling¦Installazione di una nuova versione. Questa finestra si chiude; riapri MaxaBackup tra circa un minuto.
+UpdateInstalling¦Installazione di una nuova versione. Questa finestra si chiude e si riapre da sola tra circa un minuto.
 UpdateWaits¦Una nuova versione è pronta. Verrà installata quando non sono in corso backup o ripristini.
 UpdateFailed¦Il controllo non è riuscito. Riprova più tardi.
 H1_T¦Cosa fa MaxaBackup

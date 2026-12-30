@@ -364,7 +364,7 @@ Website¦Webbplats
 CheckUpdates¦Sök efter uppdateringar
 UpdateChecking¦Söker…
 UpToDate¦Du har den senaste versionen ({0}).
-UpdateInstalling¦En ny version installeras. Det här fönstret stängs; öppna MaxaBackup igen om ungefär en minut.
+UpdateInstalling¦En ny version installeras. Det här fönstret stängs och öppnas igen av sig självt om ungefär en minut.
 UpdateWaits¦En ny version är klar. Den installeras när ingen säkerhetskopiering eller återställning pågår.
 UpdateFailed¦Sökningen lyckades inte. Försök igen senare.
 H1_T¦Vad MaxaBackup gör

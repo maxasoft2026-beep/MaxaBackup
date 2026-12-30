@@ -364,7 +364,7 @@ Website¦网站
 CheckUpdates¦检查更新
 UpdateChecking¦正在检查…
 UpToDate¦您使用的是最新版本（{0}）。
-UpdateInstalling¦正在安装新版本。此窗口将关闭；约一分钟后请重新打开 MaxaBackup。
+UpdateInstalling¦正在安装新版本。此窗口将关闭，约一分钟后会自动重新打开。
 UpdateWaits¦新版本已准备就绪。没有备份或恢复在运行时会进行安装。
 UpdateFailed¦检查未成功。请稍后再试。
 H1_T¦MaxaBackup 的作用

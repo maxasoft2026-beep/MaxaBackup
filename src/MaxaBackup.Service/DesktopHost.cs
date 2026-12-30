@@ -162,8 +162,8 @@ public sealed class DesktopHost
 }
 
 /// <summary>
-/// Starts a program as SYSTEM in the session that is on the screen (the console session), on its
-/// interactive desktop. Only a service running as SYSTEM can do this.
+/// Starts a program on the interactive desktop of a session: as SYSTEM in the one on the screen (the console
+/// session), or as the user who is logged on there. Only a service running as SYSTEM can do this.
 /// </summary>
 internal static class SessionLauncher
 {
@@ -200,6 +200,40 @@ internal static class SessionLauncher
         }
     }
 
+    /// <summary>
+    /// Starts our window as the user of the session, with the administrator rights that the same user gave it
+    /// before the update (0.8.1). A user without such rights gets an error from Windows and no window.
+    /// </summary>
+    public static void StartForUser(uint session, string exe, string arguments)
+    {
+        EnablePrivilege("SeTcbPrivilege");
+        EnablePrivilege("SeAssignPrimaryTokenPrivilege");
+        EnablePrivilege("SeIncreaseQuotaPrivilege");
+
+        IntPtr user = IntPtr.Zero, linked = IntPtr.Zero, token = IntPtr.Zero, environment = IntPtr.Zero;
+        try
+        {
+            if (!WTSQueryUserToken(session, out user)) throw new Win32Exception();
+            // With UAC the logon token of an administrator is the limited half of a pair; the full half is linked to it.
+            if (!GetTokenInformation(user, 18 /* TokenElevationType */, out int type, sizeof(int), out _)) throw new Win32Exception();
+            if (type == 3 /* limited */ && !GetTokenInformation(user, 19 /* TokenLinkedToken */, out linked, IntPtr.Size, out _)) throw new Win32Exception();
+            if (!DuplicateTokenEx(linked != IntPtr.Zero ? linked : user, TOKEN_ALL_ACCESS, IntPtr.Zero, 2, 1, out token)) throw new Win32Exception();
+            if (!CreateEnvironmentBlock(out environment, token, false)) throw new Win32Exception();
+
+            var si = new STARTUPINFO { cb = Marshal.SizeOf<STARTUPINFO>(), lpDesktop = @"winsta0\default" };
+            if (!CreateProcessAsUser(token, exe, new StringBuilder($"\"{exe}\" {arguments}"), IntPtr.Zero, IntPtr.Zero, false,
+                    CREATE_UNICODE_ENVIRONMENT, environment, Path.GetDirectoryName(exe), ref si, out var pi))
+                throw new Win32Exception();
+            CloseHandle(pi.hThread);
+            CloseHandle(pi.hProcess);
+        }
+        finally
+        {
+            if (environment != IntPtr.Zero) DestroyEnvironmentBlock(environment);
+            foreach (var h in new[] { token, linked, user }) if (h != IntPtr.Zero) CloseHandle(h);
+        }
+    }
+
     private static void EnablePrivilege(string name)
     {
         if (!OpenProcessToken(Process.GetCurrentProcess().Handle, TOKEN_ADJUST_PRIVILEGES | TOKEN_QUERY, out var token)) return;
@@ -216,7 +250,7 @@ internal static class SessionLauncher
     }
 
     private const uint TOKEN_ALL_ACCESS = 0xF01FF, TOKEN_ADJUST_PRIVILEGES = 0x20, TOKEN_QUERY = 0x8;
-    private const uint SE_PRIVILEGE_ENABLED = 0x2, CREATE_NO_WINDOW = 0x08000000;
+    private const uint SE_PRIVILEGE_ENABLED = 0x2, CREATE_NO_WINDOW = 0x08000000, CREATE_UNICODE_ENVIRONMENT = 0x400;
 
     [StructLayout(LayoutKind.Sequential)]
     private struct LUID { public uint Low; public int High; }
@@ -238,6 +272,13 @@ internal static class SessionLauncher
     private struct PROCESS_INFORMATION { public IntPtr hProcess, hThread; public int dwProcessId, dwThreadId; }
 
     [DllImport("kernel32.dll")] private static extern uint WTSGetActiveConsoleSessionId();
+    [DllImport("wtsapi32.dll", SetLastError = true)] private static extern bool WTSQueryUserToken(uint session, out IntPtr token);
+    [DllImport("advapi32.dll", SetLastError = true)]
+    private static extern bool GetTokenInformation(IntPtr token, int infoClass, out int info, int length, out int needed);
+    [DllImport("advapi32.dll", SetLastError = true)]
+    private static extern bool GetTokenInformation(IntPtr token, int infoClass, out IntPtr info, int length, out int needed);
+    [DllImport("userenv.dll", SetLastError = true)] private static extern bool CreateEnvironmentBlock(out IntPtr environment, IntPtr token, bool inherit);
+    [DllImport("userenv.dll")] private static extern bool DestroyEnvironmentBlock(IntPtr environment);
     [DllImport("kernel32.dll", SetLastError = true)] private static extern bool CloseHandle(IntPtr h);
     [DllImport("advapi32.dll", SetLastError = true)] private static extern bool OpenProcessToken(IntPtr process, uint access, out IntPtr token);
     [DllImport("advapi32.dll", SetLastError = true)]

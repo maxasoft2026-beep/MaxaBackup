@@ -364,7 +364,7 @@ Website¦Site
 CheckUpdates¦Verificar atualizações
 UpdateChecking¦Verificando…
 UpToDate¦Você tem a versão mais recente ({0}).
-UpdateInstalling¦Uma nova versão está sendo instalada. Esta janela será fechada; abra o MaxaBackup de novo em cerca de um minuto.
+UpdateInstalling¦Uma nova versão está sendo instalada. Esta janela será fechada e abrirá de novo sozinha em cerca de um minuto.
 UpdateWaits¦Uma nova versão está pronta. Ela é instalada quando não houver backup nem restauração em andamento.
 UpdateFailed¦A verificação não deu certo. Tente mais tarde.
 H1_T¦O que o MaxaBackup faz

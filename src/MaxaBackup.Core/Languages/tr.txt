@@ -364,7 +364,7 @@ Website¦Web sitesi
 CheckUpdates¦Güncellemeleri denetle
 UpdateChecking¦Denetleniyor…
 UpToDate¦En yeni sürümü kullanıyorsunuz ({0}).
-UpdateInstalling¦Yeni bir sürüm kuruluyor. Bu pencere kapanır; yaklaşık bir dakika sonra MaxaBackup’ı yeniden açın.
+UpdateInstalling¦Yeni bir sürüm kuruluyor. Bu pencere kapanır ve yaklaşık bir dakika sonra kendiliğinden yeniden açılır.
 UpdateWaits¦Yeni bir sürüm hazır. Yedekleme veya geri yükleme çalışmadığında kurulur.
 UpdateFailed¦Denetim başarılı olmadı. Daha sonra yeniden deneyin.
 H1_T¦MaxaBackup ne yapar

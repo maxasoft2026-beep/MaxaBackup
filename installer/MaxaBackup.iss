@@ -220,6 +220,33 @@ end;
 var
   ServiceStoppedBySetup: Boolean;
 
+// The quiet setup closes the window: the sessions where it was open are written down, and the new service
+// opens it there again (0.8.1). Nothing is written when no window was open, so going back keeps the list.
+procedure RememberWindows;
+var
+  Wmi, List, P: Variant;
+  I: Integer;
+  Sessions, Dir: String;
+begin
+  Sessions := '';
+  try
+    Wmi := CreateOleObject('WbemScripting.SWbemLocator');
+    Wmi := Wmi.ConnectServer('.', 'root\cimv2');
+    List := Wmi.ExecQuery('SELECT * FROM Win32_Process WHERE Name = ''MaxaBackup.exe''');
+    for I := 0 to List.Count - 1 do begin
+      P := List.ItemIndex(I);
+      if not VarIsNull(P.ExecutablePath) then
+        if CompareText(P.ExecutablePath, ExpandConstant('{app}\MaxaBackup.exe')) = 0 then
+          Sessions := Sessions + IntToStr(P.SessionId) + #13#10;
+    end;
+  except
+    Log('RememberWindows: ' + GetExceptionMessage);
+  end;
+  Dir := ExpandConstant('{commonappdata}\MaxaBackup');
+  if (Sessions <> '') and DirExists(Dir) then
+    SaveStringToFile(Dir + '\reopen-window.txt', Sessions, False);
+end;
+
 // Before files are copied: stop the service (an upgrade must replace its files).
 // A silent update (sent by another computer, run by the service in session 0) cannot close a MaxaBackup
 // window open in a user's session (Restart Manager: "Session Mismatch"), and that window holds the files.
@@ -238,6 +265,7 @@ begin
   Exec(ExpandConstant('{sys}\taskkill.exe'), '/F /IM MaxaBackup.Desktop.exe', '', SW_HIDE, ewWaitUntilTerminated, Code);
   if WizardSilent then
   begin
+    RememberWindows;
     Exec(ExpandConstant('{sys}\taskkill.exe'), '/F /IM MaxaBackup.exe', '', SW_HIDE, ewWaitUntilTerminated, Code);
     Sleep(1000);
   end;
