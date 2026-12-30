@@ -1,0 +1,557 @@
+# key¦text. \n is a new line (not after another \, as in \\nas), {0} is a value. The same keys in the same order in every language.
+# window
+NewTask¦Nowe zadanie
+TaskName¦Nazwa zadania
+Enabled¦Włączone
+Save¦Zapisz ustawienia
+TabFolders¦Foldery
+TabRestore¦Przywracanie
+TabHistory¦Historia
+Sources¦Foldery do kopii zapasowej
+AddFolder¦Dodaj folder…
+Remove¦Usuń
+Exclusions¦Wykluczenia
+UseDefaults¦Pomijaj pliki tymczasowe (pliki tymczasowe Office, Thumbs.db, Temp, node_modules, bin, obj …)
+Patterns¦Własne reguły, po jednej w wierszu (np. *.iso, Archiwum 2015/, Projekty/*/bin/)
+MaxSize¦Pomijaj pliki większe niż (MB, puste = bez limitu)
+Targets¦Miejsca docelowe: gdzie i jak zadanie jest kopiowane. Jedno zadanie może mieć kilka miejsc docelowych z różnymi metodami.
+AddTarget¦Dodaj miejsce docelowe
+VerifyNow¦Sprawdź kopie teraz
+ColName¦Nazwa
+ColPlace¦Miejsce
+ColPath¦Folder
+ColMethod¦Metoda
+ColVersions¦Wersje
+ColSchedule¦Harmonogram
+TargetName¦Nazwa miejsca docelowego
+Folder¦Folder na kopie
+Browse¦Przeglądaj…
+Method¦Metoda
+DeletedDays¦Przechowuj usunięte pliki (dni)
+FullEvery¦Nowe pełne archiwum co (dni)
+Compression¦Kompresja 0–9
+ArchivePassword¦Hasło archiwum (opcjonalnie)
+NasUser¦Użytkownik NAS
+NasPassword¦Hasło NAS
+PasswordSaved¦(zapisane – wpisz, aby zmienić)
+Serial¦Numer seryjny dysku
+DetectSerial¦Odczytaj z dysku folderu
+Every¦Co (minuty)
+At¦O (HH:mm)
+Days¦Dni
+Snapshot¦Kopiuj otwarte pliki (migawka Windows)
+RestorePoints¦Punkty przywracania
+RestoreTo¦Przywróć do folderu…
+RestoreFilter¦Tylko ścieżki zaczynające się od (opcjonalnie, np. Księgowość/2026/)
+RestoreHelp¦Pliki są przywracane do wybranego folderu, nigdy na miejsce oryginałów.
+Refresh¦Odśwież
+ColTime¦Czas
+ColTask¦Zadanie
+ColTarget¦Miejsce docelowe
+ColOperation¦Operacja
+ColResult¦Wynik
+ColCopied¦Skopiowano
+Language¦Język
+VerifyEvery¦Sprawdzaj stare kopie co (dni)
+RestoreTestEvery¦Test przywracania co (dni)
+SevenZip¦7-Zip (puste = dołączony)
+ServiceOk¦Usługa: działa
+ServiceDown¦Usługa: nie działa – zaplanowane kopie nie są wykonywane
+Saved¦Ustawienia zapisane.
+SavedNoService¦Ustawienia zapisano w pliku; usługa nie działa.
+Queued¦Uruchomiono. Wynik znajdziesz w Historii.
+SelectTarget¦Najpierw wybierz miejsce docelowe.
+ConfirmDelete¦Usunąć to zadanie? Wykonane już kopie nie zostaną usunięte.
+NewTaskName¦Nowe zadanie
+RestoreDone¦Przywracanie zakończone
+EditTarget¦Zmień…
+TargetsHint¦Kliknij dwukrotnie wiersz, aby go zmienić.
+NoTargets¦Nie ma jeszcze miejsc docelowych. Naciśnij „Dodaj miejsce docelowe” i wybierz, gdzie, jak i kiedy zadanie jest kopiowane.
+StepWhere¦1. Gdzie
+StepHow¦2. Jak
+StepWhen¦3. Kiedy
+Back¦‹ Wstecz
+Next¦Dalej ›
+OkTarget¦OK
+Cancel¦Anuluj
+WhereTitle¦Gdzie mają trafiać kopie?
+KindLocalHint¦Inny dysk lub partycja tego komputera, np. D:\Backup.
+KindExternalHint¦Dysk USB; rozpoznawany po numerze seryjnym, a nie po literze. Między kopiami można go odłączyć.
+KindNasHint¦Folder sieciowy \\serwer\folder z własnym użytkownikiem; nie jest mapowany jako litera dysku.
+KindGoogleHint¦Folder programu Google Drive na komputer, np. G:\Mój dysk\Backup.
+HowTitle¦Jak kopiować?
+MirrorHint¦Pliki takie, jakie są; można je otworzyć w Eksploratorze. Zmienione i usunięte pliki są przechowywane jako wersje.
+FullHint¦Za każdym razem całe nowe archiwum. Proste, ale zajmuje najwięcej miejsca.
+IncrHint¦Pełne archiwum, a potem tylko zmiany od ostatniej kopii. Najmniejsze; przywracanie wymaga pełnego i wszystkich następnych.
+DiffHint¦Pełne archiwum, a potem zmiany od ostatniego pełnego. Przywracanie wymaga pełnego i ostatniego.
+VersionsMirror¦Ile starych wersji pliku przechowywać
+VersionsArchive¦Ile pełnych serii archiwów przechowywać
+WhenTitle¦Kiedy uruchamiać?
+DriveScheduleHint¦„Po podłączeniu dysku” jest przeznaczone dla dysku zewnętrznego.
+TargetNameHint¦Opcjonalnie; puste = metoda i folder.
+ErrNoFolder¦Wybierz folder na kopie.
+ErrNasPath¦Folder sieciowy zaczyna się od \\, np. \\nas\backup.
+ErrFullPath¦Podaj pełną ścieżkę, np. D:\Backup.
+ErrVersions¦Wersje: liczba od 1 do 1000.
+ErrDays¦Dni: liczba całkowita.
+ErrCompression¦Kompresja: liczba od 0 do 9.
+ErrInterval¦Minuty: liczba całkowita.
+ErrTime¦Godzina w formacie HH:mm, np. 02:00.
+ErrDaysOfWeek¦Wybierz co najmniej jeden dzień.
+RestoreTarget¦Miejsce docelowe
+NoPoints¦To miejsce docelowe nie ma jeszcze punktów przywracania – najpierw wykonaj kopię.
+SaveFailed¦Nie udało się zapisać ustawień: usługa nie działa, a okno nie ma prawa zapisu do pliku (uruchom MaxaBackup jako administrator).
+SelectPoint¦Wybierz punkt przywracania.
+ThisComputer¦Ten komputer
+AddComputer¦Dodaj komputer…
+RemoveComputer¦Usuń
+RemoteManagement¦Zdalne zarządzanie…
+ConfirmRemoveComputer¦Usunąć ten komputer z listy? Aby znów nim zarządzać, trzeba go ponownie sparować.
+RemoteDown¦Brak połączenia z {0}
+UpdateTo¦Zaktualizuj do v{0}
+ConfirmUpdate¦Zaktualizować MaxaBackup na {0} z v{1} do v{2}?\n\nInstalator jest podpisany przez Maxa Soft i przed uruchomieniem zostanie tam sprawdzony. Usługa na {0} uruchomi się ponownie (około minuty); ustawienia i kopie pozostaną.
+UpdateSending¦Wysyłanie aktualizacji do {0}…
+UpdateStarted¦{0} instaluje v{1}. Połączenie wróci za około minutę.
+UpdateDone¦{0} zaktualizowano do v{1}.
+RemoteOk¦Połączono z {0}
+RemoteTitle¦Zdalne zarządzanie
+RemoteIntro¦Inne komputery z MaxaBackup mogą zarządzać kopiami tego komputera: zadaniami, miejscami docelowymi, historią i przywracaniem. Tylko sparowane komputery, tylko z sieci lokalnej lub VPN, przez szyfrowane połączenie.
+RemoteEnable¦Zezwalaj na zarządzanie z innych komputerów
+Port¦Port
+ApplyPort¦Zmień port
+RemoteListening¦Oczekiwanie na połączenia. Adres tego komputera: {0}, port {1}.
+RemoteOff¦Wyłączone – żaden inny komputer nie może się połączyć.
+RemoteStarting¦Uruchamianie…
+Fingerprint¦Odcisk klucza tego komputera: {0}
+Pairing¦Paruj komputer
+PairingHelp¦Naciśnij „Pokaż kod parowania” (włącza to też zdalne zarządzanie) i wpisz kod na drugim komputerze w „Dodaj komputer…”. Kod działa jeden raz, przez 3 dni, także po ponownym uruchomieniu; „Zakończ parowanie” go unieważnia.
+ShowCode¦Pokaż kod parowania
+CloseCode¦Zakończ parowanie
+CodeValidUntil¦Ważny do {0}
+PairedWith¦Sparowano z {0}.
+PairedComputers¦Komputery, które mogą zarządzać tym
+ColPaired¦Sparowano
+ColLastSeen¦Ostatnie połączenie
+Close¦Zamknij
+ErrPort¦Port: liczba od 1024 do 65535.
+AddComputerTitle¦Dodaj komputer do zarządzania
+AddComputerHelp¦Na drugim komputerze otwórz MaxaBackup → „Zdalne zarządzanie…”, włącz je i naciśnij „Pokaż kod parowania”. Potem wpisz tutaj jego adres i kod.
+Address¦Adres (IP lub nazwa komputera)
+PairingCode¦Kod parowania
+ComputerName¦Nazwa na liście (opcjonalnie)
+Pair¦Paruj
+Pairing…¦Łączenie…
+ErrAddress¦Wpisz adres komputera.
+ErrCode¦Kod ma 12 liter i cyfr, np. ABCD-EFGH-JKLM.
+ChooseFolderOn¦Wybierz folder na {0}
+Up¦W górę
+Go¦Przejdź
+Choose¦Wybierz
+NewFolder¦Nowy folder…
+NewFolderTitle¦Nowy folder
+NewFolderIn¦Folder zostanie utworzony w {0}
+NewFolderDefault¦Kopia zapasowa
+Create¦Utwórz
+ErrFolderName¦Tej nazwy nie można użyć dla folderu (niedozwolone: \ / : * ? " < > |, spacja lub kropka na końcu).
+Op.Backup¦Kopia zapasowa
+Op.Verify¦Sprawdzenie kopii
+Op.RestoreTest¦Test przywracania
+Phase.Starting¦Uruchamianie…
+Phase.Scanning¦Szukanie plików w folderach
+Phase.Copying¦Kopiowanie nowych i zmienionych plików (każda kopia jest odczytywana i porównywana)
+Phase.Cleaning¦Przenoszenie usuniętych plików i kasowanie starych wersji
+Phase.Reading¦Odczytywanie plików do archiwum
+Phase.Archiving¦7-Zip pakuje archiwum
+Phase.Testing¦7-Zip testuje nowe archiwum
+Phase.Checking¦Porównywanie archiwum z plikami
+Phase.Verifying¦Sprawdzanie istniejących kopii
+Phase.RestoreTest¦Przywracanie kilku plików do folderu tymczasowego i porównywanie
+ProgressFound¦znaleziono plików: {0}, {1}
+ProgressFiles¦plik {0} z {1}
+ProgressBytes¦{0} z {1}
+ProgressElapsed¦trwa od {0}
+ProgressNothing¦nic do skopiowania
+RemoteDesktop¦Pulpit zdalny
+DesktopTitle¦Pulpit zdalny – {0}
+DesktopConnecting¦Łączenie z {0}…
+DesktopEnded¦Sesja pulpitu zdalnego została zakończona.
+DesktopTooOld¦{0} ma starszy MaxaBackup bez pulpitu zdalnego. Najpierw go zaktualizuj („Zaktualizuj do v…” na ekranie startowym).
+Disconnect¦Rozłącz
+Connecting¦Łączenie…
+WaitingCount¦oczekuje: {0}
+TaskOff¦(wyłączone)
+NoFolders¦brak folderów
+NoTargetsShort¦brak miejsca docelowego
+Never¦nigdy
+Today¦dzisiaj {0}
+Tomorrow¦jutro {0}
+Yesterday¦wczoraj {0}
+Sched.Manual¦ręcznie
+Sched.Interval¦co {0} min
+Sched.Daily¦codziennie {0}
+Sched.Weekly¦{0} {1}
+Sched.OnDriveConnected¦po podłączeniu dysku
+Method.Mirror¦Kopia
+Method.FullArchive¦7z pełne
+Method.IncrementalArchive¦7z przyrostowe
+Method.DifferentialArchive¦7z różnicowe
+ColWhat¦Co
+ColWhere¦Gdzie
+ColWhen¦Kiedy
+ColLast¦Ostatnia kopia
+ColNext¦Następna
+ColNow¦Teraz
+Run¦Uruchom
+NoTasksHere¦Na tym komputerze nie ma jeszcze zadań. Naciśnij „Nowe zadanie”.
+TasksHint¦Kliknij zadanie, aby zobaczyć jego dysk. „Edytuj” otwiera zadanie.
+GeneralSettings¦Ustawienia ogólne…
+GeneralTitle¦Ustawienia ogólne: {0}
+GeneralIntro¦Dotyczą wszystkich zadań tego komputera. Zadanie może mieć własne sprawdzanie (karta „Sprawdzanie” zadania).
+SaveTask¦Zapisz
+RunTaskNow¦Uruchom zadanie teraz
+DeleteTaskBtn¦Usuń zadanie
+RunTargetNow¦Uruchom to miejsce docelowe teraz
+TabTargetsSchedule¦Miejsca docelowe i harmonogram
+TabChecks¦Sprawdzanie
+ChecksIntro¦Jak często usługa sprawdza kopie tego zadania: odczytuje stare kopie i je porównuje oraz przywraca kilka plików do folderu tymczasowego.
+ChecksZero¦0 = nigdy.
+UseComputerDefault¦Jak w ustawieniach ogólnych (dni: {0})
+ConfirmSaveChanges¦Zadanie ma niezapisane zmiany. Zapisać je?
+ErrTaskName¦Nadaj zadaniu nazwę.
+ErrChecksDays¦Dni muszą być liczbą całkowitą od 0 do 3650.
+TaskOn¦na {0}
+QueuedTask¦Zadanie czeka w kolejce. Postęp widać na ekranie startowym.
+NeedSaveTask¦Naciśnij „Zapisz”, aby zachować zmianę.
+Restoring¦Przywracanie… może to chwilę potrwać.
+DestinationKind.LocalFolder¦Dysk tego komputera
+DestinationKind.ExternalDrive¦Dysk zewnętrzny
+DestinationKind.NetworkShare¦Folder sieciowy (NAS)
+DestinationKind.GoogleDrive¦Google Drive
+BackupMethod.Mirror¦Kopia plików (z wersjami)
+BackupMethod.FullArchive¦7-Zip: za każdym razem pełne archiwum
+BackupMethod.IncrementalArchive¦7-Zip: przyrostowe
+BackupMethod.DifferentialArchive¦7-Zip: różnicowe
+ScheduleKind.Manual¦Tylko ręcznie
+ScheduleKind.Interval¦Co N minut
+ScheduleKind.Daily¦Codziennie
+ScheduleKind.Weekly¦Wybrane dni tygodnia
+ScheduleKind.OnDriveConnected¦Po podłączeniu dysku
+RunStatus.Success¦✔ Powodzenie
+RunStatus.Warning¦⚠ Ostrzeżenie
+RunStatus.Error¦✖ Błąd
+RunStatus.Skipped¦– Pominięto
+DiskLine¦{0}: {1}, wolne {2} (zajęte {3:0} %)
+DiskFits¦Foldery zadania mają około {0}: wolnego miejsca wystarczy na mniej więcej {1} pełnych kopii.
+DiskUnknown¦Rozmiar tego dysku nie jest teraz znany (niedostępny).
+DiskType.Fixed¦dysk
+DiskType.Removable¦dysk wymienny
+DiskType.Network¦sieć
+DiskType.CDRom¦CD/DVD
+DiskType.Ram¦dysk RAM
+FolderOnThisDisk¦Ten folder jest na {0}
+WizardTitle¦Nowe zadanie na {0}
+WizStepName¦1. Nazwa
+WizStepFolders¦2. Foldery
+WizStepTargets¦3. Dokąd
+WizStepChecks¦4. Sprawdzanie
+WizStepSummary¦5. Podsumowanie
+WizNameTitle¦Co będzie przechowywać to zadanie?
+WizNameHint¦Krótka nazwa, np. „Księgowość”. Kopie są przechowywane w folderze o tej samej nazwie.
+WizFoldersTitle¦Które foldery kopiować?
+WizFoldersHint¦Dodaj co najmniej jeden folder komputera {0}. Zachowywane jest wszystko, co zawiera, oprócz plików tymczasowych i zbędnych.
+RemoveFolder¦Usuń
+Measuring¦Mierzenie folderów…
+Measured¦plików: {0}, {1}
+MeasuredIncomplete¦co najmniej {0} plików, {1} – jest ich więcej, liczenie wszystkich trwało zbyt długo
+MeasureOld¦Rozmiar pojawi się, gdy {0} będzie mieć MaxaBackup 0.4 lub nowszy.
+WizTargetsTitle¦Gdzie, jak i kiedy wykonywać kopie?
+WizTargetsHint¦Dodaj co najmniej jedno miejsce docelowe: miejsce, metodę i harmonogram. Później możesz dodać kolejne w oknie zadania.
+WizChecksTitle¦Sprawdzanie kopii
+WizChecksHint¦Każda nowa kopia jest zawsze sprawdzana zaraz po wykonaniu. Tutaj: jak często ponownie odczytywać starsze kopie i przywracać kilka plików na próbę.
+WizSummaryTitle¦Sprawdź i zapisz
+SumName¦Zadanie
+SumFolders¦Foldery
+SumTargets¦Miejsca docelowe
+SumChecks¦Sprawdzanie
+SumChecksValue¦starsze kopie co (dni): {0}, test przywracania co (dni): {1}
+SaveAndRun¦Zapisz i uruchom teraz
+ErrNoSources¦Dodaj co najmniej jeden folder.
+ErrNoTargets¦Dodaj co najmniej jedno miejsce docelowe.
+EditTargetShort¦Zmień…
+RemoveTargetShort¦Usuń
+Statistics¦Statystyka
+StatsTitle¦Statystyka – {0}
+StOld¦To uruchomienie wykonał starszy MaxaBackup (sprzed 0.4): znane są tylko podstawowe liczby.
+StWhen¦Kiedy
+StDuration¦Czas trwania
+StTrigger¦Uruchomiono
+StResult¦Wynik
+StSource¦Foldery zadania
+StSourceValue¦plików: {0}, {1}
+StFiles¦Pliki w tym uruchomieniu
+StFilesValue¦skopiowane: {0} · bez zmian: {1} · usunięte: {2} · pominięte: {3}
+StArchive¦Plik archiwum
+StCompressionValue¦{0} → {1} ({2:0} % oryginału)
+StSpeed¦Szybkość
+StSpeedValue¦{0} na sekundę · plików na sekundę: {1}
+StPhases¦Kroki
+StCpu¦Procesor
+StCpuValue¦MaxaBackup + 7-Zip: średnio {0:0.#} %, najwięcej {1:0.#} % komputera (rdzenie: {2}, {3:0.#} s czasu procesora)\nCały komputer: średnio {4:0.#} %, najwięcej {5:0.#} %
+StMemory¦Pamięć
+StMemoryValue¦MaxaBackup + 7-Zip: do {0}\nCały komputer: zajęte do {1} % z {2}
+StIo¦Odczyt / zapis
+StDest¦Dysk docelowy
+StDestValue¦wolne przed {0}, po {1} (z {2})
+StDestFits¦wystarczy na mniej więcej {0} kolejnych archiwów tej wielkości
+StLargestFiles¦Największe pliki
+StLargestFolders¦Największe foldery
+StHistory¦Wcześniejsze uruchomienia tego miejsca docelowego
+StHistoryHint¦Nagły skok czasu lub rozmiaru może oznaczać problem – albo wirusa szyfrującego pliki.
+StColWhen¦Kiedy
+StColTime¦Czas
+StColSize¦Rozmiar
+StColFiles¦Pliki
+StSchedule¦według harmonogramu
+StDiskConnected¦po podłączeniu dysku
+StByHand¦ręcznie
+StByHandFrom¦ręcznie z {0}
+StPeriodic¦okresowe sprawdzenie
+StNoRun¦Najpierw wybierz uruchomienie z listy.
+PhaseShort.Starting¦Start
+PhaseShort.Scanning¦Szukanie plików
+PhaseShort.Copying¦Kopiowanie
+PhaseShort.Cleaning¦Porządkowanie
+PhaseShort.Reading¦Odczyt plików
+PhaseShort.Archiving¦Pakowanie 7-Zip
+PhaseShort.Testing¦Test 7-Zip
+PhaseShort.Checking¦Porównywanie
+PhaseShort.Verifying¦Sprawdzanie kopii
+PhaseShort.RestoreTest¦Test przywracania
+Edit¦Edytuj
+Pause¦Wstrzymaj
+Resume¦Wznów
+Paused¦wstrzymane
+PausedSince¦Wstrzymane od {0}. Pozostałe zadania tego komputera czekają, aż naciśniesz „Wznów”.
+PauseDone¦{0}: wstrzymane
+ResumeDone¦{0}: trwa dalej
+NeedsUpdate¦{0} ma starszy MaxaBackup, który tego nie potrafi. Najpierw go zaktualizuj.
+LeftWhole¦zostało około {0} (do {1})
+LeftStep¦ten krok: zostało około {0}; cały czas będzie znany po pierwszym pełnym uruchomieniu
+LeftSoon¦kończenie…
+LeftUnknown¦pozostały czas: obliczanie…
+LeftShort¦zostało {0}
+GaugeCpu¦Procesor
+GaugeMemory¦Pamięć
+MemoryOf¦{0} z {1}
+LoadOld¦znane po aktualizacji tamtego komputera
+SelectTaskHint¦Kliknij zadanie powyżej, aby zobaczyć, jak zapełniony jest dysk z jego kopiami.
+DiskFreeOf¦wolne {0} z {1}
+DiskAsOf¦stan na {0}
+DiskUnknownShort¦teraz niedostępny
+DiskMeasuring¦mierzenie…
+ProblemsTitle¦Problemy w ostatnich uruchomieniach
+ProblemsNone¦Brak błędów w ostatnich uruchomieniach.
+ProblemSkipped¦Pominięte pliki: {0}
+ProblemMore¦… i jeszcze {0} (karta „Historia” zadania)
+NoHistoryYet¦To zadanie nie wykonało jeszcze kopii.
+# help, and the window since 0.6.0
+Help¦Pomoc
+Donate¦Wesprzyj
+DonateText¦MaxaBackup jest bezpłatny. Jeśli Ci się przydaje, możesz go wesprzeć na jego stronie.
+About¦O programie
+AboutText¦MaxaBackup {0} · Maxa Soft. Zawiera 7-Zip (Igor Pavlov, GNU LGPL).
+Website¦Strona internetowa
+CheckUpdates¦Sprawdź aktualizacje
+UpdateChecking¦Sprawdzanie…
+UpToDate¦Masz najnowszą wersję ({0}).
+UpdateInstalling¦Trwa instalacja nowej wersji. To okno się zamknie; otwórz MaxaBackup ponownie za około minutę.
+UpdateWaits¦Nowa wersja jest gotowa. Zostanie zainstalowana, gdy nie będzie trwać żadna kopia ani przywracanie.
+UpdateFailed¦Sprawdzenie nie powiodło się. Spróbuj później.
+H1_T¦Co robi MaxaBackup
+H1_B¦MaxaBackup przechowuje kopie Twoich folderów na innym dysku, dysku USB, w folderze sieciowym (NAS) lub w folderze Google Drive. Działa według harmonogramu, także gdy nikt nie jest zalogowany, ponieważ pracę wykonuje usługa Windows. Okno tylko pokazuje i ustawia; możesz je zamknąć.\nKażda nowa kopia jest odczytywana i porównywana z oryginałem.
+H2_T¦Pierwsze zadanie
+H2_B¦Naciśnij „Nowe zadanie” i przejdź pięć kroków: nazwa, foldery, dokąd trafią kopie, sprawdzanie i podsumowanie. „Zapisz i uruchom teraz” od razu wykonuje pierwszą kopię.\nAby później zmienić zadanie, naciśnij „Edytuj” lub kliknij je dwukrotnie. Usunięcie zadania nie usuwa jego kopii.
+H3_T¦Dokąd trafiają kopie
+H3_B¦Jedno zadanie może mieć kilka miejsc docelowych, na przykład drugi dysk i NAS.\nDysk tego komputera: chroni przed pomyłkami, ale nie wtedy, gdy zepsuje się ten sam dysk.\nDysk zewnętrzny: rozpoznawany po numerze seryjnym, więc jego litera może się zmieniać.\nFolder sieciowy (NAS): z własną nazwą użytkownika i bez litery dysku, dzięki czemu nie widzi go wirus szukający dysków. Nazwy zbyt długie dla NAS są tam skracane; przywracanie oddaje pełne nazwy.\nGoogle Drive: folder programu Google Drive na tym komputerze.\nPendrive: tylko jako dodatkowa kopia, nigdy jako jedyna; może się zepsuć bez ostrzeżenia.\nPo skopiowaniu na dysk zewnętrzny odłącz go i trzymaj w innym miejscu: wtedy nie dosięgnie go wirus ani pożar.
+H4_T¦Jak kopiuje
+H4_B¦Kopia plików: pliki takie, jakie są, można je otworzyć w Eksploratorze. Zmienione i usunięte pliki są przechowywane jako starsze wersje.\n7-Zip pełne: za każdym razem całe nowe archiwum.\n7-Zip przyrostowe: pełne archiwum, a potem tylko to, co zmieniło się od ostatniej kopii. Najmniejsze.\n7-Zip różnicowe: pełne archiwum, a potem wszystko, co zmieniło się od tego pełnego. Przywracanie wymaga tylko dwóch plików.\nWiększa kompresja zabiera więcej czasu i pamięci. Dla zdjęć, filmów i plików PDF wystarczy 1. Archiwum może mieć hasło; bez niego nikt, nawet my, go nie otworzy.\nPliki otwarte w innym programie są odczytywane z migawki, którą Windows tworzy na czas kopii. Działa to dla dysków wewnętrznych i zewnętrznych z NTFS lub ReFS; w innych miejscach pliki są czytane bezpośrednio. Opcja jest w ustawieniach miejsca docelowego.
+H5_T¦Harmonogram i wykluczenia
+H5_B¦Każde miejsce docelowe ma własny harmonogram: ręcznie, co N minut, codziennie, w wybrane dni lub po podłączeniu dysku zewnętrznego. Uruchomienie pominięte, bo komputer był wyłączony, rusza po jego włączeniu.\nZadania wykonywane są jedno po drugim. Pliki tymczasowe są pomijane; na karcie „Foldery” możesz dodać własne reguły i limit rozmiaru.
+H6_T¦Ekran startowy
+H6_B¦Każdy komputer jest pokazany ze swoimi zadaniami. „Uruchom” startuje zadanie od razu. „Wstrzymaj” zatrzymuje je na jakiś czas, a „Wznów” kontynuuje od tego samego miejsca; w tym czasie pozostałe zadania tego komputera czekają. Podczas pracy widać krok, procent i pozostały czas.\nWskaźniki na dole pokazują procesor i pamięć. Kliknij zadanie, aby zobaczyć, jak zapełniony jest dysk z jego kopiami i co poszło źle w ostatnich uruchomieniach; ten tekst można skopiować.\nPod nimi są dyski komputera. Nowy pojawia się sam. Dysk wewnętrzny lub miejsce sieciowe, którego brakuje, pozostaje na czerwono, dopóki nie wróci albo nie usuniesz go z listy przyciskiem ✕. Dyski zewnętrzne i pendrive’y są widoczne tylko wtedy, gdy są podłączone.
+H7_T¦Sprawdzanie
+H7_B¦Kopia, której nie da się odczytać, jest gorsza niż żadna, bo na nią liczysz. Dlatego oprócz sprawdzania każdej nowej kopii MaxaBackup co pewien czas ponownie odczytuje stare kopie i na próbę przywraca kilka plików. Jak często, ustawia się dla wszystkich zadań w „Ustawienia ogólne…” albo dla jednego zadania na karcie „Sprawdzanie”.
+H8_T¦Przywracanie plików
+H8_B¦Otwórz zadanie, kartę „Przywracanie”, wybierz miejsce docelowe i moment, a potem naciśnij „Przywróć do folderu…”. Pliki trafią do wybranego folderu, nigdy na miejsce oryginałów. Aby przywrócić tylko część, wpisz początek ścieżki.\nBez MaxaBackup: kopię plików otworzysz w Eksploratorze (folder „current”), a archiwum programem 7-Zip.
+H9_T¦Historia i statystyka
+H9_B¦Karta „Historia” zadania zawiera każde uruchomienie z komunikatami. „Statystyka” pokazuje czas każdego kroku, rozmiar i szybkość, użycie procesora i pamięci, wolne miejsce przed i po, największe pliki i foldery oraz wcześniejsze uruchomienia. Nagły skok rozmiaru lub czasu może oznaczać problem, nawet wirusa szyfrującego pliki.
+H10_T¦Zarządzanie innymi komputerami
+H10_B¦Z jednego okna możesz zarządzać MaxaBackup na innych komputerach, na przykład na serwerze.\n1. Na drugim komputerze: „Zdalne zarządzanie…” i „Pokaż kod parowania”.\n2. Tutaj: „Dodaj komputer…”, jego adres i kod.\nWtedy jego zadania pojawią się tutaj, a „Pulpit zdalny” pokaże jego ekran; na tamtym ekranie czerwony pasek informuje, kto jest połączony. Działa tylko w sieci lokalnej lub przez VPN i tylko między sparowanymi komputerami.
+H11_T¦Aktualizacje
+H11_B¦MaxaBackup aktualizuje się sam, po cichu. Raz dziennie usługa pyta maxasoft.app o nowszą wersję; wysyłane są tylko nazwa i wersja programu. Plik jest instalowany tylko wtedy, gdy ma podpis Maxa Soft, i nigdy podczas kopii, przywracania ani gdy pracujesz w oknie. Jeśli nowa wersja się nie uruchomi, wraca poprzednia. Ustawienia i kopie pozostają.\nPrzyciskiem „Sprawdź aktualizacje” poniżej możesz sprawdzić od razu.
+H13_T¦Gdy coś jest nie tak
+H13_B¦„Usługa: nie działa”: otwórz program Windows „Usługi” i uruchom MaxaBackup albo uruchom komputer ponownie.\n„Pominięte pliki”: trzymał je inny program albo brakowało uprawnień; zostaną skopiowane następnym razem, jeśli da się je odczytać.\n„Plik zmienił się podczas archiwizacji”: ktoś nad nim pracował; następnym razem zostanie skopiowany ponownie. Najlepsza jest pora, gdy nikt nie pracuje.\n„Dysk jest pełny”: przechowuj mniej wersji lub archiwów w miejscu docelowym.\nBrak połączenia z innym komputerem: sprawdź, czy jest włączony, czy ma włączone zdalne zarządzanie i czy jesteś w tej samej sieci lub VPN.\nCo jakiś czas przywróć samodzielnie jakiś plik: dopiero wtedy wiesz, że kopia zapasowa działa.
+H12_T¦Dyski, RAID i e-mail
+H12_B¦Raz dziennie MaxaBackup sprawdza dyski komputera i macierz RAID utworzoną przez Windows. Lampka na przycisku „Dyski” jest zielona, gdy nic nie znaleziono, żółta przy ostrzeżeniu i czerwona przy problemie; naciśnij go, aby zobaczyć, co to jest i co zrobić.\nProgram pamięta, jak było: zgłasza także brakujący dysk lub dysk lustrzany, który już nie istnieje.\nTo, czego Windows nie pokazuje, na przykład dyski wewnątrz NAS lub RAID utworzony przez kontroler, jest wymienione jako niewidoczne; nie oznacza to, że wszystko z nim w porządku.\nW „Ustawienia ogólne…” możesz włączyć „Powiadomienia e-mail…”: wiadomość, gdy kopia się nie uda albo dysk ma problem. Wyłączony komputer nie wyśle wiadomości, więc zaglądaj czasem do okna.\nWiadomość mówi prostymi słowami, co poszło źle i co sprawdzić. Można tam też wybrać wiadomość, gdy zaplanowane zadanie zbyt długo nie ma udanej kopii, oraz codzienny raport o ustawionej godzinie.
+Disks¦Dyski
+DisksTitle¦Dyski: {0}
+DisksGood¦Nie znaleziono żadnych problemów.
+DisksNotYet¦Dyski nie były jeszcze sprawdzane.
+DisksChecked¦Sprawdzono {0}
+DisksCheckNow¦Sprawdź teraz
+DisksKnown¦Wiem o tym
+DisksKnownMark¦(wiesz o tym)
+DisksRaid¦RAID systemu Windows
+DisksNoRaid¦Windows nie ma tu macierzy RAID.
+DisksNotVisible¦Czego stąd nie widać
+DiskOk¦w porządku
+DiskAttention¦wymaga uwagi
+DiskNoData¦stan nieczytelny
+DiskCounters¦sektory zastąpione {0}, nieczytelne {1}, błędy połączenia {2}
+ArrayState.Good¦w porządku
+ArrayState.Rebuilding¦w trakcie kopiowania
+ArrayState.Degraded¦bez rezerwy
+ArrayState.Failed¦uszkodzona
+ArrayState.Unknown¦nieznany
+MailButton¦Powiadomienia e-mail…
+MailTitle¦Powiadomienia e-mail: {0}
+MailIntro¦Wiadomość przychodzi, gdy kopia się nie uda albo dysk ma problem. Jest wysyłana z Twojego własnego konta pocztowego, bezpośrednio z tego komputera. Gmail i wiele innych wymaga „hasła do aplikacji” utworzonego na koncie, a nie zwykłego hasła.
+MailEnabled¦Wysyłaj powiadomienia e-mail
+MailServer¦Serwer poczty wychodzącej (np. smtp.gmail.com)
+MailPort¦Port (zwykle 587)
+MailTls¦Szyfrowane połączenie (TLS)
+MailUser¦Nazwa użytkownika
+MailPassword¦Hasło
+MailFrom¦Od (puste = nazwa użytkownika)
+MailTo¦Do
+MailWhen¦Kiedy
+NotifyLevel.ErrorsOnly¦Błędy i problemy z dyskami
+NotifyLevel.ErrorsAndWarnings¦Także gdy kopia zakończy się z ostrzeżeniami
+NotifyLevel.Always¦Po każdej kopii
+MailTest¦Wyślij wiadomość testową
+MailTestOk¦Wysłano. Zajrzyj do skrzynki, także do spamu.
+MailTesting¦Wysyłanie…
+MailLastError¦Nie udało się wysłać ostatniej wiadomości: {0}
+MailNoServer¦Wpisz serwer poczty wychodzącej.
+MailBadPort¦Port to liczba od 1 do 65535.
+MailNoTo¦Wpisz prawidłowy adres w polu „Do”.
+MailNoFrom¦Wpisz prawidłowy adres w polu „Od”.
+MailPasswordAgain¦To inny serwer: wpisz hasło ponownie.
+MailDaily¦Krótki raport codziennie, także gdy wszystko jest w porządku
+MailDailyTime¦O (hh:mm)
+MailLate¦Ostrzegaj, gdy zaplanowane zadanie nie ma udanej kopii przez tyle godzin (0 = nigdy)
+MailBadHours¦Godziny to liczba od 0 do 8760.
+DiskGone¦brak
+DiskNobody¦nikt nie jest zalogowany
+DiskReachable¦dostępny
+DiskSeen¦Ostatnio widziany: {0}
+DiskForget¦Usuń z listy
+DiskForgetAsk¦Usunąć {0} z listy? Na dysku nic nie zostanie zmienione. Jeśli zostanie ponownie podłączony, wróci na listę.
+Storage.Unknown¦dysk
+Storage.Internal¦dysk wewnętrzny
+Storage.External¦dysk zewnętrzny
+Storage.Flash¦pendrive
+Storage.Network¦miejsce sieciowe
+Storage.Other¦dysk w chmurze lub wirtualny
+FlashTitle¦Pendrive
+FlashWarning¦Pendrive nie jest bezpiecznym miejscem na kopię zapasową. Może się zepsuć bez ostrzeżenia i łatwo go zgubić. Używaj go tylko na dodatkową kopię, a główną trzymaj na innym dysku lub w sieci.
+FlashOther¦Wybierz inne miejsce
+FlashGo¦Kontynuuj z pendrive’em
+OnlyFlash¦⚠ tylko na pendrivie
+ExternalAdvice¦Po skopiowaniu odłącz dysk i trzymaj go w innym miejscu.
+# service: findings, mails, messages
+disk.failing¦Dysk {0} zgłasza, że wkrótce się zepsuje.
+disk.failing.do¦Wykonaj teraz nową kopię na innym dysku i wymień ten.
+disk.bad¦Dysk {0} ma sektory, których nie może odczytać: {1}.
+disk.bad.do¦Niektóre pliki mogą już być uszkodzone. Sprawdź kopie i zaplanuj wymianę dysku.
+disk.warning¦Windows zgłasza ostrzeżenie dla dysku {0}.
+disk.warning.do¦Upewnij się, że jego pliki mają kopię na innym dysku, i obserwuj go.
+disk.realloc¦Dysk {0} zastąpił zużyte sektory zapasowymi: {1}.
+disk.realloc.do¦Nadal działa. Jeśli liczba rośnie, wymień dysk.
+disk.cable¦Nowe błędy połączenia dysku {0}: {1}.
+disk.cable.do¦Zwykle to kabel: wyłącz komputer, dociśnij go mocno lub wymień.
+disk.missing¦Dysku {0} już nie ma.
+disk.missing.do¦Jeśli wyjęto go celowo, naciśnij „Wiem o tym”. W przeciwnym razie sprawdź kable: mógł się zepsuć.
+raid.degraded¦RAID {0} działa bez rezerwy: jeden z dysków wypadł.
+raid.degraded.do¦Pliki nadal istnieją, ale następna awaria je zniszczy. Wykonaj teraz kopię i wymień uszkodzony dysk.
+raid.failed¦RAID {0} uległ awarii.
+raid.failed.do¦Nic na nim nie zapisuj. Przywróć pliki z kopii na innym dysku lub zapytaj specjalistę.
+raid.rebuilding¦RAID {0} kopiuje się na dysk.
+raid.rebuilding.do¦Do końca kopiowania nie ma rezerwy. Nie wyłączaj komputera; może to potrwać wiele godzin.
+raid.gone¦RAID {0} już nie istnieje.
+raid.gone.do¦Pliki są tylko na jednym dysku. Jeśli RAID usunięto celowo, naciśnij „Wiem o tym”; w przeciwnym razie zleć jego ponowne utworzenie.
+raid.split¦{0} to dwie połowy rozdzielonego dysku lustrzanego.
+raid.split.do¦Tylko jedna z nich ma najnowsze pliki i nic nie jest już powielane. Utwórz dysk lustrzany ponownie (wymaże to starą połowę) lub naciśnij „Wiem o tym”.
+disk.unused¦Jest wolumin {0} bez litery, którego nikt nie używa.
+disk.unused.do¦Mógłby przechowywać kopie. Najpierw sprawdź, czy nie ma na nim starych plików.
+copy.samedisk¦Jedyne kopie {0} (zadanie „{1}”) są na tym samym dysku.
+copy.samedisk.do¦Gdy się zepsuje, stracisz jedno i drugie. Dodaj miejsce docelowe na innym dysku lub NAS.
+note.disks¦Nie udało się odczytać dysków tego komputera.
+note.arrays¦Nie udało się odczytać, czy Windows ma tu macierz RAID.
+note.smart¦Nie można odczytać stanu dysku {0}.
+note.controller¦Jest kontroler RAID. Utworzoną przez niego macierz widać tylko w programie producenta.
+note.nas¦Dysków wewnątrz NAS ({0}) stąd nie widać. Zajrzyj na jego własną stronę i włącz tam powiadomienia e-mail.
+mail.disk¦{0}: sprawdź dyski
+mail.disk.intro¦MaxaBackup wykrył to na komputerze {0}:
+mail.failed¦{0}: kopia „{1}” nie powiodła się
+mail.warned¦{0}: kopia „{1}” zakończyła się z ostrzeżeniami
+mail.ok¦{0}: kopia „{1}” powiodła się
+mail.run¦Miejsce docelowe: {0}\nRozpoczęto: {1}\nPliki skopiowane: {2}, pominięte: {3}
+mail.more¦… i jeszcze {0}. Wszystko jest w historii zadania.
+mail.quiet¦Jeśli to się utrzyma, dostaniesz o tym jedną wiadomość dziennie.
+mail.test¦{0}: wiadomość testowa
+mail.test.body¦Powiadomienia e-mail MaxaBackup na {0} działają.
+Msg.Cancelled¦Przerwano przed zakończeniem (zatrzymanie usługi, aktualizacja lub ponowne uruchomienie).
+Msg.Denied¦{f}: odmowa dostępu
+Msg.NoFolder¦{f}: nie udało się utworzyć folderu na kopię
+Msg.NotFound¦{f}: nie znaleziono pliku
+Msg.InUse¦{f}: otwarty w innym programie
+Msg.BadName¦{f}: nazwa nie jest tam przyjmowana (zwykle za długa)
+Msg.Full¦{f}: dysk jest pełny
+Msg.Changed¦{f}: zmienił się podczas kopiowania; następnym razem zostanie skopiowany ponownie
+Msg.NoMatch¦{f}: niezgodny z zapisem w {a}
+Msg.Differs¦{f}: różni się od oryginału w archiwum
+Msg.Missing¦{f}: brak w kopii
+Msg.Damaged¦{f}: kopia jest uszkodzona
+Msg.NoDisk¦Dysk zewnętrzny nie jest podłączony.
+Msg.NoServer¦Brak połączenia z {p}: {m}
+Msg.NoPlace¦Miejsce na kopie jest niedostępne: {p}
+Msg.NoPlace.do¦Sprawdź, czy ten dysk lub folder sieciowy istnieje i jest włączony oraz czy ścieżka w zadaniu jest poprawna.
+Msg.PlaceDenied¦Odmowa dostępu do miejsca na kopie: {p}
+Msg.PlaceDenied.do¦Sprawdź nazwę użytkownika i hasło miejsca docelowego oraz uprawnienia do tego folderu.
+Msg.PlaceFull¦Dysk na kopie jest pełny.
+Msg.PlaceFull.do¦Zwolnij na nim miejsce, przechowuj mniej wersji w zadaniu lub wybierz większy dysk.
+Msg.NoDisk.do¦Podłącz dysk i uruchom kopię ponownie.
+Msg.NoServer.do¦Sprawdź, czy urządzenie sieciowe jest włączone i w sieci, oraz nazwę użytkownika i hasło miejsca docelowego.
+Msg.NoGoogle¦Nie ma folderu Google Drive: {p}
+Msg.NoGoogle.do¦Sprawdź, czy Google Drive na komputer działa i jest zalogowany.
+Msg.NoSource¦Nie ma folderu do skopiowania: {p}
+Msg.NoSource.do¦Sprawdź, czy go nie przeniesiono, nie zmieniono mu nazwy lub czy nie brakuje jego dysku, i popraw zadanie.
+Msg.FolderUnread¦{f}: nie można odczytać folderu
+Msg.NothingToArchive¦Nie ma czego archiwizować: żadnego pliku w folderach nie da się odczytać.
+Msg.NoSources¦Zadanie nie ma folderów do skopiowania.
+Msg.BadArchive¦Nowe archiwum nie przeszło sprawdzenia i nie zostało zachowane.
+Msg.BadArchive.do¦Uruchom kopię ponownie. Jeśli to się powtórzy, sprawdź dysk na kopie.
+Msg.Damaged.do¦Uruchom kopię ponownie i sprawdź dysk na kopie.
+mail.check¦Co sprawdzić:
+mail.late¦{0}: od dawna brak udanej kopii
+mail.late.intro¦Te kopie na komputerze {0} powinny były zostać wykonane, ale nie zostały:
+mail.late.last¦Ostatnia udana: {0}.
+mail.late.never¦Nigdy się nie udała.
+mail.late.do¦Otwórz MaxaBackup, wybierz zadanie i zobacz problemy na dole okna.
+mail.day.good¦{0}: wszystko w porządku
+mail.day.bad¦{0}: problemy – {1}
+mail.day.intro¦Codzienny raport komputera {0}, {1}
+mail.day.none¦jeszcze bez kopii
+mail.day.run.Success¦Ostatnia kopia: {0}, udana.
+mail.day.run.Warning¦Ostatnia kopia: {0}, z ostrzeżeniami.
+mail.day.run.Error¦Ostatnia kopia: {0}, NIEUDANA.
+mail.day.run.Skipped¦Ostatnia kopia: {0}, nie wykonano – dysk nie był podłączony.
+mail.day.check¦Sprawdzenie kopii z dnia {0} wykryło błędy.
+mail.day.free¦Wolne miejsce tam: {0} z {1}
+mail.day.disks.good¦✔ Dyski komputera: nie znaleziono problemów.
+mail.day.disks.unknown¦– Dyski komputera nie były jeszcze sprawdzane.
+mail.day.end¦Ten raport przychodzi codziennie. Jeśli któregoś dnia nie przyjdzie, sprawdź, czy {0} jest włączony i ma internet.
+# the bar of the remote desktop
+Red.From¦Zdalne połączenie z
+Red.Stop¦Rozłącz

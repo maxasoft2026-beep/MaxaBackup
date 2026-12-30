@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MaxaBackup.App/MaxaBackup.App.csproj" />
+    <Project Path="src/MaxaBackup.Core/MaxaBackup.Core.csproj" />
+    <Project Path="src/MaxaBackup.Desktop/MaxaBackup.Desktop.csproj" />
+    <Project Path="src/MaxaBackup.Service/MaxaBackup.Service.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MaxaBackup.Core.Tests/MaxaBackup.Core.Tests.csproj" />
+  </Folder>
+</Solution>

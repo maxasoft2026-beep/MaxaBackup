@@ -1,0 +1,557 @@
+# key¦text. \n is a new line (not after another \, as in \\nas), {0} is a value. The same keys in the same order in every language.
+# window
+NewTask¦Nieuwe taak
+TaskName¦Naam van de taak
+Enabled¦Ingeschakeld
+Save¦Instellingen opslaan
+TabFolders¦Mappen
+TabRestore¦Terugzetten
+TabHistory¦Geschiedenis
+Sources¦Mappen voor de back-up
+AddFolder¦Map toevoegen…
+Remove¦Verwijderen
+Exclusions¦Uitsluitingen
+UseDefaults¦Tijdelijke bestanden overslaan (tijdelijke Office-bestanden, Thumbs.db, Temp, node_modules, bin, obj …)
+Patterns¦Eigen regels, één per regel (bijv. *.iso, Archief 2015/, Projecten/*/bin/)
+MaxSize¦Bestanden overslaan die groter zijn dan (MB, leeg = geen limiet)
+Targets¦Doelen: waar en hoe deze taak wordt gekopieerd. Een taak kan meerdere doelen met verschillende methoden hebben.
+AddTarget¦Doel toevoegen
+VerifyNow¦Kopieën nu controleren
+ColName¦Naam
+ColPlace¦Plaats
+ColPath¦Map
+ColMethod¦Methode
+ColVersions¦Versies
+ColSchedule¦Planning
+TargetName¦Naam van het doel
+Folder¦Map voor de kopieën
+Browse¦Bladeren…
+Method¦Methode
+DeletedDays¦Verwijderde bestanden bewaren (dagen)
+FullEvery¦Nieuw volledig archief elke (dagen)
+Compression¦Compressie 0–9
+ArchivePassword¦Wachtwoord van het archief (optioneel)
+NasUser¦NAS-gebruiker
+NasPassword¦NAS-wachtwoord
+PasswordSaved¦(opgeslagen – typ om te wijzigen)
+Serial¦Serienummer van de schijf
+DetectSerial¦Van de schijf van de map lezen
+Every¦Elke (minuten)
+At¦Om (HH:mm)
+Days¦Dagen
+Snapshot¦Geopende bestanden kopiëren (Windows-momentopname)
+RestorePoints¦Herstelpunten
+RestoreTo¦Terugzetten naar map…
+RestoreFilter¦Alleen paden die beginnen met (optioneel, bijv. Boekhouding/2026/)
+RestoreHelp¦Bestanden worden teruggezet in de map die u kiest, nooit over de originelen heen.
+Refresh¦Vernieuwen
+ColTime¦Tijd
+ColTask¦Taak
+ColTarget¦Doel
+ColOperation¦Bewerking
+ColResult¦Resultaat
+ColCopied¦Gekopieerd
+Language¦Taal
+VerifyEvery¦Oude kopieën controleren elke (dagen)
+RestoreTestEvery¦Hersteltest elke (dagen)
+SevenZip¦7-Zip (leeg = meegeleverd)
+ServiceOk¦Service: actief
+ServiceDown¦Service: niet actief – geplande back-ups worden niet gemaakt
+Saved¦Instellingen opgeslagen.
+SavedNoService¦Instellingen opgeslagen in het bestand; de service is niet actief.
+Queued¦Gestart. Zie Geschiedenis voor het resultaat.
+SelectTarget¦Selecteer eerst een doel.
+ConfirmDelete¦Deze taak verwijderen? De al gemaakte kopieën worden niet verwijderd.
+NewTaskName¦Nieuwe taak
+RestoreDone¦Terugzetten voltooid
+EditTarget¦Wijzigen…
+TargetsHint¦Dubbelklik op een rij om die te wijzigen.
+NoTargets¦Nog geen doelen. Klik op “Doel toevoegen” en kies waar, hoe en wanneer deze taak wordt gekopieerd.
+StepWhere¦1. Waar
+StepHow¦2. Hoe
+StepWhen¦3. Wanneer
+Back¦‹ Vorige
+Next¦Volgende ›
+OkTarget¦OK
+Cancel¦Annuleren
+WhereTitle¦Waar moeten de kopieën komen?
+KindLocalHint¦Een andere schijf of partitie van deze computer, bijv. D:\Backup.
+KindExternalHint¦USB-schijf; herkend aan het serienummer, niet aan de letter. Mag tussen back-ups losgekoppeld worden.
+KindNasHint¦Netwerkmap \\server\map met een eigen gebruiker; wordt niet als stationsletter gekoppeld.
+KindGoogleHint¦De map van Google Drive voor desktop, bijv. G:\Mijn Drive\Backup.
+HowTitle¦Hoe moet er gekopieerd worden?
+MirrorHint¦De bestanden zoals ze zijn; te openen met Verkenner. Gewijzigde en verwijderde bestanden worden als versies bewaard.
+FullHint¦Elke keer een heel nieuw archief. Eenvoudig, maar neemt de meeste ruimte in.
+IncrHint¦Een volledig archief, daarna alleen de wijzigingen sinds de laatste back-up. Het kleinst; voor terugzetten zijn het volledige en alle volgende nodig.
+DiffHint¦Een volledig archief, daarna de wijzigingen sinds het laatste volledige. Voor terugzetten zijn het volledige en het laatste nodig.
+VersionsMirror¦Oude versies per bestand bewaren
+VersionsArchive¦Volledige archiefreeksen bewaren
+WhenTitle¦Wanneer moet de taak draaien?
+DriveScheduleHint¦“Wanneer de schijf wordt aangesloten” is bedoeld voor een externe schijf.
+TargetNameHint¦Optioneel; leeg = methode en map.
+ErrNoFolder¦Kies de map voor de kopieën.
+ErrNasPath¦Een netwerkmap begint met \\, bijv. \\nas\backup.
+ErrFullPath¦Geef het volledige pad op, bijv. D:\Backup.
+ErrVersions¦Versies: een getal van 1 tot 1000.
+ErrDays¦Dagen: een heel getal.
+ErrCompression¦Compressie: een getal van 0 tot 9.
+ErrInterval¦Minuten: een heel getal.
+ErrTime¦Tijd als HH:mm, bijv. 02:00.
+ErrDaysOfWeek¦Kies ten minste één dag.
+RestoreTarget¦Doel
+NoPoints¦Nog geen herstelpunten voor dit doel – maak eerst een back-up.
+SaveFailed¦De instellingen konden niet worden opgeslagen: de service is niet actief en het venster mag het bestand niet schrijven (start MaxaBackup als administrator).
+SelectPoint¦Selecteer een herstelpunt.
+ThisComputer¦Deze computer
+AddComputer¦Computer toevoegen…
+RemoveComputer¦Verwijderen
+RemoteManagement¦Extern beheer…
+ConfirmRemoveComputer¦Deze computer uit de lijst verwijderen? Om hem weer te beheren moet hij opnieuw worden gekoppeld.
+RemoteDown¦Geen verbinding met {0}
+UpdateTo¦Bijwerken naar v{0}
+ConfirmUpdate¦MaxaBackup op {0} bijwerken van v{1} naar v{2}?\n\nHet installatieprogramma is ondertekend door Maxa Soft en wordt daar gecontroleerd voordat het start. De service op {0} start opnieuw (ongeveer een minuut); instellingen en kopieën blijven behouden.
+UpdateSending¦De update wordt naar {0} gestuurd…
+UpdateStarted¦{0} installeert v{1}. De verbinding komt over ongeveer een minuut terug.
+UpdateDone¦{0} is bijgewerkt naar v{1}.
+RemoteOk¦Verbonden met {0}
+RemoteTitle¦Extern beheer
+RemoteIntro¦Andere computers met MaxaBackup kunnen de back-ups van deze computer beheren: taken, doelen, geschiedenis en terugzetten. Alleen gekoppelde computers, alleen vanuit het lokale netwerk of een VPN, via een versleutelde verbinding.
+RemoteEnable¦Beheer vanaf andere computers toestaan
+Port¦Poort
+ApplyPort¦Poort wijzigen
+RemoteListening¦Wacht op verbindingen. Adres van deze computer: {0}, poort {1}.
+RemoteOff¦Uitgeschakeld – geen andere computer kan verbinden.
+RemoteStarting¦Starten…
+Fingerprint¦Vingerafdruk van deze computer: {0}
+Pairing¦Een computer koppelen
+PairingHelp¦Klik op “Koppelcode tonen” (dit schakelt ook extern beheer in) en typ de code op de andere computer bij “Computer toevoegen…”. De code werkt één keer, 3 dagen lang, ook na een herstart; “Koppelen beëindigen” maakt hem ongeldig.
+ShowCode¦Koppelcode tonen
+CloseCode¦Koppelen beëindigen
+CodeValidUntil¦Geldig tot {0}
+PairedWith¦Gekoppeld met {0}.
+PairedComputers¦Computers die deze mogen beheren
+ColPaired¦Gekoppeld
+ColLastSeen¦Laatste verbinding
+Close¦Sluiten
+ErrPort¦Poort: een getal van 1024 tot 65535.
+AddComputerTitle¦Een computer toevoegen om te beheren
+AddComputerHelp¦Open op de andere computer MaxaBackup → “Extern beheer…”, schakel het in en klik op “Koppelcode tonen”. Typ daarna hier het adres en de code.
+Address¦Adres (IP of computernaam)
+PairingCode¦Koppelcode
+ComputerName¦Naam in de lijst (optioneel)
+Pair¦Koppelen
+Pairing…¦Verbinden…
+ErrAddress¦Typ het adres van de computer.
+ErrCode¦De code heeft 12 letters en cijfers, bijv. ABCD-EFGH-JKLM.
+ChooseFolderOn¦Kies een map op {0}
+Up¦Omhoog
+Go¦Ga
+Choose¦Kiezen
+NewFolder¦Nieuwe map…
+NewFolderTitle¦Nieuwe map
+NewFolderIn¦De map wordt gemaakt in {0}
+NewFolderDefault¦Back-up
+Create¦Maken
+ErrFolderName¦Deze naam kan niet voor een map worden gebruikt (niet toegestaan: \ / : * ? " < > |, een spatie of punt aan het eind).
+Op.Backup¦Back-up
+Op.Verify¦Controle van de kopieën
+Op.RestoreTest¦Hersteltest
+Phase.Starting¦Starten…
+Phase.Scanning¦Bestanden zoeken in de mappen
+Phase.Copying¦Nieuwe en gewijzigde bestanden kopiëren (elke kopie wordt teruggelezen en vergeleken)
+Phase.Cleaning¦Verwijderde bestanden verplaatsen en oude versies opruimen
+Phase.Reading¦De bestanden voor het archief lezen
+Phase.Archiving¦7-Zip maakt het archief
+Phase.Testing¦7-Zip test het nieuwe archief
+Phase.Checking¦Het archief met de bestanden vergelijken
+Phase.Verifying¦De bestaande kopieën controleren
+Phase.RestoreTest¦Enkele bestanden in een tijdelijke map terugzetten en vergelijken
+ProgressFound¦{0} bestanden gevonden, {1}
+ProgressFiles¦bestand {0} van {1}
+ProgressBytes¦{0} van {1}
+ProgressElapsed¦bezig sinds {0}
+ProgressNothing¦niets te kopiëren
+RemoteDesktop¦Extern bureaublad
+DesktopTitle¦Extern bureaublad – {0}
+DesktopConnecting¦Verbinden met {0}…
+DesktopEnded¦De sessie van het extern bureaublad is beëindigd.
+DesktopTooOld¦{0} heeft een oudere MaxaBackup zonder extern bureaublad. Werk die eerst bij (“Bijwerken naar v…” op het startscherm).
+Disconnect¦Verbinding verbreken
+Connecting¦Verbinden…
+WaitingCount¦{0} in de wachtrij
+TaskOff¦(uit)
+NoFolders¦nog geen mappen
+NoTargetsShort¦nog geen doel
+Never¦nooit
+Today¦vandaag {0}
+Tomorrow¦morgen {0}
+Yesterday¦gisteren {0}
+Sched.Manual¦handmatig
+Sched.Interval¦elke {0} min
+Sched.Daily¦dagelijks {0}
+Sched.Weekly¦{0} {1}
+Sched.OnDriveConnected¦wanneer de schijf wordt aangesloten
+Method.Mirror¦Kopie
+Method.FullArchive¦7z volledig
+Method.IncrementalArchive¦7z incrementeel
+Method.DifferentialArchive¦7z differentieel
+ColWhat¦Wat
+ColWhere¦Waar
+ColWhen¦Wanneer
+ColLast¦Laatste back-up
+ColNext¦Volgende
+ColNow¦Nu
+Run¦Uitvoeren
+NoTasksHere¦Nog geen taken op deze computer. Klik op “Nieuwe taak”.
+TasksHint¦Klik op een taak om de schijf ervan te zien. “Bewerken” opent de taak.
+GeneralSettings¦Algemene instellingen…
+GeneralTitle¦Algemene instellingen van {0}
+GeneralIntro¦Deze gelden voor alle taken van deze computer. Een taak kan eigen controles hebben (tabblad “Controles” van de taak).
+SaveTask¦Opslaan
+RunTaskNow¦De taak nu uitvoeren
+DeleteTaskBtn¦De taak verwijderen
+RunTargetNow¦Dit doel nu uitvoeren
+TabTargetsSchedule¦Doelen en planning
+TabChecks¦Controles
+ChecksIntro¦Hoe vaak de service de kopieën van deze taak controleert: hij leest de oude kopieën en vergelijkt ze, en zet enkele bestanden terug in een tijdelijke map.
+ChecksZero¦0 = nooit.
+UseComputerDefault¦Zoals in de algemene instellingen ({0} dagen)
+ConfirmSaveChanges¦De taak heeft niet-opgeslagen wijzigingen. Opslaan?
+ErrTaskName¦Geef de taak een naam.
+ErrChecksDays¦De dagen moeten een heel getal van 0 tot 3650 zijn.
+TaskOn¦op {0}
+QueuedTask¦De taak staat in de wachtrij. De voortgang staat op het startscherm.
+NeedSaveTask¦Klik op “Opslaan” om de wijziging te bewaren.
+Restoring¦Terugzetten… dit kan even duren.
+DestinationKind.LocalFolder¦Schijf van deze computer
+DestinationKind.ExternalDrive¦Externe schijf
+DestinationKind.NetworkShare¦Netwerkmap (NAS)
+DestinationKind.GoogleDrive¦Google Drive
+BackupMethod.Mirror¦Kopie van de bestanden (met versies)
+BackupMethod.FullArchive¦7-Zip: elke keer een volledig archief
+BackupMethod.IncrementalArchive¦7-Zip: incrementeel
+BackupMethod.DifferentialArchive¦7-Zip: differentieel
+ScheduleKind.Manual¦Alleen handmatig
+ScheduleKind.Interval¦Elke N minuten
+ScheduleKind.Daily¦Elke dag
+ScheduleKind.Weekly¦Gekozen dagen van de week
+ScheduleKind.OnDriveConnected¦Wanneer de schijf wordt aangesloten
+RunStatus.Success¦✔ Gelukt
+RunStatus.Warning¦⚠ Waarschuwing
+RunStatus.Error¦✖ Fout
+RunStatus.Skipped¦– Overgeslagen
+DiskLine¦{0}: {1}, vrij {2} ({3:0} % gebruikt)
+DiskFits¦De mappen van de taak zijn ongeveer {0}: de vrije ruimte is genoeg voor ongeveer {1} volledige kopieën.
+DiskUnknown¦De grootte van deze schijf is nu niet bekend (niet bereikbaar).
+DiskType.Fixed¦schijf
+DiskType.Removable¦verwisselbare schijf
+DiskType.Network¦netwerk
+DiskType.CDRom¦cd/dvd
+DiskType.Ram¦RAM-schijf
+FolderOnThisDisk¦Deze map staat op {0}
+WizardTitle¦Nieuwe taak op {0}
+WizStepName¦1. Naam
+WizStepFolders¦2. Mappen
+WizStepTargets¦3. Waarheen
+WizStepChecks¦4. Controles
+WizStepSummary¦5. Overzicht
+WizNameTitle¦Wat gaat deze taak bewaren?
+WizNameHint¦Een korte naam, bijv. “Boekhouding”. De kopieën komen in een map met dezelfde naam.
+WizFoldersTitle¦Van welke mappen wordt een back-up gemaakt?
+WizFoldersHint¦Voeg een of meer mappen van {0} toe. Alles erin wordt bewaard, behalve tijdelijke en overbodige bestanden.
+RemoveFolder¦Verwijderen
+Measuring¦De mappen worden gemeten…
+Measured¦{0} bestanden, {1}
+MeasuredIncomplete¦ten minste {0} bestanden, {1} – er zijn er meer, alles tellen duurde te lang
+MeasureOld¦De grootte wordt getoond wanneer {0} MaxaBackup 0.4 of nieuwer heeft.
+WizTargetsTitle¦Waar, hoe en wanneer worden de kopieën gemaakt?
+WizTargetsHint¦Voeg ten minste één doel toe: een plaats, een methode en een planning. Later kunt u in het taakvenster meer doelen toevoegen.
+WizChecksTitle¦Controles van de kopieën
+WizChecksHint¦Elke nieuwe kopie wordt altijd direct na de back-up gecontroleerd. Hier: hoe vaak de oudere kopieën opnieuw worden gelezen en enkele bestanden als test worden teruggezet.
+WizSummaryTitle¦Controleren en opslaan
+SumName¦Taak
+SumFolders¦Mappen
+SumTargets¦Doelen
+SumChecks¦Controles
+SumChecksValue¦oudere kopieën elke {0} dagen, hersteltest elke {1} dagen
+SaveAndRun¦Opslaan en nu uitvoeren
+ErrNoSources¦Voeg ten minste één map toe.
+ErrNoTargets¦Voeg ten minste één doel toe.
+EditTargetShort¦Wijzigen…
+RemoveTargetShort¦Verwijderen
+Statistics¦Statistieken
+StatsTitle¦Statistieken – {0}
+StOld¦Deze uitvoering is gemaakt door een oudere MaxaBackup (vóór 0.4): alleen de basisgegevens zijn bekend.
+StWhen¦Wanneer
+StDuration¦Duur
+StTrigger¦Gestart
+StResult¦Resultaat
+StSource¦Mappen van de taak
+StSourceValue¦{0} bestanden, {1}
+StFiles¦Bestanden in deze uitvoering
+StFilesValue¦{0} gekopieerd · {1} ongewijzigd · {2} verwijderd · {3} overgeslagen
+StArchive¦Archiefbestand
+StCompressionValue¦{0} → {1} ({2:0} % van het origineel)
+StSpeed¦Snelheid
+StSpeedValue¦{0} per seconde · {1} bestanden per seconde
+StPhases¦Stappen
+StCpu¦Processor
+StCpuValue¦MaxaBackup + 7-Zip: gemiddeld {0:0.#} %, hoogste {1:0.#} % van de computer ({2} kernen, {3:0.#} s processortijd)\nHele computer: gemiddeld {4:0.#} %, hoogste {5:0.#} %
+StMemory¦Geheugen
+StMemoryValue¦MaxaBackup + 7-Zip: tot {0}\nHele computer: tot {1} % van {2} in gebruik
+StIo¦Gelezen / geschreven
+StDest¦Doelschijf
+StDestValue¦vrij vooraf {0}, achteraf {1} (van {2})
+StDestFits¦genoeg voor nog ongeveer {0} archieven van deze grootte
+StLargestFiles¦Grootste bestanden
+StLargestFolders¦Grootste mappen
+StHistory¦Eerdere uitvoeringen van dit doel
+StHistoryHint¦Een plotselinge sprong in tijd of grootte kan op een probleem wijzen – of op een virus dat bestanden versleutelt.
+StColWhen¦Wanneer
+StColTime¦Tijd
+StColSize¦Grootte
+StColFiles¦Bestanden
+StSchedule¦volgens de planning
+StDiskConnected¦bij het aansluiten van de schijf
+StByHand¦handmatig
+StByHandFrom¦handmatig vanaf {0}
+StPeriodic¦periodieke controle
+StNoRun¦Selecteer eerst een uitvoering in de lijst.
+PhaseShort.Starting¦Start
+PhaseShort.Scanning¦Bestanden zoeken
+PhaseShort.Copying¦Kopiëren
+PhaseShort.Cleaning¦Opruimen
+PhaseShort.Reading¦Bestanden lezen
+PhaseShort.Archiving¦7-Zip inpakken
+PhaseShort.Testing¦7-Zip-test
+PhaseShort.Checking¦Vergelijken
+PhaseShort.Verifying¦Kopieën controleren
+PhaseShort.RestoreTest¦Hersteltest
+Edit¦Bewerken
+Pause¦Pauzeren
+Resume¦Hervatten
+Paused¦gepauzeerd
+PausedSince¦Gepauzeerd sinds {0}. De andere taken van deze computer wachten tot u op “Hervatten” klikt.
+PauseDone¦{0}: gepauzeerd
+ResumeDone¦{0}: gaat verder
+NeedsUpdate¦{0} heeft een oudere MaxaBackup die dit niet kan. Werk die eerst bij.
+LeftWhole¦nog ongeveer {0} (tot {1})
+LeftStep¦deze stap: nog ongeveer {0}; de totale tijd is bekend na de eerste volledige uitvoering
+LeftSoon¦bijna klaar…
+LeftUnknown¦resterende tijd: wordt berekend…
+LeftShort¦nog {0}
+GaugeCpu¦Processor
+GaugeMemory¦Geheugen
+MemoryOf¦{0} van {1}
+LoadOld¦bekend na een update daar
+SelectTaskHint¦Klik hierboven op een taak om te zien hoe vol de schijf met de kopieën is.
+DiskFreeOf¦vrij {0} van {1}
+DiskAsOf¦per {0}
+DiskUnknownShort¦nu niet bereikbaar
+DiskMeasuring¦meten…
+ProblemsTitle¦Problemen in de laatste uitvoeringen
+ProblemsNone¦Geen fouten in de laatste uitvoeringen.
+ProblemSkipped¦Overgeslagen bestanden: {0}
+ProblemMore¦… en nog {0} (tabblad “Geschiedenis” van de taak)
+NoHistoryYet¦Deze taak heeft nog geen back-up gemaakt.
+# help, and the window since 0.6.0
+Help¦Help
+Donate¦Steunen
+DonateText¦MaxaBackup is gratis. Als u er iets aan hebt, kunt u het op zijn pagina steunen.
+About¦Over
+AboutText¦MaxaBackup {0} · Maxa Soft. Bevat 7-Zip (Igor Pavlov, GNU LGPL).
+Website¦Website
+CheckUpdates¦Naar updates zoeken
+UpdateChecking¦Zoeken…
+UpToDate¦U hebt de nieuwste versie ({0}).
+UpdateInstalling¦Er wordt een nieuwe versie geïnstalleerd. Dit venster sluit; open MaxaBackup over ongeveer een minuut opnieuw.
+UpdateWaits¦Er staat een nieuwe versie klaar. Die wordt geïnstalleerd wanneer er geen back-up of herstel bezig is.
+UpdateFailed¦Het zoeken is niet gelukt. Probeer het later opnieuw.
+H1_T¦Wat MaxaBackup doet
+H1_B¦MaxaBackup bewaart kopieën van uw mappen op een andere schijf, een USB-schijf, een netwerkmap (NAS) of in de map van Google Drive. Het werkt volgens een planning, ook als niemand is aangemeld, want een Windows-service doet het werk. Het venster toont het alleen en stelt het in; u kunt het sluiten.\nElke nieuwe kopie wordt teruggelezen en met het origineel vergeleken.
+H2_T¦Uw eerste taak
+H2_B¦Klik op “Nieuwe taak” en volg de vijf stappen: een naam, de mappen, waar de kopieën komen, de controles en een overzicht. “Opslaan en nu uitvoeren” maakt meteen de eerste kopie.\nOm een taak later te wijzigen klikt u op “Bewerken” of dubbelklikt u erop. Een taak verwijderen verwijdert de kopieën niet.
+H3_T¦Waar de kopieën komen
+H3_B¦Een taak kan meerdere doelen hebben, bijvoorbeeld een tweede schijf en een NAS.\nSchijf van deze computer: beschermt tegen vergissingen, maar niet als diezelfde schijf defect raakt.\nExterne schijf: herkend aan het serienummer, dus de letter mag veranderen.\nNetwerkmap (NAS): met een eigen gebruikersnaam en zonder stationsletter, zodat een virus dat naar stations zoekt hem niet ziet. Namen die te lang zijn voor de NAS worden daar ingekort; bij terugzetten krijgt u de volledige namen terug.\nGoogle Drive: de map van het programma Google Drive op deze computer.\nUSB-stick: alleen als extra kopie, nooit als enige; hij kan zonder waarschuwing defect raken.\nKoppel een externe schijf na het kopiëren los en bewaar hem ergens anders: dan bereikt een virus of brand hem niet.
+H4_T¦Hoe er gekopieerd wordt
+H4_B¦Kopie van de bestanden: de bestanden zoals ze zijn, u kunt ze in Verkenner openen. Gewijzigde en verwijderde bestanden worden als oudere versies bewaard.\n7-Zip volledig: elke keer een heel nieuw archief.\n7-Zip incrementeel: een volledig archief, daarna alleen wat sinds de laatste back-up is gewijzigd. Het kleinst.\n7-Zip differentieel: een volledig archief, daarna alles wat sinds dat volledige is gewijzigd. Voor terugzetten zijn maar twee bestanden nodig.\nEen hogere compressie kost meer tijd en geheugen. Voor foto’s, video’s en pdf’s is 1 genoeg. Een archief kan een wachtwoord hebben; zonder dat wachtwoord kan niemand, ook wij niet, het openen.\nBestanden die in een ander programma geopend zijn, worden gelezen uit een momentopname die Windows voor de duur van de back-up maakt. Dat werkt voor interne en externe schijven met NTFS of ReFS; elders worden de bestanden rechtstreeks gelezen. Het vinkje staat in de instellingen van het doel.
+H5_T¦Planning en uitsluitingen
+H5_B¦Elk doel heeft een eigen planning: handmatig, elke N minuten, elke dag, op gekozen dagen of wanneer de externe schijf wordt aangesloten. Een uitvoering die is gemist omdat de computer uit stond, start wanneer hij weer aan is.\nTaken worden na elkaar uitgevoerd. Tijdelijke bestanden worden overgeslagen; op het tabblad “Mappen” kunt u eigen regels en een maximale grootte toevoegen.
+H6_T¦Het startscherm
+H6_B¦Elke computer wordt met zijn taken getoond. “Uitvoeren” start een taak nu. “Pauzeren” onderbreekt hem een tijdje en “Hervatten” gaat verder op dezelfde plek; intussen wachten de andere taken van die computer. Terwijl een taak draait, ziet u de stap, het percentage en de resterende tijd.\nDe meters onderaan tonen de processor en het geheugen. Klik op een taak om te zien hoe vol de schijf met de kopieën is en wat er bij de laatste uitvoeringen misging; u kunt die tekst kopiëren.\nDaaronder staan de schijven van de computer. Een nieuwe verschijnt vanzelf. Een interne schijf of netwerkplaats die weg is, blijft rood staan tot hij terug is of tot u hem met ✕ uit de lijst verwijdert. Externe schijven en USB-sticks worden alleen getoond zolang ze zijn aangesloten.
+H7_T¦Controles
+H7_B¦Een kopie die niet gelezen kan worden is erger dan geen kopie, omdat u erop rekent. Daarom leest MaxaBackup, naast de controle van elke nieuwe kopie, af en toe de oude kopieën opnieuw en zet het enkele bestanden terug als test. Hoe vaak dat gebeurt, stelt u voor alle taken in bij “Algemene instellingen…” of voor één taak op het tabblad “Controles”.
+H8_T¦Bestanden terugzetten
+H8_B¦Open de taak, tabblad “Terugzetten”, kies het doel en het tijdstip en klik op “Terugzetten naar map…”. De bestanden komen in de map die u kiest, nooit over de originelen heen. Om maar een deel terug te zetten, typt u het begin van het pad.\nZonder MaxaBackup: een kopie van de bestanden opent u in Verkenner (map “current”), een archief met 7-Zip.
+H9_T¦Geschiedenis en statistieken
+H9_B¦Het tabblad “Geschiedenis” van een taak toont elke uitvoering met de meldingen. “Statistieken” toont de tijd van elke stap, de grootte en de snelheid, het gebruik van processor en geheugen, de vrije ruimte vooraf en achteraf, de grootste bestanden en mappen, en eerdere uitvoeringen. Een plotselinge sprong in grootte of tijd kan op een probleem wijzen, zelfs op een virus dat bestanden versleutelt.
+H10_T¦Andere computers beheren
+H10_B¦Vanuit één venster kunt u MaxaBackup op andere computers beheren, bijvoorbeeld op een server.\n1. Op de andere computer: “Extern beheer…” en “Koppelcode tonen”.\n2. Hier: “Computer toevoegen…”, het adres en de code.\nDaarna verschijnen de taken ervan hier, en “Extern bureaublad” toont het scherm; op dat scherm laat een rode balk zien wie verbonden is. Het werkt alleen in het lokale netwerk of via een VPN en alleen tussen gekoppelde computers.
+H11_T¦Updates
+H11_B¦MaxaBackup werkt zichzelf stil bij. Eén keer per dag vraagt de service aan maxasoft.app of er een nieuwere versie is; alleen de naam en de versie van het programma worden verstuurd. Een bestand wordt alleen geïnstalleerd als het de handtekening van Maxa Soft draagt, en nooit terwijl een back-up of herstel bezig is of u in het venster werkt. Als de nieuwe versie niet start, komt de vorige terug. Instellingen en kopieën blijven behouden.\nMet “Naar updates zoeken” hieronder kunt u meteen controleren.
+H13_T¦Als er iets mis is
+H13_B¦“Service: niet actief”: open het Windows-programma “Services” en start MaxaBackup, of start de computer opnieuw op.\n“Overgeslagen bestanden”: een ander programma hield ze vast of er was geen toegang; ze worden bij de volgende uitvoering gekopieerd als ze gelezen kunnen worden.\n“Het bestand is tijdens het archiveren gewijzigd”: iemand was ermee bezig; de volgende keer wordt het opnieuw meegenomen. Het best is een tijdstip waarop niemand werkt.\n“De schijf is vol”: bewaar minder versies of archieven in het doel.\nGeen verbinding met een andere computer: controleer of hij aan staat, of extern beheer daar is ingeschakeld en of u in hetzelfde netwerk of VPN zit.\nZet af en toe zelf een bestand terug: pas dan weet u dat uw back-up werkt.
+H12_T¦Schijven, RAID en e-mail
+H12_B¦Eén keer per dag bekijkt MaxaBackup de schijven van de computer en een door Windows gemaakte RAID. Het lampje op de knop “Schijven” is groen als er niets is gevonden, geel bij een waarschuwing en rood bij een probleem; klik erop om te zien wat het is en wat u kunt doen.\nHet onthoudt hoe het was: ook een ontbrekende schijf of een spiegel die niet meer bestaat wordt gemeld.\nWat Windows niet laat zien, zoals de schijven in een NAS of een RAID van een controller, staat vermeld als niet zichtbaar; dat betekent niet dat het in orde is.\nBij “Algemene instellingen…” kunt u “E-mailmeldingen…” inschakelen: een e-mail wanneer een back-up mislukt of een schijf een probleem heeft. Een computer die uit staat kan geen e-mail sturen, dus kijk af en toe in het venster.\nDe e-mail zegt in gewone woorden wat er misging en wat u moet controleren. U kunt daar ook een e-mail kiezen wanneer een geplande taak te lang geen geslaagde back-up heeft gehad, en een dagelijks rapport op een tijd die u instelt.
+Disks¦Schijven
+DisksTitle¦Schijven van {0}
+DisksGood¦Er is niets verkeerds gevonden.
+DisksNotYet¦De schijven zijn nog niet gecontroleerd.
+DisksChecked¦Gecontroleerd {0}
+DisksCheckNow¦Nu controleren
+DisksKnown¦Ik weet hiervan
+DisksKnownMark¦(u weet hiervan)
+DisksRaid¦RAID van Windows
+DisksNoRaid¦Windows heeft hier geen RAID.
+DisksNotVisible¦Wat vanaf hier niet zichtbaar is
+DiskOk¦in orde
+DiskAttention¦vraagt aandacht
+DiskNoData¦toestand niet leesbaar
+DiskCounters¦vervangen sectoren {0}, onleesbare {1}, verbindingsfouten {2}
+ArrayState.Good¦in orde
+ArrayState.Rebuilding¦wordt gekopieerd
+ArrayState.Degraded¦zonder reserve
+ArrayState.Failed¦defect
+ArrayState.Unknown¦onbekend
+MailButton¦E-mailmeldingen…
+MailTitle¦E-mailmeldingen van {0}
+MailIntro¦U krijgt een e-mail wanneer een back-up mislukt of een schijf een probleem heeft. Die gaat via uw eigen e-mailaccount, rechtstreeks vanaf die computer. Gmail en vele andere vragen een “app-wachtwoord” dat u in het account maakt, niet uw gewone wachtwoord.
+MailEnabled¦E-mailmeldingen versturen
+MailServer¦Server voor uitgaande e-mail (bijv. smtp.gmail.com)
+MailPort¦Poort (meestal 587)
+MailTls¦Versleutelde verbinding (TLS)
+MailUser¦Gebruikersnaam
+MailPassword¦Wachtwoord
+MailFrom¦Van (leeg = de gebruikersnaam)
+MailTo¦Aan
+MailWhen¦Wanneer
+NotifyLevel.ErrorsOnly¦Fouten en schijfproblemen
+NotifyLevel.ErrorsAndWarnings¦Ook wanneer een back-up met waarschuwingen eindigt
+NotifyLevel.Always¦Na elke back-up
+MailTest¦Een testmail sturen
+MailTestOk¦Verstuurd. Kijk in uw mailbox, ook bij spam.
+MailTesting¦Versturen…
+MailLastError¦De laatste e-mail kon niet worden verstuurd: {0}
+MailNoServer¦Typ de server voor uitgaande e-mail.
+MailBadPort¦De poort is een getal van 1 tot 65535.
+MailNoTo¦Typ een geldig adres bij “Aan”.
+MailNoFrom¦Typ een geldig adres bij “Van”.
+MailPasswordAgain¦Het is een andere server: typ het wachtwoord opnieuw.
+MailDaily¦Elke dag een kort rapport, ook als alles goed is
+MailDailyTime¦Om (hh:mm)
+MailLate¦Waarschuwen wanneer een geplande taak zoveel uur geen geslaagde back-up heeft gehad (0 = nooit)
+MailBadHours¦De uren zijn een getal van 0 tot 8760.
+DiskGone¦ontbreekt
+DiskNobody¦niemand is aangemeld
+DiskReachable¦bereikbaar
+DiskSeen¦Laatst gezien: {0}
+DiskForget¦Uit de lijst verwijderen
+DiskForgetAsk¦{0} uit de lijst verwijderen? Er wordt niets op de schijf gewijzigd. Als hij weer wordt aangesloten, komt hij terug.
+Storage.Unknown¦schijf
+Storage.Internal¦interne schijf
+Storage.External¦externe schijf
+Storage.Flash¦USB-stick
+Storage.Network¦netwerkplaats
+Storage.Other¦cloud- of virtuele schijf
+FlashTitle¦USB-stick
+FlashWarning¦Een USB-stick is geen veilige plaats voor een back-up. Hij kan zonder waarschuwing defect raken en raakt makkelijk kwijt. Gebruik hem alleen als extra kopie en bewaar de belangrijkste op een andere schijf of in het netwerk.
+FlashOther¦Een andere plaats kiezen
+FlashGo¦Doorgaan met de USB-stick
+OnlyFlash¦⚠ alleen op een USB-stick
+ExternalAdvice¦Koppel de schijf na het kopiëren los en bewaar hem ergens anders.
+# service: findings, mails, messages
+disk.failing¦Schijf {0} meldt dat hij binnenkort defect raakt.
+disk.failing.do¦Maak nu een nieuwe back-up op een andere schijf en vervang deze.
+disk.bad¦Schijf {0} heeft {1} sectoren die hij niet kan lezen.
+disk.bad.do¦Sommige bestanden kunnen al beschadigd zijn. Controleer uw kopieën en plan de vervanging van de schijf.
+disk.warning¦Windows heeft een waarschuwing voor schijf {0}.
+disk.warning.do¦Zorg dat de bestanden ervan een kopie op een andere schijf hebben en houd hem in de gaten.
+disk.realloc¦Schijf {0} heeft {1} versleten sectoren door reservesectoren vervangen.
+disk.realloc.do¦Hij werkt nog. Als het aantal stijgt, vervang dan de schijf.
+disk.cable¦De verbinding van schijf {0} gaf {1} nieuwe fouten.
+disk.cable.do¦Meestal is het de kabel: zet de computer uit, druk hem stevig aan of vervang hem.
+disk.missing¦Schijf {0} is er niet meer.
+disk.missing.do¦Als u hem zelf hebt verwijderd, klik dan op “Ik weet hiervan”. Controleer anders de kabels: hij kan defect zijn.
+raid.degraded¦RAID {0} werkt zonder reserve: een van de schijven is uitgevallen.
+raid.degraded.do¦Uw bestanden zijn er nog, maar bij het volgende defect gaan ze verloren. Maak nu een back-up en vervang de defecte schijf.
+raid.failed¦RAID {0} is defect.
+raid.failed.do¦Schrijf er niets op. Zet de bestanden terug van een kopie op een andere schijf of vraag een specialist.
+raid.rebuilding¦RAID {0} kopieert zichzelf naar een schijf.
+raid.rebuilding.do¦Tot dat klaar is, is er geen reserve. Zet de computer niet uit; het kan vele uren duren.
+raid.gone¦RAID {0} bestaat niet meer.
+raid.gone.do¦De bestanden staan op maar één schijf. Als u de RAID zelf hebt verwijderd, klik dan op “Ik weet hiervan”; laat hem anders opnieuw instellen.
+raid.split¦{0} zijn de twee helften van een gesplitste spiegel.
+raid.split.do¦Slechts één ervan heeft de nieuwste bestanden en er wordt niets meer gespiegeld. Stel de spiegel opnieuw in (dat wist de oude helft) of klik op “Ik weet hiervan”.
+disk.unused¦Er is een volume van {0} zonder letter dat niemand gebruikt.
+disk.unused.do¦Daar zouden uw kopieën op kunnen. Kijk eerst of er oude bestanden op staan.
+copy.samedisk¦De enige kopieën van {0} (taak “{1}”) staan op dezelfde schijf.
+copy.samedisk.do¦Als die defect raakt, bent u beide kwijt. Voeg een doel op een andere schijf of een NAS toe.
+note.disks¦De schijven van deze computer konden niet worden gelezen.
+note.arrays¦Of Windows hier een RAID heeft, kon niet worden gelezen.
+note.smart¦De toestand van schijf {0} kan niet worden gelezen.
+note.controller¦Er is een RAID-controller. Een RAID daarvan is alleen te zien in het programma van de fabrikant.
+note.nas¦De schijven in de NAS ({0}) zijn vanaf hier niet zichtbaar. Kijk op de eigen pagina van de NAS en schakel daar de e-mailmeldingen in.
+mail.disk¦{0}: controleer de schijven
+mail.disk.intro¦MaxaBackup heeft dit gevonden op de computer {0}:
+mail.failed¦{0}: back-up “{1}” is mislukt
+mail.warned¦{0}: back-up “{1}” is voltooid met waarschuwingen
+mail.ok¦{0}: back-up “{1}” is gelukt
+mail.run¦Doel: {0}\nGestart: {1}\nBestanden gekopieerd: {2}, overgeslagen: {3}
+mail.more¦… en nog {0}. Alles staat in de geschiedenis van de taak.
+mail.quiet¦Als dit aanhoudt, krijgt u er één e-mail per dag over.
+mail.test¦{0}: testmail
+mail.test.body¦De e-mailmeldingen van MaxaBackup op {0} werken.
+Msg.Cancelled¦Gestopt voordat het klaar was (service gestopt, update of herstart).
+Msg.Denied¦{f}: toegang geweigerd
+Msg.NoFolder¦{f}: de map voor de kopie kon niet worden gemaakt
+Msg.NotFound¦{f}: bestand niet gevonden
+Msg.InUse¦{f}: geopend in een ander programma
+Msg.BadName¦{f}: de naam wordt daar niet geaccepteerd (meestal te lang)
+Msg.Full¦{f}: de schijf is vol
+Msg.Changed¦{f}: gewijzigd tijdens het kopiëren; wordt de volgende keer opnieuw meegenomen
+Msg.NoMatch¦{f}: komt niet overeen met wat in {a} is vastgelegd
+Msg.Differs¦{f}: verschilt van het origineel in het archief
+Msg.Missing¦{f}: ontbreekt in de kopie
+Msg.Damaged¦{f}: de kopie is beschadigd
+Msg.NoDisk¦De externe schijf is niet aangesloten.
+Msg.NoServer¦Geen verbinding met {p}: {m}
+Msg.NoPlace¦De plaats voor de kopieën is niet bereikbaar: {p}
+Msg.NoPlace.do¦Controleer of deze schijf of netwerkmap er is en aan staat, en of het pad in de taak klopt.
+Msg.PlaceDenied¦Toegang geweigerd tot de plaats voor de kopieën: {p}
+Msg.PlaceDenied.do¦Controleer de gebruikersnaam en het wachtwoord van het doel en de rechten voor deze map.
+Msg.PlaceFull¦De schijf voor de kopieën is vol.
+Msg.PlaceFull.do¦Maak daar ruimte vrij, bewaar minder versies in de taak of kies een grotere schijf.
+Msg.NoDisk.do¦Sluit de schijf aan en start de back-up opnieuw.
+Msg.NoServer.do¦Controleer of het netwerkapparaat aan staat en in het netwerk is, en de gebruikersnaam en het wachtwoord van het doel.
+Msg.NoGoogle¦De map van Google Drive is er niet: {p}
+Msg.NoGoogle.do¦Controleer of Google Drive voor desktop actief en aangemeld is.
+Msg.NoSource¦De map voor de back-up is er niet: {p}
+Msg.NoSource.do¦Controleer of hij is verplaatst of hernoemd, of dat de schijf ontbreekt, en corrigeer de taak.
+Msg.FolderUnread¦{f}: de map kan niet worden gelezen
+Msg.NothingToArchive¦Er is niets te archiveren: geen enkel bestand in de mappen kan worden gelezen.
+Msg.NoSources¦De taak heeft geen mappen voor de back-up.
+Msg.BadArchive¦Het nieuwe archief is niet door de controle gekomen en niet bewaard.
+Msg.BadArchive.do¦Start de back-up opnieuw. Als het weer gebeurt, controleer dan de schijf voor de kopieën.
+Msg.Damaged.do¦Start de back-up opnieuw en controleer de schijf voor de kopieën.
+mail.check¦Wat u kunt controleren:
+mail.late¦{0}: al lang geen geslaagde back-up
+mail.late.intro¦Deze back-ups op de computer {0} hadden gemaakt moeten zijn, maar zijn dat niet:
+mail.late.last¦Laatste geslaagde: {0}.
+mail.late.never¦Nooit gelukt.
+mail.late.do¦Open MaxaBackup, selecteer de taak en bekijk de problemen onderaan het venster.
+mail.day.good¦{0}: alles is goed
+mail.day.bad¦{0}: problemen – {1}
+mail.day.intro¦Dagelijks rapport van de computer {0}, {1}
+mail.day.none¦nog geen back-up
+mail.day.run.Success¦Laatste back-up: {0}, gelukt.
+mail.day.run.Warning¦Laatste back-up: {0}, met waarschuwingen.
+mail.day.run.Error¦Laatste back-up: {0}, MISLUKT.
+mail.day.run.Skipped¦Laatste back-up: {0}, niet gemaakt – de schijf was niet aangesloten.
+mail.day.check¦De controle van de kopieën op {0} vond fouten.
+mail.day.free¦Daar vrij: {0} van {1}
+mail.day.disks.good¦✔ De schijven van de computer: geen problemen gevonden.
+mail.day.disks.unknown¦– De schijven van de computer zijn nog niet gecontroleerd.
+mail.day.end¦Dit rapport komt elke dag. Als het een dag niet komt, controleer dan of {0} aan staat en internet heeft.
+# the bar of the remote desktop
+Red.From¦Externe verbinding van
+Red.Stop¦Verbinding verbreken

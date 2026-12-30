@@ -1,0 +1,557 @@
+# key¦text. \n is a new line (not after another \, as in \\nas), {0} is a value. The same keys in the same order in every language.
+# window
+NewTask¦Nova tarefa
+TaskName¦Nome da tarefa
+Enabled¦Ativa
+Save¦Guardar definições
+TabFolders¦Pastas
+TabRestore¦Restaurar
+TabHistory¦Histórico
+Sources¦Pastas a copiar
+AddFolder¦Adicionar pasta…
+Remove¦Remover
+Exclusions¦Exclusões
+UseDefaults¦Ignorar ficheiros temporários (temporários do Office, Thumbs.db, Temp, node_modules, bin, obj …)
+Patterns¦Regras próprias, uma por linha (p. ex. *.iso, Arquivo 2015/, Projetos/*/bin/)
+MaxSize¦Ignorar ficheiros maiores do que (MB, vazio = sem limite)
+Targets¦Destinos: onde e como esta tarefa é copiada. Uma tarefa pode ter vários destinos com métodos diferentes.
+AddTarget¦Adicionar destino
+VerifyNow¦Verificar as cópias agora
+ColName¦Nome
+ColPlace¦Local
+ColPath¦Pasta
+ColMethod¦Método
+ColVersions¦Versões
+ColSchedule¦Agendamento
+TargetName¦Nome do destino
+Folder¦Pasta para as cópias
+Browse¦Procurar…
+Method¦Método
+DeletedDays¦Manter ficheiros eliminados (dias)
+FullEvery¦Novo arquivo completo a cada (dias)
+Compression¦Compressão 0–9
+ArchivePassword¦Palavra-passe do arquivo (opcional)
+NasUser¦Utilizador do NAS
+NasPassword¦Palavra-passe do NAS
+PasswordSaved¦(guardada – escreva para alterar)
+Serial¦Número de série do disco
+DetectSerial¦Ler do disco da pasta
+Every¦A cada (minutos)
+At¦Às (HH:mm)
+Days¦Dias
+Snapshot¦Copiar ficheiros abertos (instantâneo do Windows)
+RestorePoints¦Pontos de restauro
+RestoreTo¦Restaurar para a pasta…
+RestoreFilter¦Só caminhos que começam por (opcional, p. ex. Contabilidade/2026/)
+RestoreHelp¦Os ficheiros são restaurados para a pasta que escolher, nunca por cima dos originais.
+Refresh¦Atualizar
+ColTime¦Hora
+ColTask¦Tarefa
+ColTarget¦Destino
+ColOperation¦Operação
+ColResult¦Resultado
+ColCopied¦Copiado
+Language¦Idioma
+VerifyEvery¦Verificar cópias antigas a cada (dias)
+RestoreTestEvery¦Teste de restauro a cada (dias)
+SevenZip¦7-Zip (vazio = incluído)
+ServiceOk¦Serviço: em execução
+ServiceDown¦Serviço: parado – as cópias agendadas não são feitas
+Saved¦Definições guardadas.
+SavedNoService¦Definições guardadas no ficheiro; o serviço não está em execução.
+Queued¦Iniciado. Veja o resultado no Histórico.
+SelectTarget¦Selecione primeiro um destino.
+ConfirmDelete¦Eliminar esta tarefa? As cópias já feitas não são eliminadas.
+NewTaskName¦Nova tarefa
+RestoreDone¦Restauro concluído
+EditTarget¦Alterar…
+TargetsHint¦Faça duplo clique numa linha para a alterar.
+NoTargets¦Ainda não há destinos. Prima “Adicionar destino” e escolha onde, como e quando esta tarefa é copiada.
+StepWhere¦1. Onde
+StepHow¦2. Como
+StepWhen¦3. Quando
+Back¦‹ Anterior
+Next¦Seguinte ›
+OkTarget¦OK
+Cancel¦Cancelar
+WhereTitle¦Para onde devem ir as cópias?
+KindLocalHint¦Outro disco ou partição deste computador, p. ex. D:\Backup.
+KindExternalHint¦Disco USB; reconhecido pelo número de série e não pela letra. Pode ser desligado entre cópias.
+KindNasHint¦Pasta de rede \\servidor\pasta com utilizador próprio; não é ligada como letra de unidade.
+KindGoogleHint¦A pasta do Google Drive para computador, p. ex. G:\O meu disco\Backup.
+HowTitle¦Como deve ser copiado?
+MirrorHint¦Os ficheiros tal como estão; abrem-se com o Explorador. Os ficheiros alterados e eliminados são mantidos como versões.
+FullHint¦Um arquivo novo e completo de cada vez. Simples, mas ocupa mais espaço.
+IncrHint¦Um arquivo completo e depois só as alterações desde a última cópia. O mais pequeno; o restauro precisa do completo e de todos os seguintes.
+DiffHint¦Um arquivo completo e depois as alterações desde o último completo. O restauro precisa do completo e do último.
+VersionsMirror¦Versões antigas a manter por ficheiro
+VersionsArchive¦Séries de arquivos completas a manter
+WhenTitle¦Quando deve ser executado?
+DriveScheduleHint¦“Quando o disco é ligado” destina-se a um disco externo.
+TargetNameHint¦Opcional; vazio = método e pasta.
+ErrNoFolder¦Escolha a pasta para as cópias.
+ErrNasPath¦Uma pasta de rede começa por \\, p. ex. \\nas\backup.
+ErrFullPath¦Indique o caminho completo, p. ex. D:\Backup.
+ErrVersions¦Versões: um número de 1 a 1000.
+ErrDays¦Dias: um número inteiro.
+ErrCompression¦Compressão: um número de 0 a 9.
+ErrInterval¦Minutos: um número inteiro.
+ErrTime¦Hora no formato HH:mm, p. ex. 02:00.
+ErrDaysOfWeek¦Escolha pelo menos um dia.
+RestoreTarget¦Destino
+NoPoints¦Ainda não há pontos de restauro para este destino – faça primeiro uma cópia.
+SaveFailed¦Não foi possível guardar as definições: o serviço está parado e a janela não tem permissão para escrever o ficheiro (abra o MaxaBackup como administrador).
+SelectPoint¦Selecione um ponto de restauro.
+ThisComputer¦Este computador
+AddComputer¦Adicionar computador…
+RemoveComputer¦Remover
+RemoteManagement¦Gestão remota…
+ConfirmRemoveComputer¦Remover este computador da lista? Para voltar a geri-lo, terá de o emparelhar de novo.
+RemoteDown¦Sem ligação a {0}
+UpdateTo¦Atualizar para v{0}
+ConfirmUpdate¦Atualizar o MaxaBackup em {0} de v{1} para v{2}?\n\nO instalador está assinado pela Maxa Soft e é verificado nesse computador antes de ser executado. O serviço em {0} reinicia (cerca de um minuto); as definições e as cópias mantêm-se.
+UpdateSending¦A enviar a atualização para {0}…
+UpdateStarted¦{0} está a instalar a v{1}. A ligação volta dentro de cerca de um minuto.
+UpdateDone¦{0} foi atualizado para v{1}.
+RemoteOk¦Ligado a {0}
+RemoteTitle¦Gestão remota
+RemoteIntro¦Outros computadores com o MaxaBackup podem gerir as cópias deste computador: tarefas, destinos, histórico e restauro. Só computadores emparelhados, só a partir da rede local ou de uma VPN, através de uma ligação encriptada.
+RemoteEnable¦Permitir a gestão a partir de outros computadores
+Port¦Porta
+ApplyPort¦Alterar porta
+RemoteListening¦À espera de ligações. Endereço deste computador: {0}, porta {1}.
+RemoteOff¦Desligada – nenhum outro computador se pode ligar.
+RemoteStarting¦A iniciar…
+Fingerprint¦Impressão digital deste computador: {0}
+Pairing¦Emparelhar um computador
+PairingHelp¦Prima “Mostrar código de emparelhamento” (também liga a gestão remota) e escreva o código no outro computador em “Adicionar computador…”. O código funciona uma vez, durante 3 dias, mesmo depois de reiniciar; “Terminar emparelhamento” anula-o.
+ShowCode¦Mostrar código de emparelhamento
+CloseCode¦Terminar emparelhamento
+CodeValidUntil¦Válido até {0}
+PairedWith¦Emparelhado com {0}.
+PairedComputers¦Computadores que podem gerir este
+ColPaired¦Emparelhado
+ColLastSeen¦Última ligação
+Close¦Fechar
+ErrPort¦Porta: um número de 1024 a 65535.
+AddComputerTitle¦Adicionar um computador para gerir
+AddComputerHelp¦No outro computador abra o MaxaBackup → “Gestão remota…”, ligue-a e prima “Mostrar código de emparelhamento”. Depois escreva aqui o endereço e o código.
+Address¦Endereço (IP ou nome do computador)
+PairingCode¦Código de emparelhamento
+ComputerName¦Nome na lista (opcional)
+Pair¦Emparelhar
+Pairing…¦A ligar…
+ErrAddress¦Escreva o endereço do computador.
+ErrCode¦O código tem 12 letras e algarismos, p. ex. ABCD-EFGH-JKLM.
+ChooseFolderOn¦Escolha uma pasta em {0}
+Up¦Acima
+Go¦Ir
+Choose¦Escolher
+NewFolder¦Nova pasta…
+NewFolderTitle¦Nova pasta
+NewFolderIn¦A pasta é criada dentro de {0}
+NewFolderDefault¦Backup
+Create¦Criar
+ErrFolderName¦Este nome não pode ser usado para uma pasta (não permitido: \ / : * ? " < > |, um espaço ou ponto no fim).
+Op.Backup¦Cópia de segurança
+Op.Verify¦Verificação das cópias
+Op.RestoreTest¦Teste de restauro
+Phase.Starting¦A iniciar…
+Phase.Scanning¦À procura de ficheiros nas pastas
+Phase.Copying¦A copiar ficheiros novos e alterados (cada cópia é relida e comparada)
+Phase.Cleaning¦A mover ficheiros eliminados e a remover versões antigas
+Phase.Reading¦A ler os ficheiros que vão para o arquivo
+Phase.Archiving¦O 7-Zip está a criar o arquivo
+Phase.Testing¦O 7-Zip está a testar o novo arquivo
+Phase.Checking¦A comparar o arquivo com os ficheiros
+Phase.Verifying¦A verificar as cópias existentes
+Phase.RestoreTest¦A restaurar alguns ficheiros para uma pasta temporária e a comparar
+ProgressFound¦{0} ficheiros encontrados, {1}
+ProgressFiles¦ficheiro {0} de {1}
+ProgressBytes¦{0} de {1}
+ProgressElapsed¦em curso há {0}
+ProgressNothing¦nada para copiar
+RemoteDesktop¦Ambiente de trabalho remoto
+DesktopTitle¦Ambiente de trabalho remoto – {0}
+DesktopConnecting¦A ligar a {0}…
+DesktopEnded¦A sessão de ambiente de trabalho remoto terminou.
+DesktopTooOld¦{0} tem um MaxaBackup mais antigo, sem ambiente de trabalho remoto. Atualize-o primeiro (“Atualizar para v…” no ecrã inicial).
+Disconnect¦Desligar
+Connecting¦A ligar…
+WaitingCount¦{0} em espera
+TaskOff¦(desativada)
+NoFolders¦ainda sem pastas
+NoTargetsShort¦ainda sem destino
+Never¦nunca
+Today¦hoje {0}
+Tomorrow¦amanhã {0}
+Yesterday¦ontem {0}
+Sched.Manual¦manual
+Sched.Interval¦a cada {0} min
+Sched.Daily¦diariamente {0}
+Sched.Weekly¦{0} {1}
+Sched.OnDriveConnected¦quando o disco é ligado
+Method.Mirror¦Cópia
+Method.FullArchive¦7z completo
+Method.IncrementalArchive¦7z incremental
+Method.DifferentialArchive¦7z diferencial
+ColWhat¦O quê
+ColWhere¦Onde
+ColWhen¦Quando
+ColLast¦Última cópia
+ColNext¦Próxima
+ColNow¦Agora
+Run¦Executar
+NoTasksHere¦Ainda não há tarefas neste computador. Prima “Nova tarefa”.
+TasksHint¦Clique numa tarefa para ver o respetivo disco. “Editar” abre-a.
+GeneralSettings¦Definições gerais…
+GeneralTitle¦Definições gerais de {0}
+GeneralIntro¦Aplicam-se a todas as tarefas deste computador. Uma tarefa pode ter as suas próprias verificações (separador “Verificações” da tarefa).
+SaveTask¦Guardar
+RunTaskNow¦Executar a tarefa agora
+DeleteTaskBtn¦Eliminar a tarefa
+RunTargetNow¦Executar este destino agora
+TabTargetsSchedule¦Destinos e agendamento
+TabChecks¦Verificações
+ChecksIntro¦Com que frequência o serviço verifica as cópias desta tarefa: lê as cópias antigas e compara-as, e restaura alguns ficheiros para uma pasta temporária.
+ChecksZero¦0 = nunca.
+UseComputerDefault¦Como nas definições gerais ({0} dias)
+ConfirmSaveChanges¦A tarefa tem alterações não guardadas. Guardar?
+ErrTaskName¦Dê um nome à tarefa.
+ErrChecksDays¦Os dias têm de ser um número inteiro de 0 a 3650.
+TaskOn¦em {0}
+QueuedTask¦A tarefa está na fila. O progresso é mostrado no ecrã inicial.
+NeedSaveTask¦Prima “Guardar” para manter a alteração.
+Restoring¦A restaurar… pode demorar algum tempo.
+DestinationKind.LocalFolder¦Disco deste computador
+DestinationKind.ExternalDrive¦Disco externo
+DestinationKind.NetworkShare¦Pasta de rede (NAS)
+DestinationKind.GoogleDrive¦Google Drive
+BackupMethod.Mirror¦Cópia dos ficheiros (com versões)
+BackupMethod.FullArchive¦7-Zip: arquivo completo de cada vez
+BackupMethod.IncrementalArchive¦7-Zip: incremental
+BackupMethod.DifferentialArchive¦7-Zip: diferencial
+ScheduleKind.Manual¦Só manualmente
+ScheduleKind.Interval¦A cada N minutos
+ScheduleKind.Daily¦Todos os dias
+ScheduleKind.Weekly¦Dias da semana escolhidos
+ScheduleKind.OnDriveConnected¦Quando o disco é ligado
+RunStatus.Success¦✔ Êxito
+RunStatus.Warning¦⚠ Aviso
+RunStatus.Error¦✖ Erro
+RunStatus.Skipped¦– Ignorado
+DiskLine¦{0}: {1}, livre {2} ({3:0} % ocupado)
+DiskFits¦As pastas da tarefa têm cerca de {0}: o espaço livre chega para cerca de {1} cópias completas.
+DiskUnknown¦O tamanho deste disco não é conhecido agora (inacessível).
+DiskType.Fixed¦disco
+DiskType.Removable¦disco amovível
+DiskType.Network¦rede
+DiskType.CDRom¦CD/DVD
+DiskType.Ram¦disco RAM
+FolderOnThisDisk¦Esta pasta está em {0}
+WizardTitle¦Nova tarefa em {0}
+WizStepName¦1. Nome
+WizStepFolders¦2. Pastas
+WizStepTargets¦3. Para onde
+WizStepChecks¦4. Verificações
+WizStepSummary¦5. Resumo
+WizNameTitle¦O que vai guardar esta tarefa?
+WizNameHint¦Um nome curto, p. ex. “Contabilidade”. As cópias ficam numa pasta com o mesmo nome.
+WizFoldersTitle¦Que pastas são copiadas?
+WizFoldersHint¦Adicione uma ou mais pastas de {0}. Tudo o que contêm é guardado, exceto ficheiros temporários e inúteis.
+RemoveFolder¦Remover
+Measuring¦A medir as pastas…
+Measured¦{0} ficheiros, {1}
+MeasuredIncomplete¦pelo menos {0} ficheiros, {1} – há mais, contar todos demorava demasiado
+MeasureOld¦O tamanho é mostrado quando {0} tiver o MaxaBackup 0.4 ou mais recente.
+WizTargetsTitle¦Onde, como e quando são feitas as cópias?
+WizTargetsHint¦Adicione pelo menos um destino: um local, um método e um agendamento. Mais tarde pode adicionar outros na janela da tarefa.
+WizChecksTitle¦Verificações das cópias
+WizChecksHint¦Cada cópia nova é sempre verificada logo a seguir. Aqui: com que frequência as cópias mais antigas são relidas e alguns ficheiros são restaurados como teste.
+WizSummaryTitle¦Verificar e guardar
+SumName¦Tarefa
+SumFolders¦Pastas
+SumTargets¦Destinos
+SumChecks¦Verificações
+SumChecksValue¦cópias antigas a cada {0} dias, teste de restauro a cada {1} dias
+SaveAndRun¦Guardar e executar agora
+ErrNoSources¦Adicione pelo menos uma pasta.
+ErrNoTargets¦Adicione pelo menos um destino.
+EditTargetShort¦Alterar…
+RemoveTargetShort¦Remover
+Statistics¦Estatísticas
+StatsTitle¦Estatísticas – {0}
+StOld¦Esta execução foi feita por um MaxaBackup mais antigo (anterior a 0.4): só se conhecem os números básicos.
+StWhen¦Quando
+StDuration¦Duração
+StTrigger¦Iniciado
+StResult¦Resultado
+StSource¦Pastas da tarefa
+StSourceValue¦{0} ficheiros, {1}
+StFiles¦Ficheiros nesta execução
+StFilesValue¦{0} copiados · {1} sem alterações · {2} removidos · {3} ignorados
+StArchive¦Ficheiro de arquivo
+StCompressionValue¦{0} → {1} ({2:0} % do original)
+StSpeed¦Velocidade
+StSpeedValue¦{0} por segundo · {1} ficheiros por segundo
+StPhases¦Passos
+StCpu¦Processador
+StCpuValue¦MaxaBackup + 7-Zip: média {0:0.#} %, máximo {1:0.#} % do computador ({2} núcleos, {3:0.#} s de tempo de processador)\nComputador inteiro: média {4:0.#} %, máximo {5:0.#} %
+StMemory¦Memória
+StMemoryValue¦MaxaBackup + 7-Zip: até {0}\nComputador inteiro: até {1} % de {2} em uso
+StIo¦Lido / escrito
+StDest¦Disco de destino
+StDestValue¦livre antes {0}, depois {1} (de {2})
+StDestFits¦chega para cerca de mais {0} arquivos deste tamanho
+StLargestFiles¦Maiores ficheiros
+StLargestFolders¦Maiores pastas
+StHistory¦Execuções anteriores deste destino
+StHistoryHint¦Um salto repentino no tempo ou no tamanho pode indicar um problema – ou um vírus que encripta ficheiros.
+StColWhen¦Quando
+StColTime¦Tempo
+StColSize¦Tamanho
+StColFiles¦Ficheiros
+StSchedule¦pelo agendamento
+StDiskConnected¦ao ligar o disco
+StByHand¦manualmente
+StByHandFrom¦manualmente a partir de {0}
+StPeriodic¦verificação periódica
+StNoRun¦Selecione primeiro uma execução na lista.
+PhaseShort.Starting¦Início
+PhaseShort.Scanning¦Procura
+PhaseShort.Copying¦Cópia
+PhaseShort.Cleaning¦Limpeza
+PhaseShort.Reading¦Leitura
+PhaseShort.Archiving¦Arquivo 7-Zip
+PhaseShort.Testing¦Teste 7-Zip
+PhaseShort.Checking¦Comparação
+PhaseShort.Verifying¦Verificação
+PhaseShort.RestoreTest¦Teste de restauro
+Edit¦Editar
+Pause¦Pausa
+Resume¦Continuar
+Paused¦em pausa
+PausedSince¦Em pausa desde {0}. As outras tarefas deste computador esperam até premir “Continuar”.
+PauseDone¦{0}: em pausa
+ResumeDone¦{0}: continua
+NeedsUpdate¦{0} tem um MaxaBackup mais antigo que não consegue fazer isto. Atualize-o primeiro.
+LeftWhole¦faltam cerca de {0} (até às {1})
+LeftStep¦este passo: faltam cerca de {0}; o tempo total será conhecido após a primeira execução completa
+LeftSoon¦a terminar…
+LeftUnknown¦tempo restante: a calcular…
+LeftShort¦faltam {0}
+GaugeCpu¦Processador
+GaugeMemory¦Memória
+MemoryOf¦{0} de {1}
+LoadOld¦conhecido após atualizar esse computador
+SelectTaskHint¦Clique numa tarefa acima para ver quão cheio está o disco com as suas cópias.
+DiskFreeOf¦livre {0} de {1}
+DiskAsOf¦em {0}
+DiskUnknownShort¦inacessível agora
+DiskMeasuring¦a medir…
+ProblemsTitle¦Problemas nas últimas execuções
+ProblemsNone¦Sem erros nas últimas execuções.
+ProblemSkipped¦Ficheiros ignorados: {0}
+ProblemMore¦… e mais {0} (separador “Histórico” da tarefa)
+NoHistoryYet¦Esta tarefa ainda não fez nenhuma cópia.
+# help, and the window since 0.6.0
+Help¦Ajuda
+Donate¦Apoiar
+DonateText¦O MaxaBackup é gratuito. Se lhe for útil, pode apoiá-lo na sua página.
+About¦Acerca
+AboutText¦MaxaBackup {0} · Maxa Soft. Contém o 7-Zip (Igor Pavlov, GNU LGPL).
+Website¦Site
+CheckUpdates¦Procurar atualizações
+UpdateChecking¦A procurar…
+UpToDate¦Tem a versão mais recente ({0}).
+UpdateInstalling¦Está a ser instalada uma nova versão. Esta janela fecha-se; volte a abrir o MaxaBackup dentro de cerca de um minuto.
+UpdateWaits¦Há uma nova versão pronta. É instalada quando não houver nenhuma cópia nem restauro em curso.
+UpdateFailed¦A procura não teve êxito. Tente mais tarde.
+H1_T¦O que faz o MaxaBackup
+H1_B¦O MaxaBackup guarda cópias das suas pastas noutro disco, num disco USB, numa pasta de rede (NAS) ou na pasta do Google Drive. Trabalha segundo um agendamento, mesmo sem ninguém com sessão iniciada, porque o trabalho é feito por um serviço do Windows. A janela só mostra e configura; pode fechá-la.\nCada cópia nova é relida e comparada com o original.
+H2_T¦A primeira tarefa
+H2_B¦Prima “Nova tarefa” e siga os cinco passos: um nome, as pastas, para onde vão as cópias, as verificações e um resumo. “Guardar e executar agora” faz logo a primeira cópia.\nPara alterar uma tarefa mais tarde, prima “Editar” ou faça duplo clique nela. Eliminar uma tarefa não elimina as suas cópias.
+H3_T¦Para onde vão as cópias
+H3_B¦Uma tarefa pode ter vários destinos, por exemplo um segundo disco e um NAS.\nDisco deste computador: protege contra enganos, mas não se o próprio disco avariar.\nDisco externo: reconhecido pelo número de série, por isso a letra pode mudar.\nPasta de rede (NAS): com o seu próprio utilizador e sem letra de unidade, para que um vírus que procura unidades não a veja. Os nomes demasiado longos para o NAS são encurtados lá; o restauro devolve os nomes completos.\nGoogle Drive: a pasta do programa Google Drive neste computador.\nPen USB: só como cópia adicional, nunca como única; pode avariar sem aviso.\nDepois de copiar para um disco externo, desligue-o e guarde-o noutro lugar: assim um vírus ou um incêndio não o atinge.
+H4_T¦Como copia
+H4_B¦Cópia dos ficheiros: os ficheiros tal como estão, pode abri-los no Explorador. Os ficheiros alterados e eliminados são mantidos como versões antigas.\n7-Zip completo: um arquivo novo e completo de cada vez.\n7-Zip incremental: um arquivo completo e depois só o que mudou desde a última cópia. O mais pequeno.\n7-Zip diferencial: um arquivo completo e depois tudo o que mudou desde esse completo. O restauro precisa só de dois ficheiros.\nUma compressão maior exige mais tempo e memória. Para fotografias, vídeos e ficheiros PDF basta 1. Um arquivo pode ter palavra-passe; sem ela ninguém, nem nós, o consegue abrir.\nOs ficheiros abertos noutro programa são lidos de um instantâneo que o Windows cria durante a cópia. Funciona com discos internos e externos em NTFS ou ReFS; nos outros casos os ficheiros são lidos diretamente. A opção está nas definições do destino.
+H5_T¦Agendamento e exclusões
+H5_B¦Cada destino tem o seu agendamento: manual, a cada N minutos, todos os dias, em dias escolhidos ou quando o disco externo é ligado. Uma execução perdida porque o computador estava desligado começa quando ele voltar a ser ligado.\nAs tarefas são executadas uma após a outra. Os ficheiros temporários são ignorados; no separador “Pastas” pode adicionar regras próprias e um limite de tamanho.
+H6_T¦O ecrã inicial
+H6_B¦Cada computador é mostrado com as suas tarefas. “Executar” inicia uma tarefa agora. “Pausa” interrompe-a por algum tempo e “Continuar” retoma no mesmo ponto; entretanto as outras tarefas desse computador esperam. Enquanto uma tarefa decorre, vê o passo, a percentagem e o tempo restante.\nOs mostradores em baixo indicam o processador e a memória. Clique numa tarefa para ver quão cheio está o disco com as suas cópias e o que correu mal nas últimas execuções; pode copiar esse texto.\nPor baixo estão os discos do computador. Um disco novo aparece sozinho. Um disco interno ou um local de rede que desapareceu fica a vermelho até voltar ou até o eliminar da lista com ✕. Os discos externos e as pens USB só aparecem enquanto estão ligados.
+H7_T¦Verificações
+H7_B¦Uma cópia que não se consegue ler é pior do que nenhuma, porque conta com ela. Por isso, além de verificar cada cópia nova, o MaxaBackup relê de tempos a tempos as cópias antigas e restaura alguns ficheiros como teste. A frequência define-se para todas as tarefas em “Definições gerais…” ou para uma só tarefa no separador “Verificações”.
+H8_T¦Restaurar ficheiros
+H8_B¦Abra a tarefa, separador “Restaurar”, escolha o destino e o momento e prima “Restaurar para a pasta…”. Os ficheiros vão para a pasta que escolher, nunca por cima dos originais. Para restaurar só uma parte, escreva o início do caminho.\nSem o MaxaBackup: uma cópia dos ficheiros abre-se no Explorador (pasta “current”), um arquivo abre-se com o 7-Zip.
+H9_T¦Histórico e estatísticas
+H9_B¦O separador “Histórico” de uma tarefa lista cada execução com as suas mensagens. “Estatísticas” mostra o tempo de cada passo, o tamanho e a velocidade, o processador e a memória usados, o espaço livre antes e depois, os maiores ficheiros e pastas e as execuções anteriores. Um salto repentino no tamanho ou no tempo pode indicar um problema, até um vírus que encripta ficheiros.
+H10_T¦Gerir outros computadores
+H10_B¦A partir de uma janela pode gerir o MaxaBackup noutros computadores, por exemplo num servidor.\n1. No outro computador: “Gestão remota…” e “Mostrar código de emparelhamento”.\n2. Aqui: “Adicionar computador…”, o endereço e o código.\nAs tarefas desse computador aparecem então aqui, e “Ambiente de trabalho remoto” mostra o seu ecrã; nesse ecrã uma barra vermelha indica quem está ligado. Só funciona na rede local ou através de uma VPN e só entre computadores emparelhados.
+H11_T¦Atualizações
+H11_B¦O MaxaBackup atualiza-se sozinho e em silêncio. Uma vez por dia o serviço pergunta a maxasoft.app se há uma versão mais recente; só são enviados o nome e a versão do programa. Um ficheiro só é instalado se tiver a assinatura da Maxa Soft, e nunca durante uma cópia, um restauro ou enquanto trabalha na janela. Se a nova versão não arrancar, a anterior volta. As definições e as cópias mantêm-se.\nCom “Procurar atualizações” em baixo pode verificar de imediato.
+H13_T¦Se algo não estiver bem
+H13_B¦“Serviço: parado”: abra o programa “Serviços” do Windows e inicie o MaxaBackup, ou reinicie o computador.\n“Ficheiros ignorados”: outro programa estava a usá-los ou não havia permissão; são copiados na próxima execução, se puderem ser lidos.\n“O ficheiro mudou enquanto era arquivado”: alguém estava a trabalhar nele; volta a ser copiado da próxima vez. O melhor é uma hora em que ninguém trabalhe.\n“O disco está cheio”: mantenha menos versões ou arquivos no destino.\nSem ligação a outro computador: verifique se está ligado, se a gestão remota está ativa nele e se está na mesma rede ou VPN.\nDe vez em quando restaure você mesmo um ficheiro: só então sabe que a sua cópia de segurança funciona.
+H12_T¦Discos, RAID e e-mail
+H12_B¦Uma vez por dia o MaxaBackup examina os discos do computador e um RAID feito pelo Windows. A luz no botão “Discos” está verde quando nada foi encontrado, amarela para um aviso e vermelha para um problema; prima-o para ver o que é e o que fazer.\nLembra-se de como as coisas estavam: um disco em falta ou um espelho que já não existe também é comunicado.\nO que o Windows não mostra, como os discos dentro de um NAS ou um RAID feito por um controlador, é indicado como não visível; isso não significa que esteja em ordem.\nEm “Definições gerais…” pode ativar “Notificações por e-mail…”: uma mensagem quando uma cópia falha ou um disco tem um problema. Ninguém consegue enviar uma mensagem de um computador desligado, por isso olhe para a janela de vez em quando.\nA mensagem diz em palavras simples o que correu mal e o que verificar. Aí também pode escolher uma mensagem quando uma tarefa agendada está há demasiado tempo sem uma cópia bem-sucedida, e um relatório diário à hora que definir.
+Disks¦Discos
+DisksTitle¦Discos de {0}
+DisksGood¦Não foi encontrado nenhum problema.
+DisksNotYet¦Os discos ainda não foram verificados.
+DisksChecked¦Verificado {0}
+DisksCheckNow¦Verificar agora
+DisksKnown¦Já sei disto
+DisksKnownMark¦(já sabe disto)
+DisksRaid¦RAID do Windows
+DisksNoRaid¦O Windows não tem aqui nenhum RAID.
+DisksNotVisible¦O que não é visível daqui
+DiskOk¦em ordem
+DiskAttention¦precisa de atenção
+DiskNoData¦estado ilegível
+DiskCounters¦setores substituídos {0}, ilegíveis {1}, erros de ligação {2}
+ArrayState.Good¦em ordem
+ArrayState.Rebuilding¦a ser copiado
+ArrayState.Degraded¦sem reserva
+ArrayState.Failed¦avariado
+ArrayState.Unknown¦desconhecido
+MailButton¦Notificações por e-mail…
+MailTitle¦Notificações por e-mail de {0}
+MailIntro¦Recebe uma mensagem quando uma cópia falha ou um disco tem um problema. É enviada pela sua própria conta de correio, diretamente desse computador. O Gmail e muitos outros exigem uma “palavra-passe de aplicação” criada na conta, e não a habitual.
+MailEnabled¦Enviar notificações por e-mail
+MailServer¦Servidor de envio de correio (p. ex. smtp.gmail.com)
+MailPort¦Porta (normalmente 587)
+MailTls¦Ligação encriptada (TLS)
+MailUser¦Nome de utilizador
+MailPassword¦Palavra-passe
+MailFrom¦De (vazio = o nome de utilizador)
+MailTo¦Para
+MailWhen¦Quando
+NotifyLevel.ErrorsOnly¦Erros e problemas de discos
+NotifyLevel.ErrorsAndWarnings¦Também quando uma cópia termina com avisos
+NotifyLevel.Always¦Depois de cada cópia
+MailTest¦Enviar mensagem de teste
+MailTestOk¦Enviada. Veja a sua caixa de correio, também no spam.
+MailTesting¦A enviar…
+MailLastError¦Não foi possível enviar a última mensagem: {0}
+MailNoServer¦Escreva o servidor de envio de correio.
+MailBadPort¦A porta é um número de 1 a 65535.
+MailNoTo¦Escreva um endereço válido em “Para”.
+MailNoFrom¦Escreva um endereço válido em “De”.
+MailPasswordAgain¦O servidor é outro: escreva de novo a palavra-passe.
+MailDaily¦Um breve relatório todos os dias, mesmo quando tudo está bem
+MailDailyTime¦Às (hh:mm)
+MailLate¦Avisar quando uma tarefa agendada está sem uma cópia bem-sucedida há este número de horas (0 = nunca)
+MailBadHours¦As horas são um número de 0 a 8760.
+DiskGone¦em falta
+DiskNobody¦ninguém tem sessão iniciada
+DiskReachable¦acessível
+DiskSeen¦Visto pela última vez: {0}
+DiskForget¦Eliminar da lista
+DiskForgetAsk¦Eliminar {0} da lista? Nada no disco é alterado. Se voltar a ser ligado, reaparece.
+Storage.Unknown¦disco
+Storage.Internal¦disco interno
+Storage.External¦disco externo
+Storage.Flash¦pen USB
+Storage.Network¦local de rede
+Storage.Other¦disco virtual ou na nuvem
+FlashTitle¦Pen USB
+FlashWarning¦Uma pen USB não é um lugar seguro para uma cópia de segurança. Pode avariar sem aviso e perde-se facilmente. Use-a só como cópia adicional e mantenha a principal noutro disco ou na rede.
+FlashOther¦Escolher outro local
+FlashGo¦Continuar com a pen USB
+OnlyFlash¦⚠ só numa pen USB
+ExternalAdvice¦Depois da cópia, desligue o disco e guarde-o noutro lugar.
+# service: findings, mails, messages
+disk.failing¦O disco {0} indica que está prestes a avariar.
+disk.failing.do¦Faça já uma nova cópia para outro disco e substitua este.
+disk.bad¦O disco {0} tem {1} setores que não consegue ler.
+disk.bad.do¦Alguns ficheiros podem já estar danificados. Verifique as suas cópias e pense em substituir o disco.
+disk.warning¦O Windows tem um aviso para o disco {0}.
+disk.warning.do¦Certifique-se de que os seus ficheiros têm uma cópia noutro disco e vigie-o.
+disk.realloc¦O disco {0} substituiu {1} setores gastos por setores de reserva.
+disk.realloc.do¦Ainda funciona. Se o número aumentar, substitua o disco.
+disk.cable¦A ligação do disco {0} teve {1} novos erros.
+disk.cable.do¦Normalmente é o cabo: desligue o computador, encaixe-o bem ou substitua-o.
+disk.missing¦O disco {0} já não está presente.
+disk.missing.do¦Se foi você que o retirou, prima “Já sei disto”. Caso contrário, verifique os cabos: pode ter avariado.
+raid.degraded¦O RAID {0} funciona sem reserva: um dos seus discos saiu do conjunto.
+raid.degraded.do¦Os seus ficheiros ainda existem, mas a próxima avaria perde-os. Faça já uma cópia e substitua o disco avariado.
+raid.failed¦O RAID {0} avariou.
+raid.failed.do¦Não escreva nele. Restaure os ficheiros de uma cópia noutro disco ou consulte um especialista.
+raid.rebuilding¦O RAID {0} está a copiar-se para um disco.
+raid.rebuilding.do¦Até terminar não há reserva. Não desligue o computador; pode demorar muitas horas.
+raid.gone¦O RAID {0} já não existe.
+raid.gone.do¦Os ficheiros estão só num disco. Se foi você que removeu o RAID, prima “Já sei disto”; caso contrário, mande configurá-lo de novo.
+raid.split¦{0} são as duas metades de um espelho que foi separado.
+raid.split.do¦Só uma delas tem os ficheiros mais recentes e já nada é espelhado. Configure de novo o espelho (isto apaga a metade antiga) ou prima “Já sei disto”.
+disk.unused¦Há um volume de {0} sem letra que ninguém usa.
+disk.unused.do¦Poderia guardar as suas cópias. Veja primeiro se tem ficheiros antigos.
+copy.samedisk¦As únicas cópias de {0} (tarefa “{1}”) estão no mesmo disco.
+copy.samedisk.do¦Se ele avariar, perde-se tudo. Adicione um destino noutro disco ou num NAS.
+note.disks¦Não foi possível ler os discos deste computador.
+note.arrays¦Não foi possível saber se o Windows tem aqui um RAID.
+note.smart¦Não é possível ler o estado do disco {0}.
+note.controller¦Há um controlador RAID. Um RAID feito por ele só é visível no programa do fabricante.
+note.nas¦Os discos dentro do NAS ({0}) não são visíveis daqui. Veja na página do próprio NAS e ative as notificações por e-mail dele.
+mail.disk¦{0}: verifique os discos
+mail.disk.intro¦O MaxaBackup encontrou isto no computador {0}:
+mail.failed¦{0}: a cópia “{1}” falhou
+mail.warned¦{0}: a cópia “{1}” terminou com avisos
+mail.ok¦{0}: a cópia “{1}” foi bem-sucedida
+mail.run¦Destino: {0}\nInício: {1}\nFicheiros copiados: {2}, ignorados: {3}
+mail.more¦… e mais {0}. Está tudo no histórico da tarefa.
+mail.quiet¦Se isto continuar, recebe uma mensagem por dia sobre o assunto.
+mail.test¦{0}: mensagem de teste
+mail.test.body¦As notificações por e-mail do MaxaBackup em {0} funcionam.
+Msg.Cancelled¦Interrompido antes de terminar (serviço parado, atualização ou reinício).
+Msg.Denied¦{f}: acesso negado
+Msg.NoFolder¦{f}: não foi possível criar a pasta para a cópia
+Msg.NotFound¦{f}: ficheiro não encontrado
+Msg.InUse¦{f}: aberto noutro programa
+Msg.BadName¦{f}: o nome não é aceite no destino (normalmente demasiado longo)
+Msg.Full¦{f}: o disco está cheio
+Msg.Changed¦{f}: mudou enquanto era copiado; volta a ser copiado da próxima vez
+Msg.NoMatch¦{f}: não corresponde ao que está registado em {a}
+Msg.Differs¦{f}: diferente do original no arquivo
+Msg.Missing¦{f}: em falta na cópia
+Msg.Damaged¦{f}: a cópia está danificada
+Msg.NoDisk¦O disco externo não está ligado.
+Msg.NoServer¦Sem ligação a {p}: {m}
+Msg.NoPlace¦O local das cópias está inacessível: {p}
+Msg.NoPlace.do¦Verifique se esse disco ou pasta de rede existe e está ligado e se o caminho na tarefa está certo.
+Msg.PlaceDenied¦Acesso negado ao local das cópias: {p}
+Msg.PlaceDenied.do¦Verifique o nome de utilizador e a palavra-passe do destino e as suas permissões nesta pasta.
+Msg.PlaceFull¦O disco das cópias está cheio.
+Msg.PlaceFull.do¦Liberte espaço nele, mantenha menos versões na tarefa ou escolha um disco maior.
+Msg.NoDisk.do¦Ligue o disco e inicie a cópia de novo.
+Msg.NoServer.do¦Verifique se o dispositivo de rede está ligado e na rede, e o nome de utilizador e a palavra-passe do destino.
+Msg.NoGoogle¦A pasta do Google Drive não está presente: {p}
+Msg.NoGoogle.do¦Verifique se o Google Drive para computador está a funcionar e com sessão iniciada.
+Msg.NoSource¦A pasta a copiar não está presente: {p}
+Msg.NoSource.do¦Verifique se foi movida ou mudou de nome, ou se falta o disco, e corrija a tarefa.
+Msg.FolderUnread¦{f}: não é possível ler a pasta
+Msg.NothingToArchive¦Não há nada para arquivar: nenhum ficheiro das pastas pode ser lido.
+Msg.NoSources¦A tarefa não tem pastas para copiar.
+Msg.BadArchive¦O novo arquivo não passou na verificação e não foi mantido.
+Msg.BadArchive.do¦Inicie a cópia de novo. Se voltar a acontecer, verifique o disco das cópias.
+Msg.Damaged.do¦Inicie a cópia de novo e verifique o disco das cópias.
+mail.check¦O que verificar:
+mail.late¦{0}: sem cópias bem-sucedidas há muito tempo
+mail.late.intro¦Estas cópias no computador {0} deviam ter sido feitas e não foram:
+mail.late.last¦Última bem-sucedida: {0}.
+mail.late.never¦Nunca teve êxito.
+mail.late.do¦Abra o MaxaBackup, selecione a tarefa e veja os problemas na parte de baixo da janela.
+mail.day.good¦{0}: está tudo bem
+mail.day.bad¦{0}: problemas – {1}
+mail.day.intro¦Relatório diário do computador {0}, {1}
+mail.day.none¦ainda sem cópias
+mail.day.run.Success¦Última cópia: {0}, bem-sucedida.
+mail.day.run.Warning¦Última cópia: {0}, com avisos.
+mail.day.run.Error¦Última cópia: {0}, FALHOU.
+mail.day.run.Skipped¦Última cópia: {0}, não foi feita – o disco não estava ligado.
+mail.day.check¦A verificação das cópias de {0} encontrou erros.
+mail.day.free¦Livre no destino: {0} de {1}
+mail.day.disks.good¦✔ Os discos do computador: nenhum problema encontrado.
+mail.day.disks.unknown¦– Os discos do computador ainda não foram verificados.
+mail.day.end¦Este relatório chega todos os dias. Se um dia não chegar, verifique se {0} está ligado e tem internet.
+# the bar of the remote desktop
+Red.From¦Ligação remota de
+Red.Stop¦Desligar

@@ -1,0 +1,557 @@
+# key¦text. \n is a new line (not after another \, as in \\nas), {0} is a value. The same keys in the same order in every language.
+# window
+NewTask¦New task
+TaskName¦Task name
+Enabled¦Enabled
+Save¦Save settings
+TabFolders¦Folders
+TabRestore¦Restore
+TabHistory¦History
+Sources¦Folders to back up
+AddFolder¦Add folder…
+Remove¦Remove
+Exclusions¦Exclusions
+UseDefaults¦Skip temporary files (Office temp files, Thumbs.db, Temp, node_modules, bin, obj …)
+Patterns¦Own rules, one per line (e.g. *.iso, Archive 2015/, Projects/*/bin/)
+MaxSize¦Skip files larger than (MB, empty = no limit)
+Targets¦Targets: where and how this task is copied. One task can have several targets with different methods.
+AddTarget¦Add target
+VerifyNow¦Check copies now
+ColName¦Name
+ColPlace¦Place
+ColPath¦Folder
+ColMethod¦Method
+ColVersions¦Versions
+ColSchedule¦Schedule
+TargetName¦Target name
+Folder¦Folder for the copies
+Browse¦Browse…
+Method¦Method
+DeletedDays¦Keep deleted files (days)
+FullEvery¦New full archive every (days)
+Compression¦Compression 0–9
+ArchivePassword¦Archive password (optional)
+NasUser¦NAS user
+NasPassword¦NAS password
+PasswordSaved¦(saved – type to change)
+Serial¦Disk serial
+DetectSerial¦Read from the folder's disk
+Every¦Every (minutes)
+At¦At (HH:mm)
+Days¦Days
+Snapshot¦Copy open files (Windows snapshot)
+RestorePoints¦Restore points
+RestoreTo¦Restore to folder…
+RestoreFilter¦Only paths starting with (optional, e.g. Accounting/2026/)
+RestoreHelp¦Files are restored into the folder you choose, never over the originals.
+Refresh¦Refresh
+ColTime¦Time
+ColTask¦Task
+ColTarget¦Target
+ColOperation¦Operation
+ColResult¦Result
+ColCopied¦Copied
+Language¦Language
+VerifyEvery¦Check old copies every (days)
+RestoreTestEvery¦Restore test every (days)
+SevenZip¦7-Zip (empty = bundled)
+ServiceOk¦Service: running
+ServiceDown¦Service: not running – backups on schedule do not run
+Saved¦Settings saved.
+SavedNoService¦Settings saved to the file; the service is not running.
+Queued¦Started. See History for the result.
+SelectTarget¦Select a target first.
+ConfirmDelete¦Delete this task? The copies already made are not deleted.
+NewTaskName¦New task
+RestoreDone¦Restore finished
+EditTarget¦Change…
+TargetsHint¦Double-click a row to change it.
+NoTargets¦No targets yet. Press “Add target” and choose where, how and when this task is copied.
+StepWhere¦1. Where
+StepHow¦2. How
+StepWhen¦3. When
+Back¦‹ Back
+Next¦Next ›
+OkTarget¦OK
+Cancel¦Cancel
+WhereTitle¦Where should the copies go?
+KindLocalHint¦Another disk or partition of this computer, e.g. D:\Backup.
+KindExternalHint¦USB disk; recognised by its serial number, not by the letter. It can be disconnected between backups.
+KindNasHint¦Network folder \\server\folder with its own user; it is not mapped as a drive letter.
+KindGoogleHint¦The Google Drive for desktop folder, e.g. G:\My Drive\Backup.
+HowTitle¦How should it be copied?
+MirrorHint¦The files as they are; open with Explorer. Changed and deleted files are kept as versions.
+FullHint¦A whole new archive every time. Simple, but takes the most space.
+IncrHint¦A full archive, then only the changes since the last backup. Smallest; restore needs the full one and all after it.
+DiffHint¦A full archive, then the changes since the last full one. Restore needs the full one and the last one.
+VersionsMirror¦Old versions to keep per file
+VersionsArchive¦Full archive chains to keep
+WhenTitle¦When should it run?
+DriveScheduleHint¦“When the disk is connected” is meant for an external disk.
+TargetNameHint¦Optional; empty = method and folder.
+ErrNoFolder¦Choose the folder for the copies.
+ErrNasPath¦A network folder starts with \\, e.g. \\nas\backup.
+ErrFullPath¦Give the full path, e.g. D:\Backup.
+ErrVersions¦Versions: a number from 1 to 1000.
+ErrDays¦Days: a whole number.
+ErrCompression¦Compression: a number from 0 to 9.
+ErrInterval¦Minutes: a whole number.
+ErrTime¦Time as HH:mm, e.g. 02:00.
+ErrDaysOfWeek¦Choose at least one day.
+RestoreTarget¦Target
+NoPoints¦No restore points for this target yet – run a backup first.
+SaveFailed¦The settings could not be saved: the service is not running and the window has no right to write the file (start MaxaBackup as administrator).
+SelectPoint¦Select a restore point.
+ThisComputer¦This computer
+AddComputer¦Add computer…
+RemoveComputer¦Remove
+RemoteManagement¦Remote management…
+ConfirmRemoveComputer¦Remove this computer from the list? To manage it again it has to be paired again.
+RemoteDown¦No connection to {0}
+UpdateTo¦Update to v{0}
+ConfirmUpdate¦Update MaxaBackup on {0} from v{1} to v{2}?\n\nThe installer is signed by Maxa Soft and is checked there before it runs. The service on {0} restarts (about a minute); settings and copies stay.
+UpdateSending¦Sending the update to {0}…
+UpdateStarted¦{0} is installing v{1}. The connection comes back in about a minute.
+UpdateDone¦{0} is updated to v{1}.
+RemoteOk¦Connected to {0}
+RemoteTitle¦Remote management
+RemoteIntro¦Other computers with MaxaBackup can manage the backups of this computer: tasks, targets, history and restore. Only paired computers, only from the local network or a VPN, over an encrypted connection.
+RemoteEnable¦Allow management from other computers
+Port¦Port
+ApplyPort¦Change port
+RemoteListening¦Waiting for connections. Address of this computer: {0}, port {1}.
+RemoteOff¦Switched off – no other computer can connect.
+RemoteStarting¦Starting…
+Fingerprint¦Fingerprint of this computer: {0}
+Pairing¦Pair a computer
+PairingHelp¦Press “Show pairing code” (it also switches remote management on) and type the code on the other computer in “Add computer…”. The code works once, for 3 days, also after a restart; “Close pairing” cancels it.
+ShowCode¦Show pairing code
+CloseCode¦Close pairing
+CodeValidUntil¦Valid until {0}
+PairedWith¦Paired with {0}.
+PairedComputers¦Computers that may manage this one
+ColPaired¦Paired
+ColLastSeen¦Last connection
+Close¦Close
+ErrPort¦Port: a number from 1024 to 65535.
+AddComputerTitle¦Add a computer to manage
+AddComputerHelp¦On the other computer open MaxaBackup → “Remote management…”, switch it on and press “Show pairing code”. Then type its address and the code here.
+Address¦Address (IP or computer name)
+PairingCode¦Pairing code
+ComputerName¦Name in the list (optional)
+Pair¦Pair
+Pairing…¦Connecting…
+ErrAddress¦Type the address of the computer.
+ErrCode¦The code has 12 letters and digits, e.g. ABCD-EFGH-JKLM.
+ChooseFolderOn¦Choose a folder on {0}
+Up¦Up
+Go¦Go
+Choose¦Choose
+NewFolder¦New folder…
+NewFolderTitle¦New folder
+NewFolderIn¦The folder is made inside {0}
+NewFolderDefault¦Backup
+Create¦Create
+ErrFolderName¦This name cannot be used for a folder (not allowed: \ / : * ? " < > |, a space or dot at the end).
+Op.Backup¦Backup
+Op.Verify¦Check of the copies
+Op.RestoreTest¦Restore test
+Phase.Starting¦Starting…
+Phase.Scanning¦Looking for files in the folders
+Phase.Copying¦Copying new and changed files (each copy is read back and compared)
+Phase.Cleaning¦Moving deleted files and removing old versions
+Phase.Reading¦Reading the files that go into the archive
+Phase.Archiving¦7-Zip is packing the archive
+Phase.Testing¦7-Zip is testing the new archive
+Phase.Checking¦Comparing the archive with the files
+Phase.Verifying¦Checking the existing copies
+Phase.RestoreTest¦Restoring a few files to a temporary folder and comparing
+ProgressFound¦{0} files found, {1}
+ProgressFiles¦file {0} of {1}
+ProgressBytes¦{0} of {1}
+ProgressElapsed¦running for {0}
+ProgressNothing¦nothing to copy
+RemoteDesktop¦Remote desktop
+DesktopTitle¦Remote desktop – {0}
+DesktopConnecting¦Connecting to {0}…
+DesktopEnded¦The remote desktop session has ended.
+DesktopTooOld¦{0} has an older MaxaBackup without remote desktop. Update it first (“Update to v…” on the start screen).
+Disconnect¦Disconnect
+Connecting¦Connecting…
+WaitingCount¦{0} waiting
+TaskOff¦(off)
+NoFolders¦no folders yet
+NoTargetsShort¦no target yet
+Never¦never
+Today¦today {0}
+Tomorrow¦tomorrow {0}
+Yesterday¦yesterday {0}
+Sched.Manual¦by hand
+Sched.Interval¦every {0} min
+Sched.Daily¦daily {0}
+Sched.Weekly¦{0} {1}
+Sched.OnDriveConnected¦when the disk is connected
+Method.Mirror¦Copy
+Method.FullArchive¦7z full
+Method.IncrementalArchive¦7z incremental
+Method.DifferentialArchive¦7z differential
+ColWhat¦What
+ColWhere¦Where
+ColWhen¦When
+ColLast¦Last backup
+ColNext¦Next
+ColNow¦Now
+Run¦Run
+NoTasksHere¦No tasks on this computer yet. Press “New task”.
+TasksHint¦Click a task to see its disk. “Edit” opens it.
+GeneralSettings¦General settings…
+GeneralTitle¦General settings of {0}
+GeneralIntro¦These apply to all tasks of this computer. A task can set its own checks (tab “Checks” of the task).
+SaveTask¦Save
+RunTaskNow¦Run the task now
+DeleteTaskBtn¦Delete the task
+RunTargetNow¦Run this target now
+TabTargetsSchedule¦Targets and schedule
+TabChecks¦Checks
+ChecksIntro¦How often the service checks the copies of this task: it reads the old copies and compares them, and it restores a few files to a temporary folder.
+ChecksZero¦0 = never.
+UseComputerDefault¦As in the general settings ({0} days)
+ConfirmSaveChanges¦The task has unsaved changes. Save them?
+ErrTaskName¦Give the task a name.
+ErrChecksDays¦The days must be a whole number from 0 to 3650.
+TaskOn¦on {0}
+QueuedTask¦The task is queued. Its progress is shown on the start screen.
+NeedSaveTask¦Press “Save” to keep the change.
+Restoring¦Restoring… this can take a while.
+DestinationKind.LocalFolder¦Disk of this computer
+DestinationKind.ExternalDrive¦External disk
+DestinationKind.NetworkShare¦Network folder (NAS)
+DestinationKind.GoogleDrive¦Google Drive
+BackupMethod.Mirror¦Copy of the files (with versions)
+BackupMethod.FullArchive¦7-Zip: full archive every time
+BackupMethod.IncrementalArchive¦7-Zip: incremental
+BackupMethod.DifferentialArchive¦7-Zip: differential
+ScheduleKind.Manual¦Only by hand
+ScheduleKind.Interval¦Every N minutes
+ScheduleKind.Daily¦Every day
+ScheduleKind.Weekly¦Chosen days of the week
+ScheduleKind.OnDriveConnected¦When the disk is connected
+RunStatus.Success¦✔ Success
+RunStatus.Warning¦⚠ Warning
+RunStatus.Error¦✖ Error
+RunStatus.Skipped¦– Skipped
+DiskLine¦{0}: {1}, free {2} ({3:0} % used)
+DiskFits¦The folders of the task are about {0}: the free space is enough for about {1} full copies.
+DiskUnknown¦The size of this disk is not known now (not reachable).
+DiskType.Fixed¦disk
+DiskType.Removable¦removable disk
+DiskType.Network¦network
+DiskType.CDRom¦CD/DVD
+DiskType.Ram¦RAM disk
+FolderOnThisDisk¦This folder is on {0}
+WizardTitle¦New task on {0}
+WizStepName¦1. Name
+WizStepFolders¦2. Folders
+WizStepTargets¦3. Where to
+WizStepChecks¦4. Checks
+WizStepSummary¦5. Summary
+WizNameTitle¦What will this task keep?
+WizNameHint¦A short name, e.g. “Accounting”. The copies are kept in a folder with the same name.
+WizFoldersTitle¦Which folders are backed up?
+WizFoldersHint¦Add one or more folders of {0}. Everything in them is kept, apart from temporary and junk files.
+RemoveFolder¦Remove
+Measuring¦Measuring the folders…
+Measured¦{0} files, {1}
+MeasuredIncomplete¦at least {0} files, {1} – there are more, counting all took too long
+MeasureOld¦The size is shown when {0} has MaxaBackup 0.4 or newer.
+WizTargetsTitle¦Where, how and when are the copies made?
+WizTargetsHint¦Add at least one target: a place, a method and a schedule. Later you can add more targets in the task window.
+WizChecksTitle¦Checks of the copies
+WizChecksHint¦Every new copy is checked right after the backup, always. Here: how often the older copies are read again and how often a few files are restored as a test.
+WizSummaryTitle¦Check and save
+SumName¦Task
+SumFolders¦Folders
+SumTargets¦Targets
+SumChecks¦Checks
+SumChecksValue¦older copies every {0} days, restore test every {1} days
+SaveAndRun¦Save and run now
+ErrNoSources¦Add at least one folder.
+ErrNoTargets¦Add at least one target.
+EditTargetShort¦Change…
+RemoveTargetShort¦Remove
+Statistics¦Statistics
+StatsTitle¦Statistics – {0}
+StOld¦This run was made by an older MaxaBackup (before 0.4): only the basic numbers are known.
+StWhen¦When
+StDuration¦Took
+StTrigger¦Started
+StResult¦Result
+StSource¦Folders of the task
+StSourceValue¦{0} files, {1}
+StFiles¦Files in this run
+StFilesValue¦{0} copied · {1} unchanged · {2} removed · {3} skipped
+StArchive¦Archive file
+StCompressionValue¦{0} → {1} ({2:0} % of the original)
+StSpeed¦Speed
+StSpeedValue¦{0} a second · {1} files a second
+StPhases¦Steps
+StCpu¦Processor
+StCpuValue¦MaxaBackup + 7-Zip: average {0:0.#} %, highest {1:0.#} % of the computer ({2} cores, {3:0.#} s of processor time)\nWhole computer: average {4:0.#} %, highest {5:0.#} %
+StMemory¦Memory
+StMemoryValue¦MaxaBackup + 7-Zip: up to {0}\nWhole computer: up to {1} % of {2} in use
+StIo¦Read / written
+StDest¦Target disk
+StDestValue¦free before {0}, after {1} (of {2})
+StDestFits¦enough for about {0} more archives of this size
+StLargestFiles¦Biggest files
+StLargestFolders¦Biggest folders
+StHistory¦Earlier runs of this target
+StHistoryHint¦A sudden jump in time or size can mean a problem – or a virus that encrypts files.
+StColWhen¦When
+StColTime¦Time
+StColSize¦Size
+StColFiles¦Files
+StSchedule¦by the schedule
+StDiskConnected¦when the disk was connected
+StByHand¦by hand
+StByHandFrom¦by hand from {0}
+StPeriodic¦periodic check
+StNoRun¦Select a run in the list first.
+PhaseShort.Starting¦Start
+PhaseShort.Scanning¦Finding files
+PhaseShort.Copying¦Copying
+PhaseShort.Cleaning¦Cleaning
+PhaseShort.Reading¦Reading files
+PhaseShort.Archiving¦7-Zip packing
+PhaseShort.Testing¦7-Zip test
+PhaseShort.Checking¦Comparing
+PhaseShort.Verifying¦Checking copies
+PhaseShort.RestoreTest¦Restore test
+Edit¦Edit
+Pause¦Pause
+Resume¦Resume
+Paused¦paused
+PausedSince¦Paused since {0}. The other tasks of this computer wait until you press “Resume”.
+PauseDone¦{0}: paused
+ResumeDone¦{0}: goes on
+NeedsUpdate¦{0} has an older MaxaBackup that cannot do this. Update it first.
+LeftWhole¦about {0} left (until {1})
+LeftStep¦this step: about {0} left; the whole time will be known after the first full run
+LeftSoon¦finishing…
+LeftUnknown¦time left: being calculated…
+LeftShort¦{0} left
+GaugeCpu¦Processor
+GaugeMemory¦Memory
+MemoryOf¦{0} of {1}
+LoadOld¦known after an update there
+SelectTaskHint¦Click a task above to see how full the disk with its copies is.
+DiskFreeOf¦free {0} of {1}
+DiskAsOf¦as of {0}
+DiskUnknownShort¦not reachable now
+DiskMeasuring¦measuring…
+ProblemsTitle¦Problems in the last runs
+ProblemsNone¦No errors in the last runs.
+ProblemSkipped¦Files skipped: {0}
+ProblemMore¦… and {0} more (tab “History” of the task)
+NoHistoryYet¦This task has not made a backup yet.
+# help, and the window since 0.6.0
+Help¦Help
+Donate¦Support
+DonateText¦MaxaBackup is free. If it is useful to you, you can support it on its page.
+About¦About
+AboutText¦MaxaBackup {0} · Maxa Soft. It contains 7-Zip (Igor Pavlov, GNU LGPL).
+Website¦Website
+CheckUpdates¦Check for updates
+UpdateChecking¦Checking…
+UpToDate¦You have the newest version ({0}).
+UpdateInstalling¦A new version is being installed. This window closes; open MaxaBackup again in about a minute.
+UpdateWaits¦A new version is ready. It is installed when no backup or restore is running.
+UpdateFailed¦The check did not succeed. Try again later.
+H1_T¦What MaxaBackup does
+H1_B¦MaxaBackup keeps copies of your folders on another disk, a USB disk, a network folder (NAS) or in the Google Drive folder. It works on a schedule, also when nobody is logged in, because a Windows service does the work. The window only shows and sets it up; you can close it.\nEvery new copy is read back and compared with the original.
+H2_T¦Your first task
+H2_B¦Press “New task” and follow the five steps: a name, the folders, where the copies go, the checks, and a summary. “Save and run now” makes the first copy at once.\nTo change a task later, press “Edit” or double-click it. Deleting a task does not delete its copies.
+H3_T¦Where the copies go
+H3_B¦One task can have several targets, for example a second disk and a NAS.\nDisk of this computer: protects against mistakes, but not when the same disk fails.\nExternal disk: recognised by its serial number, so its letter may change.\nNetwork folder (NAS): with its own user name, without a drive letter, so a virus that looks for drives does not see it. Names that are too long for the NAS are shortened there; a restore gives the full names back.\nGoogle Drive: the folder of the Google Drive program on this computer.\nMemory stick: only as an additional copy, never as the only one; it can fail without warning.\nAfter a copy to an external disk, disconnect it and keep it in another place: a virus or a fire then does not reach it.
+H4_T¦How it copies
+H4_B¦Copy of the files: the files as they are, you can open them in Explorer. Changed and deleted files are kept as older versions.\n7-Zip full: a whole new archive every time.\n7-Zip incremental: a full archive, then only what changed since the last backup. The smallest.\n7-Zip differential: a full archive, then everything changed since that full one. A restore needs only two files.\nA higher compression takes more time and memory. For photos, videos and PDF files 1 is enough. An archive can have a password; without it nobody, including us, can open the archive.\nFiles that are open in another program are read from a snapshot that Windows makes for the time of the backup. It works for internal and external disks with NTFS or ReFS; elsewhere the files are read directly. The tick is in the settings of the target.
+H5_T¦Schedule and exclusions
+H5_B¦Each target has its own schedule: by hand, every N minutes, every day, chosen days, or when the external disk is connected. A run missed because the computer was off starts when it is on again.\nTasks run one after another. Temporary files are skipped; in the tab “Folders” you can add your own rules and a size limit.
+H6_T¦The start screen
+H6_B¦Every computer is shown with its tasks. “Run” starts a task now. “Pause” stops it for a while and “Resume” goes on from the same place; meanwhile the other tasks of that computer wait. While a task runs, you see the step, the percent and the time left.\nThe dials at the bottom show the processor and the memory. Click a task to see how full the disk with its copies is and what went wrong in its last runs; you can copy that text.\nUnder them are the disks of the computer. A new one appears by itself. An internal disk or a network place that is gone stays in red until it is back or you delete it from the list with ✕. External disks and memory sticks are shown only while they are connected.
+H7_T¦Checks
+H7_B¦A copy that cannot be read is worse than none, because you count on it. So besides the check of every new copy, MaxaBackup reads the old copies again from time to time and restores a few files as a test. How often is set for all tasks in “General settings…” or for one task in its tab “Checks”.
+H8_T¦Restoring files
+H8_B¦Open the task, tab “Restore”, choose the target and the point in time, and press “Restore to folder…”. The files go into the folder you choose, never over the originals. To restore only a part, type the start of its path.\nWithout MaxaBackup: a copy of the files opens in Explorer (folder “current”), an archive opens with 7-Zip.
+H9_T¦History and statistics
+H9_B¦The tab “History” of a task lists every run with its messages. “Statistics” shows the time of each step, the size and speed, the processor and memory used, the free space before and after, the biggest files and folders, and earlier runs. A sudden jump in size or time can mean a problem, even a virus that encrypts files.
+H10_T¦Managing other computers
+H10_B¦From one window you can manage MaxaBackup on other computers, for example a server.\n1. On the other computer: “Remote management…” and “Show pairing code”.\n2. Here: “Add computer…”, its address and the code.\nThen its tasks appear here, and “Remote desktop” shows its screen; on that screen a red bar tells who is connected. It works only in the local network or through a VPN and only between paired computers.
+H11_T¦Updates
+H11_B¦MaxaBackup updates itself quietly. Once a day the service asks maxasoft.app for a newer version; only the name and the version of the program are sent. A file is installed only if it carries the signature of Maxa Soft, and never while a backup or a restore is running or you are working in the window. If the new version does not start, the previous one comes back. Settings and copies stay.\nWith “Check for updates” below you can check at once.
+H13_T¦If something is wrong
+H13_B¦“Service: not running”: open the Windows program “Services” and start MaxaBackup, or restart the computer.\n“Skipped files”: another program held them or there was no permission; they are copied in the next run if they can be read.\n“The file changed while it was being archived”: somebody was working on it; it is taken again next time. Best is a time when nobody works.\n“The disk is full”: keep fewer versions or archives in the target.\nNo connection to another computer: check that it is on, that remote management is switched on there, and that you are in the same network or VPN.\nOnce in a while restore a file yourself: only then do you know that your backup works.
+H12_T¦Disks, RAID and e-mail
+H12_B¦Once a day MaxaBackup looks at the disks of the computer and at a RAID made by Windows. The light on the button “Disks” is green when nothing was found, yellow for a warning and red for a problem; press it to see what it is and what to do.\nIt remembers how things were: a disk that is missing or a mirror that no longer exists is reported too.\nWhat Windows does not show, such as the disks inside a NAS or a RAID made by a controller, is listed as not visible; it does not mean that it is in order.\nIn “General settings…” you can switch on “E-mail notifications…”: a mail when a backup fails or a disk has a problem. Nobody can send a mail from a computer that is switched off, so look at the window now and then.\nThe mail says in plain words what went wrong and what to check. There you can also choose a mail when a planned task has had no successful backup for too long, and a daily report at a time you set.
+Disks¦Disks
+DisksTitle¦Disks of {0}
+DisksGood¦Nothing wrong was found.
+DisksNotYet¦The disks have not been checked yet.
+DisksChecked¦Checked {0}
+DisksCheckNow¦Check now
+DisksKnown¦I know about this
+DisksKnownMark¦(you know about this)
+DisksRaid¦RAID of Windows
+DisksNoRaid¦Windows has no RAID here.
+DisksNotVisible¦What is not visible from here
+DiskOk¦in order
+DiskAttention¦needs attention
+DiskNoData¦state not readable
+DiskCounters¦replaced places {0}, unreadable {1}, connection errors {2}
+ArrayState.Good¦in order
+ArrayState.Rebuilding¦being copied
+ArrayState.Degraded¦without a spare
+ArrayState.Failed¦failed
+ArrayState.Unknown¦unknown
+MailButton¦E-mail notifications…
+MailTitle¦E-mail notifications of {0}
+MailIntro¦A mail comes when a backup fails or a disk has a problem. It goes through your own mail account, straight from that computer. Gmail and many others want an “app password” made in the account, not your usual one.
+MailEnabled¦Send e-mail notifications
+MailServer¦Outgoing mail server (e.g. smtp.gmail.com)
+MailPort¦Port (usually 587)
+MailTls¦Encrypted connection (TLS)
+MailUser¦User name
+MailPassword¦Password
+MailFrom¦From (empty = the user name)
+MailTo¦To
+MailWhen¦When
+NotifyLevel.ErrorsOnly¦Errors and disk problems
+NotifyLevel.ErrorsAndWarnings¦Also when a backup finishes with warnings
+NotifyLevel.Always¦After every backup
+MailTest¦Send a test mail
+MailTestOk¦Sent. Look in your mailbox, also in spam.
+MailTesting¦Sending…
+MailLastError¦The last mail could not be sent: {0}
+MailNoServer¦Type the outgoing mail server.
+MailBadPort¦The port is a number from 1 to 65535.
+MailNoTo¦Type a valid address in “To”.
+MailNoFrom¦Type a valid address in “From”.
+MailPasswordAgain¦The server is another one: type the password again.
+MailDaily¦A short report every day, also when all is well
+MailDailyTime¦At (hh:mm)
+MailLate¦Warn when a planned task has had no successful backup for this many hours (0 = never)
+MailBadHours¦The hours are a number from 0 to 8760.
+DiskGone¦missing
+DiskNobody¦nobody is signed in
+DiskReachable¦reachable
+DiskSeen¦Last seen: {0}
+DiskForget¦Delete from the list
+DiskForgetAsk¦Delete {0} from the list? Nothing on the disk is touched. If it is connected again, it comes back.
+Storage.Unknown¦disk
+Storage.Internal¦internal disk
+Storage.External¦external disk
+Storage.Flash¦memory stick
+Storage.Network¦network place
+Storage.Other¦cloud or virtual disk
+FlashTitle¦Memory stick
+FlashWarning¦A memory stick is not a safe place for a backup. It can fail without warning and is easily lost. Use it only as an additional copy and keep the main one on another disk or in the network.
+FlashOther¦Choose another place
+FlashGo¦Go on with the memory stick
+OnlyFlash¦⚠ only on a memory stick
+ExternalAdvice¦After the copy, disconnect the disk and keep it in another place.
+# service: findings, mails, messages
+disk.failing¦Disk {0} reports that it is about to fail.
+disk.failing.do¦Make a fresh backup to another disk now and replace this one.
+disk.bad¦Disk {0} has {1} places it cannot read.
+disk.bad.do¦Some files may already be damaged. Check your copies and plan to replace the disk.
+disk.warning¦Windows has a warning for disk {0}.
+disk.warning.do¦Make sure that its files have a copy on another disk and watch it.
+disk.realloc¦Disk {0} has replaced {1} worn-out places with spare ones.
+disk.realloc.do¦It still works. If the number grows, replace the disk.
+disk.cable¦The connection of disk {0} made {1} new errors.
+disk.cable.do¦Usually the cable: switch the computer off, push it in firmly or replace it.
+disk.missing¦Disk {0} is no longer there.
+disk.missing.do¦If you removed it yourself, press “I know about this”. Otherwise check its cables: it may have failed.
+raid.degraded¦RAID {0} works without a spare: one of its disks has dropped out.
+raid.degraded.do¦Your files are still there, but the next failure loses them. Make a backup now and replace the failed disk.
+raid.failed¦RAID {0} has failed.
+raid.failed.do¦Do not write to it. Restore the files from a copy on another disk or ask a specialist.
+raid.rebuilding¦RAID {0} is copying itself onto a disk.
+raid.rebuilding.do¦Until it is done there is no spare. Do not switch the computer off; it can take many hours.
+raid.gone¦RAID {0} no longer exists.
+raid.gone.do¦The files are on one disk only. If you removed the RAID yourself, press “I know about this”; otherwise have it set up again.
+raid.split¦{0} are the two halves of a mirror that was split.
+raid.split.do¦Only one of them has the newest files, and nothing is mirrored any more. Set up the mirror again (this erases the old half) or press “I know about this”.
+disk.unused¦There is a volume of {0} without a letter that nobody uses.
+disk.unused.do¦It could hold your copies. Look first whether there are old files on it.
+copy.samedisk¦The only copies of {0} (task “{1}”) are on the same disk.
+copy.samedisk.do¦When it fails, both are lost. Add a target on another disk or a NAS.
+note.disks¦The disks of this computer could not be read.
+note.arrays¦Whether Windows has a RAID here could not be read.
+note.smart¦The state of disk {0} cannot be read.
+note.controller¦There is a RAID controller. A RAID made by it is seen only in the program of its maker.
+note.nas¦The disks inside the NAS ({0}) are not visible from here. Look in its own page and switch on its mail notifications.
+mail.disk¦{0}: check the disks
+mail.disk.intro¦MaxaBackup found this on the computer {0}:
+mail.failed¦{0}: backup “{1}” failed
+mail.warned¦{0}: backup “{1}” finished with warnings
+mail.ok¦{0}: backup “{1}” succeeded
+mail.run¦Target: {0}\nStarted: {1}\nFiles copied: {2}, skipped: {3}
+mail.more¦… and {0} more. Everything is in the history of the task.
+mail.quiet¦If this goes on, you get one mail a day about it.
+mail.test¦{0}: test mail
+mail.test.body¦The mail notifications of MaxaBackup on {0} work.
+Msg.Cancelled¦Stopped before it finished (service stopped, update or restart).
+Msg.Denied¦{f}: access denied
+Msg.NoFolder¦{f}: the folder for the copy could not be made
+Msg.NotFound¦{f}: file not found
+Msg.InUse¦{f}: open in another program
+Msg.BadName¦{f}: the name is not accepted there (usually too long)
+Msg.Full¦{f}: the disk is full
+Msg.Changed¦{f}: changed while it was being copied; it is taken again next time
+Msg.NoMatch¦{f}: does not match what is recorded in {a}
+Msg.Differs¦{f}: different from the original in the archive
+Msg.Missing¦{f}: missing in the copy
+Msg.Damaged¦{f}: the copy is damaged
+Msg.NoDisk¦The external disk is not connected.
+Msg.NoServer¦No connection to {p}: {m}
+Msg.NoPlace¦The place for the copies is not reachable: {p}
+Msg.NoPlace.do¦Check that this disk or network folder is there and switched on, and that the path in the task is right.
+Msg.PlaceDenied¦Access denied to the place for the copies: {p}
+Msg.PlaceDenied.do¦Check the user name and the password of the target and its rights for this folder.
+Msg.PlaceFull¦The disk for the copies is full.
+Msg.PlaceFull.do¦Free some space there, keep fewer versions in the task or choose a bigger disk.
+Msg.NoDisk.do¦Connect the disk and start the backup again.
+Msg.NoServer.do¦Check that the network device is switched on and in the network, and the user name and password of the target.
+Msg.NoGoogle¦The Google Drive folder is not there: {p}
+Msg.NoGoogle.do¦Check that Google Drive for desktop is running and signed in.
+Msg.NoSource¦The folder to back up is not there: {p}
+Msg.NoSource.do¦Check whether it was moved or renamed, or its disk is missing, and correct the task.
+Msg.FolderUnread¦{f}: the folder cannot be read
+Msg.NothingToArchive¦There is nothing to archive: no file in the folders can be read.
+Msg.NoSources¦The task has no folders to back up.
+Msg.BadArchive¦The new archive did not pass the check and was not kept.
+Msg.BadArchive.do¦Start the backup again. If it happens once more, check the disk for the copies.
+Msg.Damaged.do¦Start the backup again and check the disk for the copies.
+mail.check¦What to check:
+mail.late¦{0}: no successful backup for a long time
+mail.late.intro¦These backups on the computer {0} should have been made and were not:
+mail.late.last¦Last successful: {0}.
+mail.late.never¦Never succeeded.
+mail.late.do¦Open MaxaBackup, select the task and look at the problems at the bottom of the window.
+mail.day.good¦{0}: all is well
+mail.day.bad¦{0}: problems – {1}
+mail.day.intro¦Daily report of the computer {0}, {1}
+mail.day.none¦no backup yet
+mail.day.run.Success¦Last backup: {0}, successful.
+mail.day.run.Warning¦Last backup: {0}, with warnings.
+mail.day.run.Error¦Last backup: {0}, FAILED.
+mail.day.run.Skipped¦Last backup: {0}, not made – the disk was not connected.
+mail.day.check¦The check of the copies on {0} found errors.
+mail.day.free¦Free there: {0} of {1}
+mail.day.disks.good¦✔ The disks of the computer: no problems found.
+mail.day.disks.unknown¦– The disks of the computer have not been checked yet.
+mail.day.end¦This report comes every day. If it does not come one day, check whether {0} is switched on and has internet.
+# the bar of the remote desktop
+Red.From¦Remote connection from
+Red.Stop¦Disconnect

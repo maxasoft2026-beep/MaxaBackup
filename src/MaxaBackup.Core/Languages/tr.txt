@@ -1,0 +1,557 @@
+# key¦text. \n is a new line (not after another \, as in \\nas), {0} is a value. The same keys in the same order in every language.
+# window
+NewTask¦Yeni görev
+TaskName¦Görev adı
+Enabled¦Etkin
+Save¦Ayarları kaydet
+TabFolders¦Klasörler
+TabRestore¦Geri yükle
+TabHistory¦Geçmiş
+Sources¦Yedeklenecek klasörler
+AddFolder¦Klasör ekle…
+Remove¦Kaldır
+Exclusions¦Hariç tutulanlar
+UseDefaults¦Geçici dosyaları atla (Office geçici dosyaları, Thumbs.db, Temp, node_modules, bin, obj …)
+Patterns¦Kendi kurallarınız, her satıra bir tane (ör. *.iso, Arşiv 2015/, Projeler/*/bin/)
+MaxSize¦Şundan büyük dosyaları atla (MB, boş = sınır yok)
+Targets¦Hedefler: bu görev nereye ve nasıl kopyalanır. Bir görevin farklı yöntemlerle birden çok hedefi olabilir.
+AddTarget¦Hedef ekle
+VerifyNow¦Kopyaları şimdi denetle
+ColName¦Ad
+ColPlace¦Yer
+ColPath¦Klasör
+ColMethod¦Yöntem
+ColVersions¦Sürümler
+ColSchedule¦Zamanlama
+TargetName¦Hedef adı
+Folder¦Kopyaların klasörü
+Browse¦Gözat…
+Method¦Yöntem
+DeletedDays¦Silinen dosyaları sakla (gün)
+FullEvery¦Yeni tam arşiv aralığı (gün)
+Compression¦Sıkıştırma 0–9
+ArchivePassword¦Arşiv parolası (isteğe bağlı)
+NasUser¦NAS kullanıcısı
+NasPassword¦NAS parolası
+PasswordSaved¦(kayıtlı – değiştirmek için yazın)
+Serial¦Disk seri numarası
+DetectSerial¦Klasörün diskinden oku
+Every¦Aralık (dakika)
+At¦Saat (SS:dd)
+Days¦Günler
+Snapshot¦Açık dosyaları kopyala (Windows anlık görüntüsü)
+RestorePoints¦Geri yükleme noktaları
+RestoreTo¦Klasöre geri yükle…
+RestoreFilter¦Yalnızca şununla başlayan yollar (isteğe bağlı, ör. Muhasebe/2026/)
+RestoreHelp¦Dosyalar seçtiğiniz klasöre geri yüklenir, asla asıllarının üzerine yazılmaz.
+Refresh¦Yenile
+ColTime¦Zaman
+ColTask¦Görev
+ColTarget¦Hedef
+ColOperation¦İşlem
+ColResult¦Sonuç
+ColCopied¦Kopyalanan
+Language¦Dil
+VerifyEvery¦Eski kopyaları denetleme aralığı (gün)
+RestoreTestEvery¦Geri yükleme denemesi aralığı (gün)
+SevenZip¦7-Zip (boş = birlikte gelen)
+ServiceOk¦Hizmet: çalışıyor
+ServiceDown¦Hizmet: çalışmıyor – zamanlanmış yedekler alınmıyor
+Saved¦Ayarlar kaydedildi.
+SavedNoService¦Ayarlar dosyaya kaydedildi; hizmet çalışmıyor.
+Queued¦Başlatıldı. Sonuç için Geçmiş bölümüne bakın.
+SelectTarget¦Önce bir hedef seçin.
+ConfirmDelete¦Bu görev silinsin mi? Daha önce alınmış kopyalar silinmez.
+NewTaskName¦Yeni görev
+RestoreDone¦Geri yükleme tamamlandı
+EditTarget¦Değiştir…
+TargetsHint¦Değiştirmek için bir satıra çift tıklayın.
+NoTargets¦Henüz hedef yok. “Hedef ekle” düğmesine basın ve bu görevin nereye, nasıl ve ne zaman kopyalanacağını seçin.
+StepWhere¦1. Nereye
+StepHow¦2. Nasıl
+StepWhen¦3. Ne zaman
+Back¦‹ Geri
+Next¦İleri ›
+OkTarget¦Tamam
+Cancel¦İptal
+WhereTitle¦Kopyalar nereye gitsin?
+KindLocalHint¦Bu bilgisayarın başka bir diski veya bölümü, ör. D:\Backup.
+KindExternalHint¦USB disk; harfinden değil seri numarasından tanınır. Yedeklemeler arasında çıkarılabilir.
+KindNasHint¦Kendi kullanıcısı olan \\sunucu\klasör ağ klasörü; sürücü harfi olarak bağlanmaz.
+KindGoogleHint¦Masaüstü için Google Drive klasörü, ör. G:\Drive’ım\Backup.
+HowTitle¦Nasıl kopyalansın?
+MirrorHint¦Dosyalar oldukları gibi; Dosya Gezgini ile açılır. Değişen ve silinen dosyalar sürüm olarak saklanır.
+FullHint¦Her seferinde baştan sona yeni bir arşiv. Basittir ama en çok yeri kaplar.
+IncrHint¦Bir tam arşiv, sonra yalnızca son yedekten bu yana olan değişiklikler. En küçüğü; geri yükleme için tam arşiv ve sonrakilerin hepsi gerekir.
+DiffHint¦Bir tam arşiv, sonra son tam arşivden bu yana olan değişiklikler. Geri yükleme için tam arşiv ve sonuncusu gerekir.
+VersionsMirror¦Dosya başına saklanacak eski sürüm
+VersionsArchive¦Saklanacak tam arşiv zinciri
+WhenTitle¦Ne zaman çalışsın?
+DriveScheduleHint¦“Disk bağlandığında” harici bir disk içindir.
+TargetNameHint¦İsteğe bağlı; boş = yöntem ve klasör.
+ErrNoFolder¦Kopyalar için klasörü seçin.
+ErrNasPath¦Ağ klasörü \\ ile başlar, ör. \\nas\backup.
+ErrFullPath¦Tam yolu yazın, ör. D:\Backup.
+ErrVersions¦Sürümler: 1 ile 1000 arasında bir sayı.
+ErrDays¦Gün: bir tam sayı.
+ErrCompression¦Sıkıştırma: 0 ile 9 arasında bir sayı.
+ErrInterval¦Dakika: bir tam sayı.
+ErrTime¦Saat SS:dd biçiminde, ör. 02:00.
+ErrDaysOfWeek¦En az bir gün seçin.
+RestoreTarget¦Hedef
+NoPoints¦Bu hedef için henüz geri yükleme noktası yok – önce bir yedek alın.
+SaveFailed¦Ayarlar kaydedilemedi: hizmet çalışmıyor ve pencerenin dosyaya yazma izni yok (MaxaBackup’ı yönetici olarak başlatın).
+SelectPoint¦Bir geri yükleme noktası seçin.
+ThisComputer¦Bu bilgisayar
+AddComputer¦Bilgisayar ekle…
+RemoveComputer¦Kaldır
+RemoteManagement¦Uzaktan yönetim…
+ConfirmRemoveComputer¦Bu bilgisayar listeden kaldırılsın mı? Yeniden yönetmek için tekrar eşleştirilmesi gerekir.
+RemoteDown¦Bağlantı yok: {0}
+UpdateTo¦v{0} sürümüne güncelle
+ConfirmUpdate¦{0} üzerindeki MaxaBackup v{1} sürümünden v{2} sürümüne güncellensin mi?\n\nKurulum dosyası Maxa Soft tarafından imzalanmıştır ve çalışmadan önce orada denetlenir. {0} üzerindeki hizmet yeniden başlar (yaklaşık bir dakika); ayarlar ve kopyalar kalır.
+UpdateSending¦Güncelleme gönderiliyor: {0}…
+UpdateStarted¦{0}, v{1} sürümünü kuruyor. Bağlantı yaklaşık bir dakika içinde geri gelir.
+UpdateDone¦{0}, v{1} sürümüne güncellendi.
+RemoteOk¦Bağlandı: {0}
+RemoteTitle¦Uzaktan yönetim
+RemoteIntro¦MaxaBackup yüklü diğer bilgisayarlar bu bilgisayarın yedeklerini yönetebilir: görevler, hedefler, geçmiş ve geri yükleme. Yalnızca eşleştirilmiş bilgisayarlar, yalnızca yerel ağdan veya VPN’den, şifreli bağlantı üzerinden.
+RemoteEnable¦Diğer bilgisayarlardan yönetime izin ver
+Port¦Bağlantı noktası
+ApplyPort¦Bağlantı noktasını değiştir
+RemoteListening¦Bağlantı bekleniyor. Bu bilgisayarın adresi: {0}, bağlantı noktası {1}.
+RemoteOff¦Kapalı – başka hiçbir bilgisayar bağlanamaz.
+RemoteStarting¦Başlatılıyor…
+Fingerprint¦Bu bilgisayarın parmak izi: {0}
+Pairing¦Bilgisayar eşleştir
+PairingHelp¦“Eşleştirme kodunu göster” düğmesine basın (uzaktan yönetimi de açar) ve kodu diğer bilgisayarda “Bilgisayar ekle…” bölümüne yazın. Kod bir kez kullanılır, 3 gün geçerlidir, yeniden başlatmadan sonra da; “Eşleştirmeyi kapat” onu iptal eder.
+ShowCode¦Eşleştirme kodunu göster
+CloseCode¦Eşleştirmeyi kapat
+CodeValidUntil¦Geçerlilik sonu: {0}
+PairedWith¦Eşleştirildi: {0}.
+PairedComputers¦Bunu yönetebilen bilgisayarlar
+ColPaired¦Eşleştirme
+ColLastSeen¦Son bağlantı
+Close¦Kapat
+ErrPort¦Bağlantı noktası: 1024 ile 65535 arasında bir sayı.
+AddComputerTitle¦Yönetilecek bilgisayar ekle
+AddComputerHelp¦Diğer bilgisayarda MaxaBackup → “Uzaktan yönetim…” bölümünü açın, etkinleştirin ve “Eşleştirme kodunu göster” düğmesine basın. Sonra adresini ve kodu buraya yazın.
+Address¦Adres (IP veya bilgisayar adı)
+PairingCode¦Eşleştirme kodu
+ComputerName¦Listedeki ad (isteğe bağlı)
+Pair¦Eşleştir
+Pairing…¦Bağlanılıyor…
+ErrAddress¦Bilgisayarın adresini yazın.
+ErrCode¦Kod 12 harf ve rakamdan oluşur, ör. ABCD-EFGH-JKLM.
+ChooseFolderOn¦Klasör seçin: {0}
+Up¦Yukarı
+Go¦Git
+Choose¦Seç
+NewFolder¦Yeni klasör…
+NewFolderTitle¦Yeni klasör
+NewFolderIn¦Klasör şurada oluşturulur: {0}
+NewFolderDefault¦Yedek
+Create¦Oluştur
+ErrFolderName¦Bu ad klasör için kullanılamaz (izin verilmeyenler: \ / : * ? " < > |, sonda boşluk veya nokta).
+Op.Backup¦Yedekleme
+Op.Verify¦Kopyaların denetimi
+Op.RestoreTest¦Geri yükleme denemesi
+Phase.Starting¦Başlatılıyor…
+Phase.Scanning¦Klasörlerde dosyalar aranıyor
+Phase.Copying¦Yeni ve değişen dosyalar kopyalanıyor (her kopya geri okunup karşılaştırılır)
+Phase.Cleaning¦Silinen dosyalar taşınıyor ve eski sürümler kaldırılıyor
+Phase.Reading¦Arşive girecek dosyalar okunuyor
+Phase.Archiving¦7-Zip arşivi oluşturuyor
+Phase.Testing¦7-Zip yeni arşivi sınıyor
+Phase.Checking¦Arşiv dosyalarla karşılaştırılıyor
+Phase.Verifying¦Var olan kopyalar denetleniyor
+Phase.RestoreTest¦Birkaç dosya geçici bir klasöre geri yüklenip karşılaştırılıyor
+ProgressFound¦{0} dosya bulundu, {1}
+ProgressFiles¦dosya {0} / {1}
+ProgressBytes¦{0} / {1}
+ProgressElapsed¦geçen süre: {0}
+ProgressNothing¦kopyalanacak bir şey yok
+RemoteDesktop¦Uzak masaüstü
+DesktopTitle¦Uzak masaüstü – {0}
+DesktopConnecting¦Bağlanılıyor: {0}…
+DesktopEnded¦Uzak masaüstü oturumu sona erdi.
+DesktopTooOld¦{0} üzerinde uzak masaüstü olmayan daha eski bir MaxaBackup var. Önce onu güncelleyin (başlangıç ekranındaki güncelleme düğmesi).
+Disconnect¦Bağlantıyı kes
+Connecting¦Bağlanılıyor…
+WaitingCount¦{0} bekliyor
+TaskOff¦(kapalı)
+NoFolders¦henüz klasör yok
+NoTargetsShort¦henüz hedef yok
+Never¦hiç
+Today¦bugün {0}
+Tomorrow¦yarın {0}
+Yesterday¦dün {0}
+Sched.Manual¦elle
+Sched.Interval¦{0} dakikada bir
+Sched.Daily¦her gün {0}
+Sched.Weekly¦{0} {1}
+Sched.OnDriveConnected¦disk bağlandığında
+Method.Mirror¦Kopya
+Method.FullArchive¦7z tam
+Method.IncrementalArchive¦7z artımlı
+Method.DifferentialArchive¦7z fark
+ColWhat¦Ne
+ColWhere¦Nereye
+ColWhen¦Ne zaman
+ColLast¦Son yedek
+ColNext¦Sonraki
+ColNow¦Şimdi
+Run¦Çalıştır
+NoTasksHere¦Bu bilgisayarda henüz görev yok. “Yeni görev” düğmesine basın.
+TasksHint¦Diskini görmek için bir göreve tıklayın. “Düzenle” onu açar.
+GeneralSettings¦Genel ayarlar…
+GeneralTitle¦Genel ayarlar – {0}
+GeneralIntro¦Bunlar bu bilgisayarın tüm görevleri için geçerlidir. Bir görevin kendi denetimleri olabilir (görevin “Denetimler” sekmesi).
+SaveTask¦Kaydet
+RunTaskNow¦Görevi şimdi çalıştır
+DeleteTaskBtn¦Görevi sil
+RunTargetNow¦Bu hedefi şimdi çalıştır
+TabTargetsSchedule¦Hedefler ve zamanlama
+TabChecks¦Denetimler
+ChecksIntro¦Hizmetin bu görevin kopyalarını ne sıklıkta denetleyeceği: eski kopyaları okuyup karşılaştırır ve birkaç dosyayı geçici bir klasöre geri yükler.
+ChecksZero¦0 = hiçbir zaman.
+UseComputerDefault¦Genel ayarlardaki gibi ({0} gün)
+ConfirmSaveChanges¦Görevde kaydedilmemiş değişiklikler var. Kaydedilsin mi?
+ErrTaskName¦Göreve bir ad verin.
+ErrChecksDays¦Gün sayısı 0 ile 3650 arasında bir tam sayı olmalıdır.
+TaskOn¦bilgisayar: {0}
+QueuedTask¦Görev sıraya alındı. İlerlemesi başlangıç ekranında görünür.
+NeedSaveTask¦Değişikliği korumak için “Kaydet” düğmesine basın.
+Restoring¦Geri yükleniyor… bu biraz sürebilir.
+DestinationKind.LocalFolder¦Bu bilgisayarın diski
+DestinationKind.ExternalDrive¦Harici disk
+DestinationKind.NetworkShare¦Ağ klasörü (NAS)
+DestinationKind.GoogleDrive¦Google Drive
+BackupMethod.Mirror¦Dosyaların kopyası (sürümlerle)
+BackupMethod.FullArchive¦7-Zip: her seferinde tam arşiv
+BackupMethod.IncrementalArchive¦7-Zip: artımlı
+BackupMethod.DifferentialArchive¦7-Zip: fark
+ScheduleKind.Manual¦Yalnızca elle
+ScheduleKind.Interval¦N dakikada bir
+ScheduleKind.Daily¦Her gün
+ScheduleKind.Weekly¦Haftanın seçilen günleri
+ScheduleKind.OnDriveConnected¦Disk bağlandığında
+RunStatus.Success¦✔ Başarılı
+RunStatus.Warning¦⚠ Uyarı
+RunStatus.Error¦✖ Hata
+RunStatus.Skipped¦– Atlandı
+DiskLine¦{0}: {1}, boş {2} (dolu: %{3:0})
+DiskFits¦Görevin klasörleri yaklaşık {0}: boş alan yaklaşık {1} tam kopya için yeterli.
+DiskUnknown¦Bu diskin boyutu şu anda bilinmiyor (erişilemiyor).
+DiskType.Fixed¦disk
+DiskType.Removable¦çıkarılabilir disk
+DiskType.Network¦ağ
+DiskType.CDRom¦CD/DVD
+DiskType.Ram¦RAM diski
+FolderOnThisDisk¦Bu klasörün bulunduğu yer: {0}
+WizardTitle¦Yeni görev – {0}
+WizStepName¦1. Ad
+WizStepFolders¦2. Klasörler
+WizStepTargets¦3. Nereye
+WizStepChecks¦4. Denetimler
+WizStepSummary¦5. Özet
+WizNameTitle¦Bu görev neyi saklayacak?
+WizNameHint¦Kısa bir ad, ör. “Muhasebe”. Kopyalar aynı adlı bir klasörde tutulur.
+WizFoldersTitle¦Hangi klasörler yedeklensin?
+WizFoldersHint¦{0} üzerinden bir veya daha çok klasör ekleyin. Geçici ve gereksiz dosyalar dışında içlerindeki her şey saklanır.
+RemoveFolder¦Kaldır
+Measuring¦Klasörler ölçülüyor…
+Measured¦{0} dosya, {1}
+MeasuredIncomplete¦en az {0} dosya, {1} – daha fazlası var, hepsini saymak çok uzun sürdü
+MeasureOld¦Boyut, {0} üzerinde MaxaBackup 0.4 veya daha yenisi olduğunda gösterilir.
+WizTargetsTitle¦Kopyalar nereye, nasıl ve ne zaman alınsın?
+WizTargetsHint¦En az bir hedef ekleyin: bir yer, bir yöntem ve bir zamanlama. Daha sonra görev penceresinde başka hedefler ekleyebilirsiniz.
+WizChecksTitle¦Kopyaların denetimi
+WizChecksHint¦Her yeni kopya yedeklemenin hemen ardından daima denetlenir. Burada: eski kopyaların ne sıklıkta yeniden okunacağı ve birkaç dosyanın deneme olarak geri yükleneceği.
+WizSummaryTitle¦Gözden geçir ve kaydet
+SumName¦Görev
+SumFolders¦Klasörler
+SumTargets¦Hedefler
+SumChecks¦Denetimler
+SumChecksValue¦eski kopyalar {0} günde bir, geri yükleme denemesi {1} günde bir
+SaveAndRun¦Kaydet ve şimdi çalıştır
+ErrNoSources¦En az bir klasör ekleyin.
+ErrNoTargets¦En az bir hedef ekleyin.
+EditTargetShort¦Değiştir…
+RemoveTargetShort¦Kaldır
+Statistics¦İstatistikler
+StatsTitle¦İstatistikler – {0}
+StOld¦Bu çalıştırma daha eski bir MaxaBackup (0.4 öncesi) ile yapıldı: yalnızca temel sayılar biliniyor.
+StWhen¦Ne zaman
+StDuration¦Süre
+StTrigger¦Başlatma
+StResult¦Sonuç
+StSource¦Görevin klasörleri
+StSourceValue¦{0} dosya, {1}
+StFiles¦Bu çalıştırmadaki dosyalar
+StFilesValue¦{0} kopyalandı · {1} değişmedi · {2} kaldırıldı · {3} atlandı
+StArchive¦Arşiv dosyası
+StCompressionValue¦{0} → {1} (aslının %{2:0} kadarı)
+StSpeed¦Hız
+StSpeedValue¦saniyede {0} · saniyede {1} dosya
+StPhases¦Adımlar
+StCpu¦İşlemci
+StCpuValue¦MaxaBackup + 7-Zip: ortalama %{0:0.#}, en yüksek %{1:0.#} ({2} çekirdek, {3:0.#} sn işlemci süresi)\nTüm bilgisayar: ortalama %{4:0.#}, en yüksek %{5:0.#}
+StMemory¦Bellek
+StMemoryValue¦MaxaBackup + 7-Zip: en çok {0}\nTüm bilgisayar: en çok %{1} dolu, toplam {2}
+StIo¦Okunan / yazılan
+StDest¦Hedef disk
+StDestValue¦önce boş {0}, sonra {1} (toplam {2})
+StDestFits¦bu boyutta yaklaşık {0} arşiv daha sığar
+StLargestFiles¦En büyük dosyalar
+StLargestFolders¦En büyük klasörler
+StHistory¦Bu hedefin önceki çalıştırmaları
+StHistoryHint¦Süre veya boyuttaki ani bir sıçrama bir sorunu – ya da dosyaları şifreleyen bir virüsü – gösterebilir.
+StColWhen¦Ne zaman
+StColTime¦Süre
+StColSize¦Boyut
+StColFiles¦Dosyalar
+StSchedule¦zamanlamaya göre
+StDiskConnected¦disk bağlandığında
+StByHand¦elle
+StByHandFrom¦elle, şuradan: {0}
+StPeriodic¦düzenli denetim
+StNoRun¦Önce listeden bir çalıştırma seçin.
+PhaseShort.Starting¦Başlangıç
+PhaseShort.Scanning¦Dosya arama
+PhaseShort.Copying¦Kopyalama
+PhaseShort.Cleaning¦Temizlik
+PhaseShort.Reading¦Dosya okuma
+PhaseShort.Archiving¦7-Zip paketleme
+PhaseShort.Testing¦7-Zip sınaması
+PhaseShort.Checking¦Karşılaştırma
+PhaseShort.Verifying¦Kopya denetimi
+PhaseShort.RestoreTest¦Geri yükleme denemesi
+Edit¦Düzenle
+Pause¦Duraklat
+Resume¦Sürdür
+Paused¦duraklatıldı
+PausedSince¦Duraklatma zamanı: {0}. Siz “Sürdür” düğmesine basana kadar bu bilgisayarın diğer görevleri bekler.
+PauseDone¦{0}: duraklatıldı
+ResumeDone¦{0}: sürüyor
+NeedsUpdate¦{0} üzerinde bunu yapamayan daha eski bir MaxaBackup var. Önce onu güncelleyin.
+LeftWhole¦yaklaşık {0} kaldı (bitiş: {1})
+LeftStep¦bu adım: yaklaşık {0} kaldı; toplam süre ilk tam çalıştırmadan sonra bilinecek
+LeftSoon¦bitiyor…
+LeftUnknown¦kalan süre: hesaplanıyor…
+LeftShort¦{0} kaldı
+GaugeCpu¦İşlemci
+GaugeMemory¦Bellek
+MemoryOf¦{0} / {1}
+LoadOld¦oradaki güncellemeden sonra bilinir
+SelectTaskHint¦Kopyalarının bulunduğu diskin ne kadar dolu olduğunu görmek için yukarıdan bir göreve tıklayın.
+DiskFreeOf¦boş {0} / {1}
+DiskAsOf¦şu tarihte: {0}
+DiskUnknownShort¦şu anda erişilemiyor
+DiskMeasuring¦ölçülüyor…
+ProblemsTitle¦Son çalıştırmalardaki sorunlar
+ProblemsNone¦Son çalıştırmalarda hata yok.
+ProblemSkipped¦Atlanan dosyalar: {0}
+ProblemMore¦… ve {0} tane daha (görevin “Geçmiş” sekmesi)
+NoHistoryYet¦Bu görev henüz yedek almadı.
+# help, and the window since 0.6.0
+Help¦Yardım
+Donate¦Destekle
+DonateText¦MaxaBackup ücretsizdir. İşinize yarıyorsa sayfasından destekleyebilirsiniz.
+About¦Hakkında
+AboutText¦MaxaBackup {0} · Maxa Soft. 7-Zip içerir (Igor Pavlov, GNU LGPL).
+Website¦Web sitesi
+CheckUpdates¦Güncellemeleri denetle
+UpdateChecking¦Denetleniyor…
+UpToDate¦En yeni sürümü kullanıyorsunuz ({0}).
+UpdateInstalling¦Yeni bir sürüm kuruluyor. Bu pencere kapanır; yaklaşık bir dakika sonra MaxaBackup’ı yeniden açın.
+UpdateWaits¦Yeni bir sürüm hazır. Yedekleme veya geri yükleme çalışmadığında kurulur.
+UpdateFailed¦Denetim başarılı olmadı. Daha sonra yeniden deneyin.
+H1_T¦MaxaBackup ne yapar
+H1_B¦MaxaBackup klasörlerinizin kopyalarını başka bir diskte, USB diskte, ağ klasöründe (NAS) veya Google Drive klasöründe saklar. İşi bir Windows hizmeti yaptığı için, kimse oturum açmamışken bile bir zamanlamaya göre çalışır. Pencere yalnızca gösterir ve ayarlar; kapatabilirsiniz.\nHer yeni kopya geri okunur ve aslıyla karşılaştırılır.
+H2_T¦İlk göreviniz
+H2_B¦“Yeni görev” düğmesine basın ve beş adımı izleyin: ad, klasörler, kopyaların gideceği yer, denetimler ve özet. “Kaydet ve şimdi çalıştır” ilk kopyayı hemen alır.\nBir görevi sonradan değiştirmek için “Düzenle” düğmesine basın veya ona çift tıklayın. Görevi silmek kopyalarını silmez.
+H3_T¦Kopyalar nereye gider
+H3_B¦Bir görevin birden çok hedefi olabilir, örneğin ikinci bir disk ve bir NAS.\nBu bilgisayarın diski: yanlışlıklara karşı korur, ama aynı disk bozulursa korumaz.\nHarici disk: seri numarasından tanınır, bu yüzden harfi değişebilir.\nAğ klasörü (NAS): kendi kullanıcı adıyla ve sürücü harfi olmadan; böylece sürücü arayan bir virüs onu görmez. NAS için çok uzun olan adlar orada kısaltılır; geri yükleme tam adları geri verir.\nGoogle Drive: bu bilgisayardaki Google Drive programının klasörü.\nUSB bellek: yalnızca ek kopya olarak, asla tek kopya olarak değil; uyarı vermeden bozulabilir.\nHarici diske kopyaladıktan sonra diski çıkarın ve başka bir yerde saklayın: böylece virüs veya yangın ona ulaşamaz.
+H4_T¦Nasıl kopyalar
+H4_B¦Dosyaların kopyası: dosyalar oldukları gibi, Dosya Gezgini’nde açabilirsiniz. Değişen ve silinen dosyalar eski sürüm olarak saklanır.\n7-Zip tam: her seferinde baştan sona yeni bir arşiv.\n7-Zip artımlı: bir tam arşiv, sonra yalnızca son yedekten bu yana değişenler. En küçüğü.\n7-Zip fark: bir tam arşiv, sonra o tam arşivden bu yana değişen her şey. Geri yükleme için yalnızca iki dosya gerekir.\nDaha yüksek sıkıştırma daha çok zaman ve bellek ister. Fotoğraf, video ve PDF dosyaları için 1 yeterlidir. Arşivin parolası olabilir; parola olmadan biz dahil hiç kimse arşivi açamaz.\nBaşka bir programda açık olan dosyalar, Windows’un yedekleme süresince oluşturduğu bir anlık görüntüden okunur. NTFS veya ReFS kullanan dahili ve harici disklerde çalışır; diğer yerlerde dosyalar doğrudan okunur. Onay kutusu hedefin ayarlarındadır.
+H5_T¦Zamanlama ve hariç tutulanlar
+H5_B¦Her hedefin kendi zamanlaması vardır: elle, N dakikada bir, her gün, seçilen günlerde veya harici disk bağlandığında. Bilgisayar kapalı olduğu için kaçırılan bir çalıştırma, bilgisayar yeniden açılınca başlar.\nGörevler birbiri ardına çalışır. Geçici dosyalar atlanır; “Klasörler” sekmesinde kendi kurallarınızı ve bir boyut sınırı ekleyebilirsiniz.
+H6_T¦Başlangıç ekranı
+H6_B¦Her bilgisayar görevleriyle birlikte gösterilir. “Çalıştır” bir görevi hemen başlatır. “Duraklat” onu bir süreliğine durdurur, “Sürdür” kaldığı yerden devam ettirir; bu sırada o bilgisayarın diğer görevleri bekler. Görev çalışırken adımı, yüzdeyi ve kalan süreyi görürsünüz.\nAlttaki göstergeler işlemciyi ve belleği gösterir. Kopyalarının bulunduğu diskin ne kadar dolu olduğunu ve son çalıştırmalarda neyin ters gittiğini görmek için bir göreve tıklayın; bu metni kopyalayabilirsiniz.\nOnların altında bilgisayarın diskleri vardır. Yenisi kendiliğinden görünür. Kaybolan bir dahili disk veya ağ konumu, geri gelene ya da siz onu ✕ ile listeden silene kadar kırmızı kalır. Harici diskler ve USB bellekler yalnızca bağlıyken gösterilir.
+H7_T¦Denetimler
+H7_B¦Okunamayan bir kopya, hiç olmamasından daha kötüdür, çünkü ona güvenirsiniz. Bu yüzden MaxaBackup her yeni kopyayı denetlemenin yanı sıra zaman zaman eski kopyaları yeniden okur ve deneme olarak birkaç dosyayı geri yükler. Sıklığı tüm görevler için “Genel ayarlar…” bölümünde, tek bir görev için onun “Denetimler” sekmesinde ayarlanır.
+H8_T¦Dosyaları geri yükleme
+H8_B¦Görevi açın, “Geri yükle” sekmesinde hedefi ve zamanı seçin, “Klasöre geri yükle…” düğmesine basın. Dosyalar seçtiğiniz klasöre gider, asla asıllarının üzerine yazılmaz. Yalnızca bir bölümü geri yüklemek için yolunun başını yazın.\nMaxaBackup olmadan: dosyaların kopyası Dosya Gezgini’nde (“current” klasörü), arşiv ise 7-Zip ile açılır.
+H9_T¦Geçmiş ve istatistikler
+H9_B¦Bir görevin “Geçmiş” sekmesi her çalıştırmayı iletileriyle listeler. “İstatistikler” her adımın süresini, boyutu ve hızı, kullanılan işlemci ve belleği, önceki ve sonraki boş alanı, en büyük dosya ve klasörleri ve önceki çalıştırmaları gösterir. Boyut veya süredeki ani bir sıçrama bir sorunu, hatta dosyaları şifreleyen bir virüsü gösterebilir.
+H10_T¦Diğer bilgisayarları yönetme
+H10_B¦Tek bir pencereden diğer bilgisayarlardaki, örneğin bir sunucudaki MaxaBackup’ı yönetebilirsiniz.\n1. Diğer bilgisayarda: “Uzaktan yönetim…” ve “Eşleştirme kodunu göster”.\n2. Burada: “Bilgisayar ekle…”, adresi ve kod.\nSonra onun görevleri burada görünür ve “Uzak masaüstü” ekranını gösterir; o ekranda kırmızı bir çubuk kimin bağlı olduğunu bildirir. Yalnızca yerel ağda veya VPN üzerinden ve yalnızca eşleştirilmiş bilgisayarlar arasında çalışır.
+H11_T¦Güncellemeler
+H11_B¦MaxaBackup kendini sessizce günceller. Hizmet günde bir kez maxasoft.app’e daha yeni bir sürüm olup olmadığını sorar; yalnızca programın adı ve sürümü gönderilir. Bir dosya yalnızca Maxa Soft imzasını taşıyorsa kurulur ve asla yedekleme veya geri yükleme sürerken ya da siz pencerede çalışırken kurulmaz. Yeni sürüm başlamazsa önceki geri gelir. Ayarlar ve kopyalar kalır.\nAşağıdaki “Güncellemeleri denetle” ile hemen denetleyebilirsiniz.
+H13_T¦Bir şeyler ters giderse
+H13_B¦“Hizmet: çalışmıyor”: Windows’un “Hizmetler” programını açıp MaxaBackup’ı başlatın veya bilgisayarı yeniden başlatın.\n“Atlanan dosyalar”: başka bir program onları kullanıyordu veya izin yoktu; okunabilirlerse bir sonraki çalıştırmada kopyalanırlar.\n“Dosya arşivlenirken değişti”: birisi üzerinde çalışıyordu; bir dahaki sefere yeniden alınır. En iyisi kimsenin çalışmadığı bir saattir.\n“Disk dolu”: hedefte daha az sürüm veya arşiv saklayın.\nBaşka bir bilgisayara bağlantı yok: açık olduğunu, orada uzaktan yönetimin etkin olduğunu ve aynı ağda veya VPN’de olduğunuzu denetleyin.\nArada bir kendiniz bir dosyayı geri yükleyin: yedeğinizin işe yaradığını ancak o zaman bilirsiniz.
+H12_T¦Diskler, RAID ve e-posta
+H12_B¦MaxaBackup günde bir kez bilgisayarın disklerine ve Windows’un oluşturduğu RAID’e bakar. “Diskler” düğmesindeki ışık hiçbir şey bulunmadığında yeşil, uyarıda sarı, sorunda kırmızıdır; ne olduğunu ve ne yapılacağını görmek için ona basın.\nÖnceki durumu hatırlar: eksik bir disk veya artık var olmayan bir yansıtma da bildirilir.\nWindows’un göstermediği şeyler, örneğin NAS içindeki diskler veya bir denetleyicinin oluşturduğu RAID, görünmüyor olarak listelenir; bu, sorunsuz oldukları anlamına gelmez.\n“Genel ayarlar…” bölümünde “E-posta bildirimleri…” seçeneğini açabilirsiniz: bir yedekleme başarısız olduğunda veya bir diskte sorun çıktığında ileti gelir. Kapalı bir bilgisayardan kimse ileti gönderemez, bu yüzden arada bir pencereye bakın.\nİleti neyin ters gittiğini ve neyi denetleyeceğinizi sade sözlerle anlatır. Orada, zamanlanmış bir görevin çok uzun süredir başarılı yedeği olmadığında ileti gelmesini ve belirlediğiniz saatte günlük rapor almayı da seçebilirsiniz.
+Disks¦Diskler
+DisksTitle¦Diskler – {0}
+DisksGood¦Hiçbir sorun bulunmadı.
+DisksNotYet¦Diskler henüz denetlenmedi.
+DisksChecked¦Denetlendi: {0}
+DisksCheckNow¦Şimdi denetle
+DisksKnown¦Bundan haberim var
+DisksKnownMark¦(bundan haberiniz var)
+DisksRaid¦Windows RAID’i
+DisksNoRaid¦Windows’un burada RAID’i yok.
+DisksNotVisible¦Buradan görünmeyenler
+DiskOk¦sorunsuz
+DiskAttention¦ilgilenilmesi gerekiyor
+DiskNoData¦durum okunamıyor
+DiskCounters¦değiştirilen sektör {0}, okunamayan {1}, bağlantı hatası {2}
+ArrayState.Good¦sorunsuz
+ArrayState.Rebuilding¦kopyalanıyor
+ArrayState.Degraded¦yedeksiz
+ArrayState.Failed¦bozuk
+ArrayState.Unknown¦bilinmiyor
+MailButton¦E-posta bildirimleri…
+MailTitle¦E-posta bildirimleri – {0}
+MailIntro¦Bir yedekleme başarısız olduğunda veya bir diskte sorun çıktığında ileti gelir. Kendi e-posta hesabınız üzerinden, doğrudan o bilgisayardan gönderilir. Gmail ve daha pek çoğu, her zamanki parolanızı değil, hesapta oluşturulan bir “uygulama şifresi” ister.
+MailEnabled¦E-posta bildirimleri gönder
+MailServer¦Giden e-posta sunucusu (ör. smtp.gmail.com)
+MailPort¦Bağlantı noktası (genellikle 587)
+MailTls¦Şifreli bağlantı (TLS)
+MailUser¦Kullanıcı adı
+MailPassword¦Parola
+MailFrom¦Gönderen (boş = kullanıcı adı)
+MailTo¦Alıcı
+MailWhen¦Ne zaman
+NotifyLevel.ErrorsOnly¦Hatalar ve disk sorunları
+NotifyLevel.ErrorsAndWarnings¦Yedekleme uyarılarla bittiğinde de
+NotifyLevel.Always¦Her yedeklemeden sonra
+MailTest¦Deneme iletisi gönder
+MailTestOk¦Gönderildi. Gelen kutunuza, istenmeyen postalara da bakın.
+MailTesting¦Gönderiliyor…
+MailLastError¦Son ileti gönderilemedi: {0}
+MailNoServer¦Giden e-posta sunucusunu yazın.
+MailBadPort¦Bağlantı noktası 1 ile 65535 arasında bir sayıdır.
+MailNoTo¦“Alıcı” alanına geçerli bir adres yazın.
+MailNoFrom¦“Gönderen” alanına geçerli bir adres yazın.
+MailPasswordAgain¦Sunucu farklı: parolayı yeniden yazın.
+MailDaily¦Her şey yolundayken de her gün kısa bir rapor
+MailDailyTime¦Saat (ss:dd)
+MailLate¦Zamanlanmış bir görevin bu kadar saattir başarılı yedeği yoksa uyar (0 = hiçbir zaman)
+MailBadHours¦Saat sayısı 0 ile 8760 arasında bir sayıdır.
+DiskGone¦eksik
+DiskNobody¦kimse oturum açmamış
+DiskReachable¦erişilebilir
+DiskSeen¦Son görülme: {0}
+DiskForget¦Listeden sil
+DiskForgetAsk¦{0} listeden silinsin mi? Diskte hiçbir şey değişmez. Yeniden bağlanırsa geri gelir.
+Storage.Unknown¦disk
+Storage.Internal¦dahili disk
+Storage.External¦harici disk
+Storage.Flash¦USB bellek
+Storage.Network¦ağ konumu
+Storage.Other¦bulut veya sanal disk
+FlashTitle¦USB bellek
+FlashWarning¦USB bellek, yedek için güvenli bir yer değildir. Uyarı vermeden bozulabilir ve kolayca kaybolur. Onu yalnızca ek kopya olarak kullanın, asıl kopyayı başka bir diskte veya ağda tutun.
+FlashOther¦Başka bir yer seç
+FlashGo¦USB bellekle devam et
+OnlyFlash¦⚠ yalnızca USB bellekte
+ExternalAdvice¦Kopyalamadan sonra diski çıkarın ve başka bir yerde saklayın.
+# service: findings, mails, messages
+disk.failing¦{0} diski yakında bozulacağını bildiriyor.
+disk.failing.do¦Şimdi başka bir diske yeni bir yedek alın ve bunu değiştirin.
+disk.bad¦{0} diskinde okunamayan {1} sektör var.
+disk.bad.do¦Bazı dosyalar şimdiden zarar görmüş olabilir. Kopyalarınızı denetleyin ve diski değiştirmeyi planlayın.
+disk.warning¦Windows, {0} diski için bir uyarı veriyor.
+disk.warning.do¦Dosyalarının başka bir diskte kopyası olduğundan emin olun ve diski izleyin.
+disk.realloc¦{0} diski {1} yıpranmış sektörü yedekleriyle değiştirdi.
+disk.realloc.do¦Hâlâ çalışıyor. Sayı artarsa diski değiştirin.
+disk.cable¦{0} diskinin bağlantısında {1} yeni hata oluştu.
+disk.cable.do¦Genellikle kablodandır: bilgisayarı kapatın, kabloyu iyice takın veya değiştirin.
+disk.missing¦{0} diski artık yok.
+disk.missing.do¦Onu siz çıkardıysanız “Bundan haberim var” düğmesine basın. Değilse kablolarını denetleyin: bozulmuş olabilir.
+raid.degraded¦RAID {0} yedeksiz çalışıyor: disklerinden biri devre dışı kaldı.
+raid.degraded.do¦Dosyalarınız hâlâ yerinde, ama bir sonraki arızada kaybolurlar. Şimdi bir yedek alın ve bozuk diski değiştirin.
+raid.failed¦RAID {0} bozuldu.
+raid.failed.do¦Üzerine hiçbir şey yazmayın. Dosyaları başka bir diskteki kopyadan geri yükleyin veya bir uzmana danışın.
+raid.rebuilding¦RAID {0} kendini bir diske kopyalıyor.
+raid.rebuilding.do¦Bitene kadar yedek yoktur. Bilgisayarı kapatmayın; saatlerce sürebilir.
+raid.gone¦RAID {0} artık yok.
+raid.gone.do¦Dosyalar yalnızca tek bir diskte. RAID’i siz kaldırdıysanız “Bundan haberim var” düğmesine basın; değilse yeniden kurulmasını sağlayın.
+raid.split¦{0}, ayrılmış bir yansıtmanın iki yarısıdır.
+raid.split.do¦En yeni dosyalar yalnızca birinde ve artık hiçbir şey yansıtılmıyor. Yansıtmayı yeniden kurun (bu, eski yarıyı siler) veya “Bundan haberim var” düğmesine basın.
+disk.unused¦{0} üzerinde kimsenin kullanmadığı harfsiz bir birim var.
+disk.unused.do¦Kopyalarınızı barındırabilir. Önce üzerinde eski dosyalar olup olmadığına bakın.
+copy.samedisk¦{0} için tek kopyalar (“{1}” görevi) aynı diskte.
+copy.samedisk.do¦Disk bozulursa ikisi de kaybolur. Başka bir diskte veya NAS’ta bir hedef ekleyin.
+note.disks¦Bu bilgisayarın diskleri okunamadı.
+note.arrays¦Windows’un burada RAID’i olup olmadığı okunamadı.
+note.smart¦{0} diskinin durumu okunamıyor.
+note.controller¦Bir RAID denetleyicisi var. Onun oluşturduğu RAID yalnızca üreticisinin programında görünür.
+note.nas¦NAS ({0}) içindeki diskler buradan görünmüyor. Kendi sayfasına bakın ve oradan e-posta bildirimlerini açın.
+mail.disk¦{0}: diskleri denetleyin
+mail.disk.intro¦MaxaBackup {0} bilgisayarında şunu buldu:
+mail.failed¦{0}: “{1}” yedeği başarısız oldu
+mail.warned¦{0}: “{1}” yedeği uyarılarla tamamlandı
+mail.ok¦{0}: “{1}” yedeği başarılı
+mail.run¦Hedef: {0}\nBaşlangıç: {1}\nKopyalanan dosya: {2}, atlanan: {3}
+mail.more¦… ve {0} tane daha. Hepsi görevin geçmişinde.
+mail.quiet¦Bu sürerse, hakkında günde bir ileti alırsınız.
+mail.test¦{0}: deneme iletisi
+mail.test.body¦{0} üzerindeki MaxaBackup e-posta bildirimleri çalışıyor.
+Msg.Cancelled¦Bitmeden durduruldu (hizmetin durması, güncelleme veya yeniden başlatma).
+Msg.Denied¦{f}: erişim engellendi
+Msg.NoFolder¦{f}: kopya için klasör oluşturulamadı
+Msg.NotFound¦{f}: dosya bulunamadı
+Msg.InUse¦{f}: başka bir programda açık
+Msg.BadName¦{f}: ad orada kabul edilmiyor (genellikle çok uzun)
+Msg.Full¦{f}: disk dolu
+Msg.Changed¦{f}: kopyalanırken değişti; bir dahaki sefere yeniden alınır
+Msg.NoMatch¦{f}: {a} içindeki kayıtla uyuşmuyor
+Msg.Differs¦{f}: arşivde aslından farklı
+Msg.Missing¦{f}: kopyada eksik
+Msg.Damaged¦{f}: kopya hasarlı
+Msg.NoDisk¦Harici disk bağlı değil.
+Msg.NoServer¦Bağlantı yok: {p}: {m}
+Msg.NoPlace¦Kopyaların yerine erişilemiyor: {p}
+Msg.NoPlace.do¦Bu diskin veya ağ klasörünün yerinde ve açık olduğunu, görevdeki yolun doğru olduğunu denetleyin.
+Msg.PlaceDenied¦Kopyaların yerine erişim engellendi: {p}
+Msg.PlaceDenied.do¦Hedefin kullanıcı adını, parolasını ve bu klasördeki izinlerini denetleyin.
+Msg.PlaceFull¦Kopyaların diski dolu.
+Msg.PlaceFull.do¦Orada yer açın, görevde daha az sürüm saklayın veya daha büyük bir disk seçin.
+Msg.NoDisk.do¦Diski bağlayın ve yedeklemeyi yeniden başlatın.
+Msg.NoServer.do¦Ağ aygıtının açık ve ağda olduğunu, hedefin kullanıcı adını ve parolasını denetleyin.
+Msg.NoGoogle¦Google Drive klasörü yerinde değil: {p}
+Msg.NoGoogle.do¦Masaüstü için Google Drive’ın çalıştığını ve oturum açıldığını denetleyin.
+Msg.NoSource¦Yedeklenecek klasör yerinde değil: {p}
+Msg.NoSource.do¦Taşınıp taşınmadığını, adının değişip değişmediğini veya diskinin eksik olup olmadığını denetleyin ve görevi düzeltin.
+Msg.FolderUnread¦{f}: klasör okunamıyor
+Msg.NothingToArchive¦Arşivlenecek bir şey yok: klasörlerdeki hiçbir dosya okunamıyor.
+Msg.NoSources¦Görevin yedeklenecek klasörü yok.
+Msg.BadArchive¦Yeni arşiv denetimden geçmedi ve saklanmadı.
+Msg.BadArchive.do¦Yedeklemeyi yeniden başlatın. Yine olursa kopyaların diskini denetleyin.
+Msg.Damaged.do¦Yedeklemeyi yeniden başlatın ve kopyaların diskini denetleyin.
+mail.check¦Denetlenecekler:
+mail.late¦{0}: uzun süredir başarılı yedek yok
+mail.late.intro¦{0} bilgisayarında şu yedekler alınmış olmalıydı ama alınmadı:
+mail.late.last¦Son başarılı: {0}.
+mail.late.never¦Hiç başarılı olmadı.
+mail.late.do¦MaxaBackup’ı açın, görevi seçin ve pencerenin altındaki sorunlara bakın.
+mail.day.good¦{0}: her şey yolunda
+mail.day.bad¦{0}: sorunlar – {1}
+mail.day.intro¦{0} bilgisayarının günlük raporu, {1}
+mail.day.none¦henüz yedek yok
+mail.day.run.Success¦Son yedek: {0}, başarılı.
+mail.day.run.Warning¦Son yedek: {0}, uyarılarla.
+mail.day.run.Error¦Son yedek: {0}, BAŞARISIZ.
+mail.day.run.Skipped¦Son yedek: {0}, alınmadı – disk bağlı değildi.
+mail.day.check¦Kopyaların denetiminde hata bulundu ({0}).
+mail.day.free¦Orada boş alan: {0} / {1}
+mail.day.disks.good¦✔ Bilgisayarın diskleri: sorun bulunmadı.
+mail.day.disks.unknown¦– Bilgisayarın diskleri henüz denetlenmedi.
+mail.day.end¦Bu rapor her gün gelir. Bir gün gelmezse {0} açık mı ve internete bağlı mı, denetleyin.
+# the bar of the remote desktop
+Red.From¦Uzak bağlantı:
+Red.Stop¦Bağlantıyı kes

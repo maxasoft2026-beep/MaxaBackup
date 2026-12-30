@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>MaxaBackup.Service</RootNamespace>
+    <AssemblyName>MaxaBackup.Service</AssemblyName>
+    <OutputType>Exe</OutputType>
+    <ApplicationIcon>../../installer/maxabackup.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="10.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MaxaBackup.Core\MaxaBackup.Core.csproj" />
+  </ItemGroup>
+</Project>

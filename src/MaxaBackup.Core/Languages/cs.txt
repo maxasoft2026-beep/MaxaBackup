@@ -1,0 +1,557 @@
+# key¦text. \n is a new line (not after another \, as in \\nas), {0} is a value. The same keys in the same order in every language.
+# window
+NewTask¦Nová úloha
+TaskName¦Název úlohy
+Enabled¦Zapnuto
+Save¦Uložit nastavení
+TabFolders¦Složky
+TabRestore¦Obnovení
+TabHistory¦Historie
+Sources¦Složky k zálohování
+AddFolder¦Přidat složku…
+Remove¦Odebrat
+Exclusions¦Výjimky
+UseDefaults¦Přeskakovat dočasné soubory (dočasné soubory Office, Thumbs.db, Temp, node_modules, bin, obj …)
+Patterns¦Vlastní pravidla, jedno na řádek (např. *.iso, Archiv 2015/, Projekty/*/bin/)
+MaxSize¦Přeskakovat soubory větší než (MB, prázdné = bez omezení)
+Targets¦Cíle: kam a jak se tato úloha kopíruje. Jedna úloha může mít několik cílů s různými metodami.
+AddTarget¦Přidat cíl
+VerifyNow¦Zkontrolovat kopie nyní
+ColName¦Název
+ColPlace¦Místo
+ColPath¦Složka
+ColMethod¦Metoda
+ColVersions¦Verze
+ColSchedule¦Plán
+TargetName¦Název cíle
+Folder¦Složka pro kopie
+Browse¦Procházet…
+Method¦Metoda
+DeletedDays¦Uchovávat smazané soubory (dny)
+FullEvery¦Nový úplný archiv každých (dní)
+Compression¦Komprese 0–9
+ArchivePassword¦Heslo archivu (volitelné)
+NasUser¦Uživatel NAS
+NasPassword¦Heslo NAS
+PasswordSaved¦(uloženo – změníte zadáním nového)
+Serial¦Sériové číslo disku
+DetectSerial¦Načíst z disku složky
+Every¦Každých (minut)
+At¦V (HH:mm)
+Days¦Dny
+Snapshot¦Kopírovat otevřené soubory (snímek Windows)
+RestorePoints¦Body obnovení
+RestoreTo¦Obnovit do složky…
+RestoreFilter¦Jen cesty začínající na (volitelné, např. Účetnictví/2026/)
+RestoreHelp¦Soubory se obnoví do složky, kterou zvolíte, nikdy přes originály.
+Refresh¦Obnovit zobrazení
+ColTime¦Čas
+ColTask¦Úloha
+ColTarget¦Cíl
+ColOperation¦Operace
+ColResult¦Výsledek
+ColCopied¦Zkopírováno
+Language¦Jazyk
+VerifyEvery¦Kontrolovat staré kopie každých (dní)
+RestoreTestEvery¦Test obnovení každých (dní)
+SevenZip¦7-Zip (prázdné = přibalený)
+ServiceOk¦Služba: běží
+ServiceDown¦Služba: neběží – plánované zálohy se neprovádějí
+Saved¦Nastavení uloženo.
+SavedNoService¦Nastavení uloženo do souboru; služba neběží.
+Queued¦Spuštěno. Výsledek najdete v Historii.
+SelectTarget¦Nejprve vyberte cíl.
+ConfirmDelete¦Smazat tuto úlohu? Již vytvořené kopie se nesmažou.
+NewTaskName¦Nová úloha
+RestoreDone¦Obnovení dokončeno
+EditTarget¦Změnit…
+TargetsHint¦Řádek změníte dvojitým kliknutím.
+NoTargets¦Zatím žádné cíle. Stiskněte „Přidat cíl“ a zvolte, kam, jak a kdy se úloha kopíruje.
+StepWhere¦1. Kam
+StepHow¦2. Jak
+StepWhen¦3. Kdy
+Back¦‹ Zpět
+Next¦Další ›
+OkTarget¦OK
+Cancel¦Zrušit
+WhereTitle¦Kam se mají kopie ukládat?
+KindLocalHint¦Jiný disk nebo oddíl tohoto počítače, např. D:\Backup.
+KindExternalHint¦Disk USB; rozpozná se podle sériového čísla, ne podle písmene. Mezi zálohami může být odpojený.
+KindNasHint¦Síťová složka \\server\složka s vlastním uživatelem; nepřipojuje se jako písmeno jednotky.
+KindGoogleHint¦Složka Google Disku pro počítač, např. G:\Můj disk\Backup.
+HowTitle¦Jak se má kopírovat?
+MirrorHint¦Soubory tak, jak jsou; otevřete je v Průzkumníku. Změněné a smazané soubory se uchovávají jako verze.
+FullHint¦Pokaždé celý nový archiv. Jednoduché, ale zabírá nejvíc místa.
+IncrHint¦Úplný archiv a pak jen změny od poslední zálohy. Nejmenší; k obnovení je potřeba úplný a všechny následující.
+DiffHint¦Úplný archiv a pak změny od posledního úplného. K obnovení je potřeba úplný a poslední.
+VersionsMirror¦Počet starých verzí na soubor
+VersionsArchive¦Počet uchovávaných úplných řad archivů
+WhenTitle¦Kdy se má spouštět?
+DriveScheduleHint¦„Po připojení disku“ je určeno pro externí disk.
+TargetNameHint¦Volitelné; prázdné = metoda a složka.
+ErrNoFolder¦Zvolte složku pro kopie.
+ErrNasPath¦Síťová složka začíná \\, např. \\nas\backup.
+ErrFullPath¦Zadejte úplnou cestu, např. D:\Backup.
+ErrVersions¦Verze: číslo od 1 do 1000.
+ErrDays¦Dny: celé číslo.
+ErrCompression¦Komprese: číslo od 0 do 9.
+ErrInterval¦Minuty: celé číslo.
+ErrTime¦Čas ve tvaru HH:mm, např. 02:00.
+ErrDaysOfWeek¦Zvolte alespoň jeden den.
+RestoreTarget¦Cíl
+NoPoints¦Tento cíl zatím nemá body obnovení – nejprve spusťte zálohu.
+SaveFailed¦Nastavení se nepodařilo uložit: služba neběží a okno nemá právo zapsat soubor (spusťte MaxaBackup jako správce).
+SelectPoint¦Vyberte bod obnovení.
+ThisComputer¦Tento počítač
+AddComputer¦Přidat počítač…
+RemoveComputer¦Odebrat
+RemoteManagement¦Vzdálená správa…
+ConfirmRemoveComputer¦Odebrat tento počítač ze seznamu? Chcete-li ho znovu spravovat, musíte ho znovu spárovat.
+RemoteDown¦Bez spojení s {0}
+UpdateTo¦Aktualizovat na v{0}
+ConfirmUpdate¦Aktualizovat MaxaBackup na {0} z v{1} na v{2}?\n\nInstalátor je podepsán společností Maxa Soft a před spuštěním se tam ověří. Služba na {0} se restartuje (asi minutu); nastavení a kopie zůstanou.
+UpdateSending¦Aktualizace se odesílá na {0}…
+UpdateStarted¦{0} instaluje v{1}. Spojení se obnoví asi za minutu.
+UpdateDone¦{0} je aktualizován na v{1}.
+RemoteOk¦Připojeno k {0}
+RemoteTitle¦Vzdálená správa
+RemoteIntro¦Jiné počítače s MaxaBackup mohou spravovat zálohy tohoto počítače: úlohy, cíle, historii a obnovení. Jen spárované počítače, jen z místní sítě nebo VPN, přes šifrované spojení.
+RemoteEnable¦Povolit správu z jiných počítačů
+Port¦Port
+ApplyPort¦Změnit port
+RemoteListening¦Čeká se na spojení. Adresa tohoto počítače: {0}, port {1}.
+RemoteOff¦Vypnuto – žádný jiný počítač se nemůže připojit.
+RemoteStarting¦Spouštění…
+Fingerprint¦Otisk tohoto počítače: {0}
+Pairing¦Spárovat počítač
+PairingHelp¦Stiskněte „Zobrazit párovací kód“ (zapne také vzdálenou správu) a zadejte kód na druhém počítači v „Přidat počítač…“. Kód platí jednou, 3 dny, i po restartu; „Ukončit párování“ ho zruší.
+ShowCode¦Zobrazit párovací kód
+CloseCode¦Ukončit párování
+CodeValidUntil¦Platí do {0}
+PairedWith¦Spárováno s {0}.
+PairedComputers¦Počítače, které smějí spravovat tento
+ColPaired¦Spárováno
+ColLastSeen¦Poslední spojení
+Close¦Zavřít
+ErrPort¦Port: číslo od 1024 do 65535.
+AddComputerTitle¦Přidat počítač ke správě
+AddComputerHelp¦Na druhém počítači otevřete MaxaBackup → „Vzdálená správa…“, zapněte ji a stiskněte „Zobrazit párovací kód“. Pak sem zadejte jeho adresu a kód.
+Address¦Adresa (IP nebo název počítače)
+PairingCode¦Párovací kód
+ComputerName¦Název v seznamu (volitelné)
+Pair¦Spárovat
+Pairing…¦Připojování…
+ErrAddress¦Zadejte adresu počítače.
+ErrCode¦Kód má 12 písmen a číslic, např. ABCD-EFGH-JKLM.
+ChooseFolderOn¦Zvolte složku na {0}
+Up¦Nahoru
+Go¦Přejít
+Choose¦Zvolit
+NewFolder¦Nová složka…
+NewFolderTitle¦Nová složka
+NewFolderIn¦Složka se vytvoří v {0}
+NewFolderDefault¦Záloha
+Create¦Vytvořit
+ErrFolderName¦Tento název nelze pro složku použít (nepovoleno: \ / : * ? " < > |, mezera nebo tečka na konci).
+Op.Backup¦Záloha
+Op.Verify¦Kontrola kopií
+Op.RestoreTest¦Test obnovení
+Phase.Starting¦Spouštění…
+Phase.Scanning¦Hledání souborů ve složkách
+Phase.Copying¦Kopírování nových a změněných souborů (každá kopie se znovu přečte a porovná)
+Phase.Cleaning¦Přesouvání smazaných souborů a odstraňování starých verzí
+Phase.Reading¦Čtení souborů pro archiv
+Phase.Archiving¦7-Zip vytváří archiv
+Phase.Testing¦7-Zip testuje nový archiv
+Phase.Checking¦Porovnávání archivu se soubory
+Phase.Verifying¦Kontrola existujících kopií
+Phase.RestoreTest¦Obnovení několika souborů do dočasné složky a porovnání
+ProgressFound¦nalezeno souborů: {0}, {1}
+ProgressFiles¦soubor {0} z {1}
+ProgressBytes¦{0} z {1}
+ProgressElapsed¦běží {0}
+ProgressNothing¦není co kopírovat
+RemoteDesktop¦Vzdálená plocha
+DesktopTitle¦Vzdálená plocha – {0}
+DesktopConnecting¦Připojování k {0}…
+DesktopEnded¦Relace vzdálené plochy skončila.
+DesktopTooOld¦{0} má starší MaxaBackup bez vzdálené plochy. Nejprve ho aktualizujte („Aktualizovat na v…“ na úvodní obrazovce).
+Disconnect¦Odpojit
+Connecting¦Připojování…
+WaitingCount¦čeká: {0}
+TaskOff¦(vypnuto)
+NoFolders¦zatím žádné složky
+NoTargetsShort¦zatím žádný cíl
+Never¦nikdy
+Today¦dnes {0}
+Tomorrow¦zítra {0}
+Yesterday¦včera {0}
+Sched.Manual¦ručně
+Sched.Interval¦každých {0} min
+Sched.Daily¦denně {0}
+Sched.Weekly¦{0} {1}
+Sched.OnDriveConnected¦po připojení disku
+Method.Mirror¦Kopie
+Method.FullArchive¦7z úplný
+Method.IncrementalArchive¦7z přírůstkový
+Method.DifferentialArchive¦7z rozdílový
+ColWhat¦Co
+ColWhere¦Kam
+ColWhen¦Kdy
+ColLast¦Poslední záloha
+ColNext¦Další
+ColNow¦Nyní
+Run¦Spustit
+NoTasksHere¦Na tomto počítači zatím nejsou úlohy. Stiskněte „Nová úloha“.
+TasksHint¦Kliknutím na úlohu zobrazíte její disk. „Upravit“ ji otevře.
+GeneralSettings¦Obecná nastavení…
+GeneralTitle¦Obecná nastavení – {0}
+GeneralIntro¦Platí pro všechny úlohy tohoto počítače. Úloha může mít vlastní kontroly (karta „Kontroly“ úlohy).
+SaveTask¦Uložit
+RunTaskNow¦Spustit úlohu nyní
+DeleteTaskBtn¦Smazat úlohu
+RunTargetNow¦Spustit tento cíl nyní
+TabTargetsSchedule¦Cíle a plán
+TabChecks¦Kontroly
+ChecksIntro¦Jak často služba kontroluje kopie této úlohy: přečte staré kopie a porovná je a několik souborů obnoví do dočasné složky.
+ChecksZero¦0 = nikdy.
+UseComputerDefault¦Podle obecných nastavení (dní: {0})
+ConfirmSaveChanges¦Úloha má neuložené změny. Uložit je?
+ErrTaskName¦Pojmenujte úlohu.
+ErrChecksDays¦Dny musí být celé číslo od 0 do 3650.
+TaskOn¦na {0}
+QueuedTask¦Úloha je ve frontě. Průběh uvidíte na úvodní obrazovce.
+NeedSaveTask¦Změnu zachováte stisknutím „Uložit“.
+Restoring¦Obnovování… může to chvíli trvat.
+DestinationKind.LocalFolder¦Disk tohoto počítače
+DestinationKind.ExternalDrive¦Externí disk
+DestinationKind.NetworkShare¦Síťová složka (NAS)
+DestinationKind.GoogleDrive¦Google Disk
+BackupMethod.Mirror¦Kopie souborů (s verzemi)
+BackupMethod.FullArchive¦7-Zip: pokaždé úplný archiv
+BackupMethod.IncrementalArchive¦7-Zip: přírůstkový
+BackupMethod.DifferentialArchive¦7-Zip: rozdílový
+ScheduleKind.Manual¦Jen ručně
+ScheduleKind.Interval¦Každých N minut
+ScheduleKind.Daily¦Každý den
+ScheduleKind.Weekly¦Zvolené dny v týdnu
+ScheduleKind.OnDriveConnected¦Po připojení disku
+RunStatus.Success¦✔ Úspěch
+RunStatus.Warning¦⚠ Varování
+RunStatus.Error¦✖ Chyba
+RunStatus.Skipped¦– Přeskočeno
+DiskLine¦{0}: {1}, volno {2} (využito {3:0} %)
+DiskFits¦Složky úlohy mají asi {0}: volné místo stačí přibližně na {1} úplných kopií.
+DiskUnknown¦Velikost tohoto disku teď není známa (nedostupný).
+DiskType.Fixed¦disk
+DiskType.Removable¦vyměnitelný disk
+DiskType.Network¦síť
+DiskType.CDRom¦CD/DVD
+DiskType.Ram¦disk RAM
+FolderOnThisDisk¦Tato složka je na {0}
+WizardTitle¦Nová úloha na {0}
+WizStepName¦1. Název
+WizStepFolders¦2. Složky
+WizStepTargets¦3. Kam
+WizStepChecks¦4. Kontroly
+WizStepSummary¦5. Souhrn
+WizNameTitle¦Co bude tato úloha uchovávat?
+WizNameHint¦Krátký název, např. „Účetnictví“. Kopie se ukládají do složky se stejným názvem.
+WizFoldersTitle¦Které složky se zálohují?
+WizFoldersHint¦Přidejte jednu nebo více složek počítače {0}. Uchová se vše, co obsahují, kromě dočasných a zbytečných souborů.
+RemoveFolder¦Odebrat
+Measuring¦Měření složek…
+Measured¦souborů: {0}, {1}
+MeasuredIncomplete¦nejméně {0} souborů, {1} – je jich víc, spočítat všechny trvalo příliš dlouho
+MeasureOld¦Velikost se zobrazí, až bude mít {0} MaxaBackup 0.4 nebo novější.
+WizTargetsTitle¦Kam, jak a kdy se kopie vytvářejí?
+WizTargetsHint¦Přidejte alespoň jeden cíl: místo, metodu a plán. Další cíle můžete přidat později v okně úlohy.
+WizChecksTitle¦Kontroly kopií
+WizChecksHint¦Každá nová kopie se vždy kontroluje hned po záloze. Zde: jak často se znovu čtou starší kopie a zkušebně obnovuje několik souborů.
+WizSummaryTitle¦Zkontrolovat a uložit
+SumName¦Úloha
+SumFolders¦Složky
+SumTargets¦Cíle
+SumChecks¦Kontroly
+SumChecksValue¦starší kopie každých {0} dní, test obnovení každých {1} dní
+SaveAndRun¦Uložit a hned spustit
+ErrNoSources¦Přidejte alespoň jednu složku.
+ErrNoTargets¦Přidejte alespoň jeden cíl.
+EditTargetShort¦Změnit…
+RemoveTargetShort¦Odebrat
+Statistics¦Statistika
+StatsTitle¦Statistika – {0}
+StOld¦Toto spuštění provedl starší MaxaBackup (před 0.4): jsou známa jen základní čísla.
+StWhen¦Kdy
+StDuration¦Trvání
+StTrigger¦Spuštěno
+StResult¦Výsledek
+StSource¦Složky úlohy
+StSourceValue¦souborů: {0}, {1}
+StFiles¦Soubory v tomto spuštění
+StFilesValue¦zkopírováno: {0} · beze změny: {1} · odstraněno: {2} · přeskočeno: {3}
+StArchive¦Soubor archivu
+StCompressionValue¦{0} → {1} ({2:0} % originálu)
+StSpeed¦Rychlost
+StSpeedValue¦{0} za sekundu · souborů za sekundu: {1}
+StPhases¦Kroky
+StCpu¦Procesor
+StCpuValue¦MaxaBackup + 7-Zip: průměr {0:0.#} %, nejvíce {1:0.#} % počítače (jádra: {2}, {3:0.#} s procesorového času)\nCelý počítač: průměr {4:0.#} %, nejvíce {5:0.#} %
+StMemory¦Paměť
+StMemoryValue¦MaxaBackup + 7-Zip: až {0}\nCelý počítač: využito až {1} % z {2}
+StIo¦Přečteno / zapsáno
+StDest¦Cílový disk
+StDestValue¦volno před {0}, po {1} (z {2})
+StDestFits¦stačí asi na {0} dalších archivů této velikosti
+StLargestFiles¦Největší soubory
+StLargestFolders¦Největší složky
+StHistory¦Dřívější spuštění tohoto cíle
+StHistoryHint¦Náhlý skok v čase nebo velikosti může znamenat problém – nebo virus, který šifruje soubory.
+StColWhen¦Kdy
+StColTime¦Čas
+StColSize¦Velikost
+StColFiles¦Soubory
+StSchedule¦podle plánu
+StDiskConnected¦po připojení disku
+StByHand¦ručně
+StByHandFrom¦ručně z {0}
+StPeriodic¦pravidelná kontrola
+StNoRun¦Nejprve vyberte spuštění v seznamu.
+PhaseShort.Starting¦Začátek
+PhaseShort.Scanning¦Hledání souborů
+PhaseShort.Copying¦Kopírování
+PhaseShort.Cleaning¦Úklid
+PhaseShort.Reading¦Čtení souborů
+PhaseShort.Archiving¦Balení 7-Zip
+PhaseShort.Testing¦Test 7-Zip
+PhaseShort.Checking¦Porovnávání
+PhaseShort.Verifying¦Kontrola kopií
+PhaseShort.RestoreTest¦Test obnovení
+Edit¦Upravit
+Pause¦Pozastavit
+Resume¦Pokračovat
+Paused¦pozastaveno
+PausedSince¦Pozastaveno od {0}. Ostatní úlohy tohoto počítače čekají, dokud nestisknete „Pokračovat“.
+PauseDone¦{0}: pozastaveno
+ResumeDone¦{0}: pokračuje
+NeedsUpdate¦{0} má starší MaxaBackup, který to neumí. Nejprve ho aktualizujte.
+LeftWhole¦zbývá asi {0} (do {1})
+LeftStep¦tento krok: zbývá asi {0}; celková doba bude známa po prvním úplném spuštění
+LeftSoon¦dokončuje se…
+LeftUnknown¦zbývající čas: počítá se…
+LeftShort¦zbývá {0}
+GaugeCpu¦Procesor
+GaugeMemory¦Paměť
+MemoryOf¦{0} z {1}
+LoadOld¦bude známo po aktualizaci tamního počítače
+SelectTaskHint¦Kliknutím na úlohu výše zjistíte, jak plný je disk s jejími kopiemi.
+DiskFreeOf¦volno {0} z {1}
+DiskAsOf¦k {0}
+DiskUnknownShort¦teď nedostupný
+DiskMeasuring¦měří se…
+ProblemsTitle¦Problémy při posledních spuštěních
+ProblemsNone¦Při posledních spuštěních bez chyb.
+ProblemSkipped¦Přeskočené soubory: {0}
+ProblemMore¦… a dalších {0} (karta „Historie“ úlohy)
+NoHistoryYet¦Tato úloha zatím nevytvořila zálohu.
+# help, and the window since 0.6.0
+Help¦Nápověda
+Donate¦Podpořit
+DonateText¦MaxaBackup je zdarma. Pokud je pro vás užitečný, můžete ho podpořit na jeho stránce.
+About¦O programu
+AboutText¦MaxaBackup {0} · Maxa Soft. Obsahuje 7-Zip (Igor Pavlov, GNU LGPL).
+Website¦Web
+CheckUpdates¦Zkontrolovat aktualizace
+UpdateChecking¦Kontrola…
+UpToDate¦Máte nejnovější verzi ({0}).
+UpdateInstalling¦Instaluje se nová verze. Toto okno se zavře; otevřete MaxaBackup znovu asi za minutu.
+UpdateWaits¦Nová verze je připravena. Nainstaluje se, až nepoběží žádná záloha ani obnovení.
+UpdateFailed¦Kontrola se nezdařila. Zkuste to později.
+H1_T¦Co MaxaBackup dělá
+H1_B¦MaxaBackup uchovává kopie vašich složek na jiném disku, disku USB, v síťové složce (NAS) nebo ve složce Google Disku. Pracuje podle plánu, i když není nikdo přihlášen, protože práci vykonává služba Windows. Okno ji jen zobrazuje a nastavuje; můžete ho zavřít.\nKaždá nová kopie se znovu přečte a porovná s originálem.
+H2_T¦Vaše první úloha
+H2_B¦Stiskněte „Nová úloha“ a projděte pět kroků: název, složky, kam se kopie ukládají, kontroly a souhrn. „Uložit a hned spustit“ okamžitě vytvoří první kopii.\nChcete-li úlohu později změnit, stiskněte „Upravit“ nebo na ni dvakrát klikněte. Smazáním úlohy se její kopie nesmažou.
+H3_T¦Kam se kopie ukládají
+H3_B¦Jedna úloha může mít několik cílů, například druhý disk a NAS.\nDisk tohoto počítače: chrání před omyly, ale ne při poruše téhož disku.\nExterní disk: rozpozná se podle sériového čísla, takže se jeho písmeno může měnit.\nSíťová složka (NAS): s vlastním uživatelským jménem a bez písmene jednotky, takže ji virus hledající jednotky nevidí. Názvy, které jsou pro NAS příliš dlouhé, se tam zkracují; obnovení vrátí celé názvy.\nGoogle Disk: složka programu Google Disk v tomto počítači.\nUSB flash disk: jen jako další kopie, nikdy jako jediná; může selhat bez varování.\nPo zkopírování na externí disk ho odpojte a uložte jinam: virus ani požár se k němu pak nedostanou.
+H4_T¦Jak kopíruje
+H4_B¦Kopie souborů: soubory tak, jak jsou, můžete je otevřít v Průzkumníku. Změněné a smazané soubory se uchovávají jako starší verze.\n7-Zip úplný: pokaždé celý nový archiv.\n7-Zip přírůstkový: úplný archiv a pak jen to, co se změnilo od poslední zálohy. Nejmenší.\n7-Zip rozdílový: úplný archiv a pak vše, co se od něj změnilo. K obnovení stačí dva soubory.\nVyšší komprese potřebuje více času a paměti. Pro fotografie, videa a soubory PDF stačí 1. Archiv může mít heslo; bez něj ho nikdo, ani my, neotevře.\nSoubory otevřené v jiném programu se čtou ze snímku, který Windows vytvoří na dobu zálohy. Funguje to u interních a externích disků s NTFS nebo ReFS; jinde se soubory čtou přímo. Volba je v nastavení cíle.
+H5_T¦Plán a výjimky
+H5_B¦Každý cíl má vlastní plán: ručně, každých N minut, každý den, ve zvolené dny nebo po připojení externího disku. Spuštění zmeškané kvůli vypnutému počítači začne, až bude znovu zapnutý.\nÚlohy běží jedna po druhé. Dočasné soubory se přeskakují; na kartě „Složky“ můžete přidat vlastní pravidla a omezení velikosti.
+H6_T¦Úvodní obrazovka
+H6_B¦Každý počítač je zobrazen se svými úlohami. „Spustit“ zahájí úlohu hned. „Pozastavit“ ji na čas zastaví a „Pokračovat“ naváže na stejném místě; ostatní úlohy toho počítače zatím čekají. Během úlohy vidíte krok, procenta a zbývající čas.\nUkazatele dole zobrazují procesor a paměť. Kliknutím na úlohu zjistíte, jak plný je disk s jejími kopiemi a co se při posledních spuštěních nepovedlo; tento text můžete zkopírovat.\nPod nimi jsou disky počítače. Nový se objeví sám. Interní disk nebo síťové místo, které zmizelo, zůstane červené, dokud se nevrátí nebo ho neodstraníte ze seznamu tlačítkem ✕. Externí disky a USB flash disky se zobrazují jen po dobu připojení.
+H7_T¦Kontroly
+H7_B¦Kopie, kterou nelze přečíst, je horší než žádná, protože na ni spoléháte. Proto MaxaBackup kromě kontroly každé nové kopie čas od času znovu přečte staré kopie a zkušebně obnoví několik souborů. Jak často, se nastavuje pro všechny úlohy v „Obecná nastavení…“ nebo pro jednu úlohu na její kartě „Kontroly“.
+H8_T¦Obnovení souborů
+H8_B¦Otevřete úlohu, kartu „Obnovení“, zvolte cíl a okamžik a stiskněte „Obnovit do složky…“. Soubory se uloží do složky, kterou zvolíte, nikdy přes originály. Chcete-li obnovit jen část, zadejte začátek její cesty.\nBez MaxaBackup: kopie souborů se otevře v Průzkumníku (složka „current“), archiv v programu 7-Zip.
+H9_T¦Historie a statistika
+H9_B¦Karta „Historie“ úlohy uvádí každé spuštění s jeho zprávami. „Statistika“ ukazuje dobu každého kroku, velikost a rychlost, využití procesoru a paměti, volné místo před a po, největší soubory a složky a dřívější spuštění. Náhlý skok ve velikosti nebo čase může znamenat problém, dokonce i virus, který šifruje soubory.
+H10_T¦Správa jiných počítačů
+H10_B¦Z jednoho okna můžete spravovat MaxaBackup na jiných počítačích, například na serveru.\n1. Na druhém počítači: „Vzdálená správa…“ a „Zobrazit párovací kód“.\n2. Zde: „Přidat počítač…“, jeho adresa a kód.\nPak se jeho úlohy objeví zde a „Vzdálená plocha“ ukáže jeho obrazovku; na ní červený pruh oznamuje, kdo je připojen. Funguje to jen v místní síti nebo přes VPN a jen mezi spárovanými počítači.
+H11_T¦Aktualizace
+H11_B¦MaxaBackup se aktualizuje sám a potichu. Jednou denně se služba zeptá maxasoft.app na novější verzi; odesílá se jen název a verze programu. Soubor se nainstaluje, jen pokud nese podpis Maxa Soft, a nikdy během zálohy, obnovení nebo když pracujete v okně. Pokud se nová verze nespustí, vrátí se předchozí. Nastavení a kopie zůstanou.\nTlačítkem „Zkontrolovat aktualizace“ níže můžete zkontrolovat hned.
+H13_T¦Když něco není v pořádku
+H13_B¦„Služba: neběží“: otevřete program Windows „Služby“ a spusťte MaxaBackup, nebo restartujte počítač.\n„Přeskočené soubory“: držel je jiný program nebo chybělo oprávnění; zkopírují se při dalším spuštění, pokud je bude možné přečíst.\n„Soubor se během archivace změnil“: někdo na něm pracoval; příště se zkopíruje znovu. Nejlepší je doba, kdy nikdo nepracuje.\n„Disk je plný“: uchovávejte v cíli méně verzí nebo archivů.\nBez spojení s jiným počítačem: zkontrolujte, zda je zapnutý, zda je na něm zapnutá vzdálená správa a zda jste ve stejné síti nebo VPN.\nČas od času sami obnovte nějaký soubor: teprve pak víte, že vaše záloha funguje.
+H12_T¦Disky, RAID a e-mail
+H12_B¦Jednou denně MaxaBackup prohlédne disky počítače a pole RAID vytvořené Windows. Kontrolka na tlačítku „Disky“ je zelená, když se nic nenašlo, žlutá při varování a červená při problému; stisknutím zjistíte, co to je a co dělat.\nPamatuje si, jak to bylo: ohlásí i chybějící disk nebo zrcadlení, které už neexistuje.\nCo Windows neukazuje, například disky uvnitř NAS nebo RAID vytvořený řadičem, je uvedeno jako neviditelné; neznamená to, že je v pořádku.\nV „Obecná nastavení…“ můžete zapnout „E-mailová upozornění…“: zprávu, když záloha selže nebo má disk problém. Z vypnutého počítače nikdo zprávu neodešle, proto se do okna občas podívejte.\nZpráva jednoduše řekne, co se nepovedlo a co zkontrolovat. Můžete tam také zvolit zprávu, když plánovaná úloha příliš dlouho nemá úspěšnou zálohu, a denní přehled v čase, který nastavíte.
+Disks¦Disky
+DisksTitle¦Disky – {0}
+DisksGood¦Nenašel se žádný problém.
+DisksNotYet¦Disky ještě nebyly zkontrolovány.
+DisksChecked¦Zkontrolováno {0}
+DisksCheckNow¦Zkontrolovat nyní
+DisksKnown¦Vím o tom
+DisksKnownMark¦(víte o tom)
+DisksRaid¦RAID systému Windows
+DisksNoRaid¦Windows zde nemá žádný RAID.
+DisksNotVisible¦Co odtud není vidět
+DiskOk¦v pořádku
+DiskAttention¦vyžaduje pozornost
+DiskNoData¦stav nelze přečíst
+DiskCounters¦nahrazené sektory {0}, nečitelné {1}, chyby připojení {2}
+ArrayState.Good¦v pořádku
+ArrayState.Rebuilding¦kopíruje se
+ArrayState.Degraded¦bez rezervy
+ArrayState.Failed¦selhalo
+ArrayState.Unknown¦neznámý
+MailButton¦E-mailová upozornění…
+MailTitle¦E-mailová upozornění – {0}
+MailIntro¦Zpráva přijde, když záloha selže nebo má disk problém. Odesílá se z vašeho vlastního poštovního účtu, přímo z toho počítače. Gmail a mnoho dalších vyžaduje „heslo aplikace“ vytvořené v účtu, ne vaše běžné heslo.
+MailEnabled¦Posílat e-mailová upozornění
+MailServer¦Server odchozí pošty (např. smtp.gmail.com)
+MailPort¦Port (obvykle 587)
+MailTls¦Šifrované spojení (TLS)
+MailUser¦Uživatelské jméno
+MailPassword¦Heslo
+MailFrom¦Od (prázdné = uživatelské jméno)
+MailTo¦Komu
+MailWhen¦Kdy
+NotifyLevel.ErrorsOnly¦Chyby a problémy s disky
+NotifyLevel.ErrorsAndWarnings¦Také když záloha skončí s varováními
+NotifyLevel.Always¦Po každé záloze
+MailTest¦Poslat zkušební zprávu
+MailTestOk¦Odesláno. Podívejte se do schránky, i do spamu.
+MailTesting¦Odesílání…
+MailLastError¦Poslední zprávu se nepodařilo odeslat: {0}
+MailNoServer¦Zadejte server odchozí pošty.
+MailBadPort¦Port je číslo od 1 do 65535.
+MailNoTo¦Zadejte platnou adresu do pole „Komu“.
+MailNoFrom¦Zadejte platnou adresu do pole „Od“.
+MailPasswordAgain¦Je to jiný server: zadejte heslo znovu.
+MailDaily¦Krátký přehled každý den, i když je vše v pořádku
+MailDailyTime¦V (hh:mm)
+MailLate¦Upozornit, když plánovaná úloha nemá úspěšnou zálohu tolik hodin (0 = nikdy)
+MailBadHours¦Hodiny jsou číslo od 0 do 8760.
+DiskGone¦chybí
+DiskNobody¦nikdo není přihlášen
+DiskReachable¦dostupný
+DiskSeen¦Naposledy viděn: {0}
+DiskForget¦Odstranit ze seznamu
+DiskForgetAsk¦Odstranit {0} ze seznamu? Na disku se nic nezmění. Když se znovu připojí, vrátí se.
+Storage.Unknown¦disk
+Storage.Internal¦interní disk
+Storage.External¦externí disk
+Storage.Flash¦USB flash disk
+Storage.Network¦síťové místo
+Storage.Other¦cloudový nebo virtuální disk
+FlashTitle¦USB flash disk
+FlashWarning¦USB flash disk není bezpečné místo pro zálohu. Může selhat bez varování a snadno se ztratí. Používejte ho jen jako další kopii a hlavní mějte na jiném disku nebo v síti.
+FlashOther¦Zvolit jiné místo
+FlashGo¦Pokračovat s USB flash diskem
+OnlyFlash¦⚠ jen na USB flash disku
+ExternalAdvice¦Po zkopírování disk odpojte a uložte ho jinam.
+# service: findings, mails, messages
+disk.failing¦Disk {0} hlásí, že brzy selže.
+disk.failing.do¦Vytvořte teď čerstvou zálohu na jiný disk a tento vyměňte.
+disk.bad¦Disk {0} má sektory, které nedokáže přečíst: {1}.
+disk.bad.do¦Některé soubory už mohou být poškozené. Zkontrolujte kopie a naplánujte výměnu disku.
+disk.warning¦Windows hlásí varování pro disk {0}.
+disk.warning.do¦Ujistěte se, že jeho soubory mají kopii na jiném disku, a sledujte ho.
+disk.realloc¦Disk {0} nahradil opotřebované sektory rezervními: {1}.
+disk.realloc.do¦Stále funguje. Pokud číslo roste, disk vyměňte.
+disk.cable¦Nové chyby připojení disku {0}: {1}.
+disk.cable.do¦Obvykle je to kabel: vypněte počítač, pevně ho zasuňte nebo vyměňte.
+disk.missing¦Disk {0} tu už není.
+disk.missing.do¦Pokud byl odebrán záměrně, stiskněte „Vím o tom“. Jinak zkontrolujte kabely: mohl selhat.
+raid.degraded¦RAID {0} pracuje bez rezervy: jeden z jeho disků vypadl.
+raid.degraded.do¦Soubory tam stále jsou, ale při další poruše o ně přijdete. Vytvořte teď zálohu a vyměňte vadný disk.
+raid.failed¦RAID {0} selhal.
+raid.failed.do¦Nic na něj nezapisujte. Obnovte soubory z kopie na jiném disku nebo se obraťte na odborníka.
+raid.rebuilding¦RAID {0} se kopíruje na disk.
+raid.rebuilding.do¦Do dokončení není žádná rezerva. Nevypínejte počítač; může to trvat mnoho hodin.
+raid.gone¦RAID {0} už neexistuje.
+raid.gone.do¦Soubory jsou jen na jednom disku. Pokud byl RAID zrušen záměrně, stiskněte „Vím o tom“; jinak ho nechte znovu nastavit.
+raid.split¦{0} jsou dvě poloviny rozděleného zrcadlení.
+raid.split.do¦Jen jedna z nich má nejnovější soubory a nic už se nezrcadlí. Nastavte zrcadlení znovu (tím se stará polovina smaže) nebo stiskněte „Vím o tom“.
+disk.unused¦Je tu svazek {0} bez písmene, který nikdo nepoužívá.
+disk.unused.do¦Mohl by uchovávat vaše kopie. Nejprve se podívejte, zda na něm nejsou staré soubory.
+copy.samedisk¦Jediné kopie {0} (úloha „{1}“) jsou na stejném disku.
+copy.samedisk.do¦Když selže, přijdete o obojí. Přidejte cíl na jiném disku nebo NAS.
+note.disks¦Disky tohoto počítače se nepodařilo přečíst.
+note.arrays¦Nepodařilo se zjistit, zda zde má Windows RAID.
+note.smart¦Stav disku {0} nelze přečíst.
+note.controller¦Je zde řadič RAID. Pole, které vytvořil, je vidět jen v programu výrobce.
+note.nas¦Disky uvnitř NAS ({0}) odtud nejsou vidět. Podívejte se na jeho vlastní stránku a zapněte tam e-mailová upozornění.
+mail.disk¦{0}: zkontrolujte disky
+mail.disk.intro¦MaxaBackup zjistil na počítači {0} toto:
+mail.failed¦{0}: záloha „{1}“ selhala
+mail.warned¦{0}: záloha „{1}“ skončila s varováními
+mail.ok¦{0}: záloha „{1}“ proběhla úspěšně
+mail.run¦Cíl: {0}\nZahájeno: {1}\nZkopírováno souborů: {2}, přeskočeno: {3}
+mail.more¦… a dalších {0}. Vše je v historii úlohy.
+mail.quiet¦Pokud to bude trvat, dostanete o tom jednu zprávu denně.
+mail.test¦{0}: zkušební zpráva
+mail.test.body¦E-mailová upozornění MaxaBackup na {0} fungují.
+Msg.Cancelled¦Zastaveno před dokončením (zastavení služby, aktualizace nebo restart).
+Msg.Denied¦{f}: přístup odepřen
+Msg.NoFolder¦{f}: složku pro kopii se nepodařilo vytvořit
+Msg.NotFound¦{f}: soubor nenalezen
+Msg.InUse¦{f}: otevřen v jiném programu
+Msg.BadName¦{f}: název tam není přijat (obvykle je příliš dlouhý)
+Msg.Full¦{f}: disk je plný
+Msg.Changed¦{f}: změnil se během kopírování; příště se zkopíruje znovu
+Msg.NoMatch¦{f}: neodpovídá záznamu v {a}
+Msg.Differs¦{f}: v archivu se liší od originálu
+Msg.Missing¦{f}: v kopii chybí
+Msg.Damaged¦{f}: kopie je poškozená
+Msg.NoDisk¦Externí disk není připojen.
+Msg.NoServer¦Bez spojení s {p}: {m}
+Msg.NoPlace¦Místo pro kopie není dostupné: {p}
+Msg.NoPlace.do¦Zkontrolujte, zda tento disk nebo síťová složka existuje a je zapnutá a zda je cesta v úloze správná.
+Msg.PlaceDenied¦Přístup k místu pro kopie odepřen: {p}
+Msg.PlaceDenied.do¦Zkontrolujte uživatelské jméno a heslo cíle a jeho práva k této složce.
+Msg.PlaceFull¦Disk pro kopie je plný.
+Msg.PlaceFull.do¦Uvolněte na něm místo, uchovávejte v úloze méně verzí nebo zvolte větší disk.
+Msg.NoDisk.do¦Připojte disk a spusťte zálohu znovu.
+Msg.NoServer.do¦Zkontrolujte, zda je síťové zařízení zapnuté a v síti, a uživatelské jméno a heslo cíle.
+Msg.NoGoogle¦Složka Google Disku chybí: {p}
+Msg.NoGoogle.do¦Zkontrolujte, zda Google Disk pro počítač běží a je přihlášený.
+Msg.NoSource¦Složka k zálohování chybí: {p}
+Msg.NoSource.do¦Zkontrolujte, zda nebyla přesunuta nebo přejmenována či zda nechybí její disk, a opravte úlohu.
+Msg.FolderUnread¦{f}: složku nelze přečíst
+Msg.NothingToArchive¦Není co archivovat: žádný soubor ve složkách nelze přečíst.
+Msg.NoSources¦Úloha nemá žádné složky k zálohování.
+Msg.BadArchive¦Nový archiv neprošel kontrolou a nebyl uchován.
+Msg.BadArchive.do¦Spusťte zálohu znovu. Pokud se to bude opakovat, zkontrolujte disk pro kopie.
+Msg.Damaged.do¦Spusťte zálohu znovu a zkontrolujte disk pro kopie.
+mail.check¦Co zkontrolovat:
+mail.late¦{0}: dlouho žádná úspěšná záloha
+mail.late.intro¦Tyto zálohy na počítači {0} měly být vytvořeny, ale nebyly:
+mail.late.last¦Poslední úspěšná: {0}.
+mail.late.never¦Nikdy se nezdařila.
+mail.late.do¦Otevřete MaxaBackup, vyberte úlohu a podívejte se na problémy v dolní části okna.
+mail.day.good¦{0}: vše je v pořádku
+mail.day.bad¦{0}: problémy – {1}
+mail.day.intro¦Denní přehled počítače {0}, {1}
+mail.day.none¦zatím bez zálohy
+mail.day.run.Success¦Poslední záloha: {0}, úspěšná.
+mail.day.run.Warning¦Poslední záloha: {0}, s varováními.
+mail.day.run.Error¦Poslední záloha: {0}, SELHALA.
+mail.day.run.Skipped¦Poslední záloha: {0}, neprovedena – disk nebyl připojen.
+mail.day.check¦Kontrola kopií ze dne {0} našla chyby.
+mail.day.free¦Volno tam: {0} z {1}
+mail.day.disks.good¦✔ Disky počítače: žádné problémy.
+mail.day.disks.unknown¦– Disky počítače ještě nebyly zkontrolovány.
+mail.day.end¦Tento přehled chodí každý den. Pokud některý den nepřijde, zkontrolujte, zda je {0} zapnutý a má internet.
+# the bar of the remote desktop
+Red.From¦Vzdálené připojení z
+Red.Stop¦Odpojit

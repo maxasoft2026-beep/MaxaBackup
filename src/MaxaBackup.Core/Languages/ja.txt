@@ -1,0 +1,557 @@
+# key¦text. \n is a new line (not after another \, as in \\nas), {0} is a value. The same keys in the same order in every language.
+# window
+NewTask¦新しいタスク
+TaskName¦タスク名
+Enabled¦有効
+Save¦設定を保存
+TabFolders¦フォルダー
+TabRestore¦復元
+TabHistory¦履歴
+Sources¦バックアップするフォルダー
+AddFolder¦フォルダーを追加…
+Remove¦削除
+Exclusions¦除外
+UseDefaults¦一時ファイルを除外する（Office の一時ファイル、Thumbs.db、Temp、node_modules、bin、obj …）
+Patterns¦独自のルール（1 行に 1 つ。例：*.iso、アーカイブ 2015/、プロジェクト/*/bin/）
+MaxSize¦次より大きいファイルを除外（MB、空欄 = 制限なし）
+Targets¦保存先：このタスクをどこへ、どのようにコピーするか。1 つのタスクに、方式の異なる複数の保存先を設定できます。
+AddTarget¦保存先を追加
+VerifyNow¦今すぐコピーを検証
+ColName¦名前
+ColPlace¦場所
+ColPath¦フォルダー
+ColMethod¦方式
+ColVersions¦世代数
+ColSchedule¦スケジュール
+TargetName¦保存先の名前
+Folder¦コピーを保存するフォルダー
+Browse¦参照…
+Method¦方式
+DeletedDays¦削除されたファイルの保持期間（日）
+FullEvery¦新しい完全アーカイブの間隔（日）
+Compression¦圧縮 0~9
+ArchivePassword¦アーカイブのパスワード（省略可）
+NasUser¦NAS のユーザー
+NasPassword¦NAS のパスワード
+PasswordSaved¦（保存済み – 変更する場合は入力）
+Serial¦ディスクのシリアル番号
+DetectSerial¦フォルダーのディスクから読み取る
+Every¦間隔（分）
+At¦時刻（HH:mm）
+Days¦曜日
+Snapshot¦開いているファイルもコピーする（Windows のスナップショット）
+RestorePoints¦復元ポイント
+RestoreTo¦フォルダーへ復元…
+RestoreFilter¦次で始まるパスのみ（省略可。例：経理/2026/）
+RestoreHelp¦ファイルは選択したフォルダーに復元されます。元のファイルが上書きされることはありません。
+Refresh¦更新
+ColTime¦時刻
+ColTask¦タスク
+ColTarget¦保存先
+ColOperation¦操作
+ColResult¦結果
+ColCopied¦コピー量
+Language¦言語
+VerifyEvery¦古いコピーを検証する間隔（日）
+RestoreTestEvery¦復元テストの間隔（日）
+SevenZip¦7-Zip（空欄 = 付属のもの）
+ServiceOk¦サービス：実行中
+ServiceDown¦サービス：停止中 – 予定されたバックアップは行われません
+Saved¦設定を保存しました。
+SavedNoService¦設定をファイルに保存しました。サービスは実行されていません。
+Queued¦開始しました。結果は「履歴」で確認できます。
+SelectTarget¦先に保存先を選択してください。
+ConfirmDelete¦このタスクを削除しますか？作成済みのコピーは削除されません。
+NewTaskName¦新しいタスク
+RestoreDone¦復元が完了しました
+EditTarget¦変更…
+TargetsHint¦変更するには行をダブルクリックします。
+NoTargets¦保存先がまだありません。「保存先を追加」を押して、このタスクをどこへ、どのように、いつコピーするかを選んでください。
+StepWhere¦1. 場所
+StepHow¦2. 方式
+StepWhen¦3. 時期
+Back¦‹ 戻る
+Next¦次へ ›
+OkTarget¦OK
+Cancel¦キャンセル
+WhereTitle¦コピーをどこに保存しますか？
+KindLocalHint¦このコンピューターの別のディスクまたはパーティション。例：D:\Backup
+KindExternalHint¦USB ディスク。ドライブ文字ではなくシリアル番号で識別します。バックアップの合間は取り外しておけます。
+KindNasHint¦専用ユーザーで接続するネットワークフォルダー \\サーバー\フォルダー。ドライブ文字は割り当てません。
+KindGoogleHint¦パソコン版 Google ドライブのフォルダー。例：G:\マイドライブ\Backup
+HowTitle¦どのようにコピーしますか？
+MirrorHint¦ファイルをそのままコピーします。エクスプローラーで開けます。変更・削除されたファイルは以前の版として残します。
+FullHint¦毎回、完全な新しいアーカイブを作ります。簡単ですが、最も多くの容量を使います。
+IncrHint¦完全アーカイブの後は、前回のバックアップ以降の変更だけを保存します。最も小さく済みますが、復元には完全アーカイブとその後のすべてが必要です。
+DiffHint¦完全アーカイブの後は、最後の完全アーカイブ以降の変更を保存します。復元には完全アーカイブと最新のものが必要です。
+VersionsMirror¦ファイルごとに残す古い版の数
+VersionsArchive¦残す完全アーカイブの系列数
+WhenTitle¦いつ実行しますか？
+DriveScheduleHint¦「ディスクの接続時」は外付けディスク用です。
+TargetNameHint¦省略可。空欄 = 方式とフォルダー。
+ErrNoFolder¦コピーを保存するフォルダーを選択してください。
+ErrNasPath¦ネットワークフォルダーは \\ で始まります。例：\\nas\backup
+ErrFullPath¦完全なパスを指定してください。例：D:\Backup
+ErrVersions¦世代数：1~1000 の数字。
+ErrDays¦日数：整数。
+ErrCompression¦圧縮：0~9 の数字。
+ErrInterval¦分：整数。
+ErrTime¦時刻は HH:mm の形式で入力してください。例：02:00
+ErrDaysOfWeek¦曜日を 1 つ以上選択してください。
+RestoreTarget¦保存先
+NoPoints¦この保存先にはまだ復元ポイントがありません。先にバックアップを実行してください。
+SaveFailed¦設定を保存できませんでした。サービスが実行されておらず、このウィンドウにはファイルへの書き込み権限がありません（MaxaBackup を管理者として起動してください）。
+SelectPoint¦復元ポイントを選択してください。
+ThisComputer¦このコンピューター
+AddComputer¦コンピューターを追加…
+RemoveComputer¦削除
+RemoteManagement¦リモート管理…
+ConfirmRemoveComputer¦このコンピューターを一覧から削除しますか？再び管理するには、もう一度ペアリングが必要です。
+RemoteDown¦{0} に接続できません
+UpdateTo¦v{0} に更新
+ConfirmUpdate¦{0} の MaxaBackup を v{1} から v{2} に更新しますか？\n\nインストーラーは Maxa Soft の署名付きで、実行前に相手側で確認されます。{0} のサービスは再起動します（約 1 分）。設定とコピーはそのまま残ります。
+UpdateSending¦{0} に更新を送信しています…
+UpdateStarted¦{0} が v{1} をインストールしています。約 1 分で再接続します。
+UpdateDone¦{0} を v{1} に更新しました。
+RemoteOk¦{0} に接続済み
+RemoteTitle¦リモート管理
+RemoteIntro¦MaxaBackup の入った他のコンピューターから、このコンピューターのバックアップ（タスク、保存先、履歴、復元）を管理できます。ペアリング済みのコンピューターだけが、ローカルネットワークまたは VPN から、暗号化された接続で利用できます。
+RemoteEnable¦他のコンピューターからの管理を許可する
+Port¦ポート
+ApplyPort¦ポートを変更
+RemoteListening¦接続を待っています。このコンピューターのアドレス：{0}、ポート {1}。
+RemoteOff¦オフ – 他のコンピューターは接続できません。
+RemoteStarting¦開始しています…
+Fingerprint¦このコンピューターのフィンガープリント：{0}
+Pairing¦コンピューターのペアリング
+PairingHelp¦「ペアリングコードを表示」を押し（リモート管理もオンになります）、相手のコンピューターの「コンピューターを追加…」にコードを入力します。コードは 1 回限り、3 日間有効で、再起動後も使えます。「ペアリングを終了」で無効になります。
+ShowCode¦ペアリングコードを表示
+CloseCode¦ペアリングを終了
+CodeValidUntil¦有効期限：{0}
+PairedWith¦{0} とペアリングしました。
+PairedComputers¦このコンピューターを管理できるコンピューター
+ColPaired¦ペアリング日時
+ColLastSeen¦最後の接続
+Close¦閉じる
+ErrPort¦ポート：1024~65535 の数字。
+AddComputerTitle¦管理するコンピューターを追加
+AddComputerHelp¦相手のコンピューターで MaxaBackup →「リモート管理…」を開いてオンにし、「ペアリングコードを表示」を押します。次に、そのアドレスとコードをここに入力します。
+Address¦アドレス（IP またはコンピューター名）
+PairingCode¦ペアリングコード
+ComputerName¦一覧での名前（省略可）
+Pair¦ペアリング
+Pairing…¦接続しています…
+ErrAddress¦コンピューターのアドレスを入力してください。
+ErrCode¦コードは 12 文字の英数字です。例：ABCD-EFGH-JKLM
+ChooseFolderOn¦{0} のフォルダーを選択
+Up¦上へ
+Go¦移動
+Choose¦選択
+NewFolder¦新しいフォルダー…
+NewFolderTitle¦新しいフォルダー
+NewFolderIn¦作成場所：{0}
+NewFolderDefault¦バックアップ
+Create¦作成
+ErrFolderName¦この名前はフォルダーに使えません（使用できないもの：\ / : * ? " < > |、末尾のスペースやピリオド）。
+Op.Backup¦バックアップ
+Op.Verify¦コピーの検証
+Op.RestoreTest¦復元テスト
+Phase.Starting¦開始しています…
+Phase.Scanning¦フォルダー内のファイルを検索しています
+Phase.Copying¦新しいファイルと変更されたファイルをコピーしています（コピーはすべて読み直して比較します）
+Phase.Cleaning¦削除されたファイルを移動し、古い版を整理しています
+Phase.Reading¦アーカイブするファイルを読み取っています
+Phase.Archiving¦7-Zip がアーカイブを作成しています
+Phase.Testing¦7-Zip が新しいアーカイブをテストしています
+Phase.Checking¦アーカイブとファイルを比較しています
+Phase.Verifying¦既存のコピーを検証しています
+Phase.RestoreTest¦いくつかのファイルを一時フォルダーに復元して比較しています
+ProgressFound¦{0} 個のファイルを検出、{1}
+ProgressFiles¦ファイル {0} / {1}
+ProgressBytes¦{0} / {1}
+ProgressElapsed¦経過時間 {0}
+ProgressNothing¦コピーするものはありません
+RemoteDesktop¦リモートデスクトップ
+DesktopTitle¦リモートデスクトップ – {0}
+DesktopConnecting¦{0} に接続しています…
+DesktopEnded¦リモートデスクトップのセッションが終了しました。
+DesktopTooOld¦{0} の MaxaBackup は古く、リモートデスクトップがありません。先に更新してください（開始画面の「v… に更新」）。
+Disconnect¦切断
+Connecting¦接続しています…
+WaitingCount¦待機中：{0}
+TaskOff¦（無効）
+NoFolders¦フォルダー未設定
+NoTargetsShort¦保存先未設定
+Never¦なし
+Today¦今日 {0}
+Tomorrow¦明日 {0}
+Yesterday¦昨日 {0}
+Sched.Manual¦手動
+Sched.Interval¦{0} 分ごと
+Sched.Daily¦毎日 {0}
+Sched.Weekly¦{0} {1}
+Sched.OnDriveConnected¦ディスクの接続時
+Method.Mirror¦コピー
+Method.FullArchive¦7z 完全
+Method.IncrementalArchive¦7z 増分
+Method.DifferentialArchive¦7z 差分
+ColWhat¦対象
+ColWhere¦保存先
+ColWhen¦時期
+ColLast¦前回のバックアップ
+ColNext¦次回
+ColNow¦現在
+Run¦実行
+NoTasksHere¦このコンピューターにはまだタスクがありません。「新しいタスク」を押してください。
+TasksHint¦タスクをクリックするとディスクが表示されます。「編集」で開きます。
+GeneralSettings¦全般設定…
+GeneralTitle¦全般設定 – {0}
+GeneralIntro¦このコンピューターのすべてのタスクに適用されます。タスクごとに検証の設定を変えることもできます（タスクの「検証」タブ）。
+SaveTask¦保存
+RunTaskNow¦今すぐタスクを実行
+DeleteTaskBtn¦タスクを削除
+RunTargetNow¦今すぐこの保存先を実行
+TabTargetsSchedule¦保存先とスケジュール
+TabChecks¦検証
+ChecksIntro¦サービスがこのタスクのコピーを検証する頻度です。古いコピーを読み取って比較し、いくつかのファイルを一時フォルダーに復元します。
+ChecksZero¦0 = 行わない。
+UseComputerDefault¦全般設定に従う（{0} 日）
+ConfirmSaveChanges¦タスクに保存されていない変更があります。保存しますか？
+ErrTaskName¦タスクに名前を付けてください。
+ErrChecksDays¦日数は 0~3650 の整数で入力してください。
+TaskOn¦{0} 上
+QueuedTask¦タスクを待ち行列に入れました。進行状況は開始画面に表示されます。
+NeedSaveTask¦変更を残すには「保存」を押してください。
+Restoring¦復元しています… しばらくかかる場合があります。
+DestinationKind.LocalFolder¦このコンピューターのディスク
+DestinationKind.ExternalDrive¦外付けディスク
+DestinationKind.NetworkShare¦ネットワークフォルダー（NAS）
+DestinationKind.GoogleDrive¦Google ドライブ
+BackupMethod.Mirror¦ファイルのコピー（以前の版あり）
+BackupMethod.FullArchive¦7-Zip: 毎回完全アーカイブ
+BackupMethod.IncrementalArchive¦7-Zip: 増分
+BackupMethod.DifferentialArchive¦7-Zip: 差分
+ScheduleKind.Manual¦手動のみ
+ScheduleKind.Interval¦N 分ごと
+ScheduleKind.Daily¦毎日
+ScheduleKind.Weekly¦選択した曜日
+ScheduleKind.OnDriveConnected¦ディスクの接続時
+RunStatus.Success¦✔ 成功
+RunStatus.Warning¦⚠ 警告
+RunStatus.Error¦✖ エラー
+RunStatus.Skipped¦– スキップ
+DiskLine¦{0}: {1}、空き {2}（{3:0} % 使用）
+DiskFits¦タスクのフォルダーは約 {0} です。空き容量は完全なコピー約 {1} 個分です。
+DiskUnknown¦このディスクの容量は現在不明です（アクセスできません）。
+DiskType.Fixed¦ディスク
+DiskType.Removable¦リムーバブルディスク
+DiskType.Network¦ネットワーク
+DiskType.CDRom¦CD/DVD
+DiskType.Ram¦RAM ディスク
+FolderOnThisDisk¦このフォルダーの場所：{0}
+WizardTitle¦新しいタスク – {0}
+WizStepName¦1. 名前
+WizStepFolders¦2. フォルダー
+WizStepTargets¦3. 保存先
+WizStepChecks¦4. 検証
+WizStepSummary¦5. 確認
+WizNameTitle¦このタスクで何を保護しますか？
+WizNameHint¦「経理」のような短い名前。コピーは同じ名前のフォルダーに保存されます。
+WizFoldersTitle¦どのフォルダーをバックアップしますか？
+WizFoldersHint¦{0} のフォルダーを 1 つ以上追加してください。一時ファイルと不要ファイルを除き、中身がすべて保存されます。
+RemoveFolder¦削除
+Measuring¦フォルダーのサイズを調べています…
+Measured¦{0} 個のファイル、{1}
+MeasuredIncomplete¦少なくとも {0} 個のファイル、{1} – 数が多く、すべて数えるには時間がかかりすぎました
+MeasureOld¦サイズは {0} の MaxaBackup が 0.4 以降の場合に表示されます。
+WizTargetsTitle¦コピーをどこへ、どのように、いつ作成しますか？
+WizTargetsHint¦場所、方式、スケジュールを決めて、保存先を 1 つ以上追加してください。後からタスクのウィンドウで追加することもできます。
+WizChecksTitle¦コピーの検証
+WizChecksHint¦新しいコピーは毎回、バックアップの直後に必ず検証されます。ここでは、古いコピーを読み直し、いくつかのファイルを試しに復元する頻度を決めます。
+WizSummaryTitle¦確認して保存
+SumName¦タスク
+SumFolders¦フォルダー
+SumTargets¦保存先
+SumChecks¦検証
+SumChecksValue¦古いコピー：{0} 日ごと、復元テスト：{1} 日ごと
+SaveAndRun¦保存して今すぐ実行
+ErrNoSources¦フォルダーを 1 つ以上追加してください。
+ErrNoTargets¦保存先を 1 つ以上追加してください。
+EditTargetShort¦変更…
+RemoveTargetShort¦削除
+Statistics¦統計
+StatsTitle¦統計 – {0}
+StOld¦この実行は古い MaxaBackup（0.4 より前）によるもので、基本的な数値しかわかりません。
+StWhen¦日時
+StDuration¦所要時間
+StTrigger¦開始方法
+StResult¦結果
+StSource¦タスクのフォルダー
+StSourceValue¦{0} 個のファイル、{1}
+StFiles¦今回のファイル
+StFilesValue¦コピー {0} · 変更なし {1} · 削除 {2} · スキップ {3}
+StArchive¦アーカイブファイル
+StCompressionValue¦{0} → {1}（元の {2:0} %）
+StSpeed¦速度
+StSpeedValue¦毎秒 {0} · 毎秒 {1} ファイル
+StPhases¦手順
+StCpu¦プロセッサ
+StCpuValue¦MaxaBackup + 7-Zip: 平均 {0:0.#} %、最大 {1:0.#} %（{2} コア、プロセッサ時間 {3:0.#} 秒）\nコンピューター全体：平均 {4:0.#} %、最大 {5:0.#} %
+StMemory¦メモリ
+StMemoryValue¦MaxaBackup + 7-Zip: 最大 {0}\nコンピューター全体：最大 {1} % 使用（全体 {2}）
+StIo¦読み取り / 書き込み
+StDest¦保存先のディスク
+StDestValue¦空き容量：実行前 {0}、実行後 {1}（全体 {2}）
+StDestFits¦このサイズのアーカイブがあと約 {0} 個入ります
+StLargestFiles¦最も大きいファイル
+StLargestFolders¦最も大きいフォルダー
+StHistory¦この保存先の以前の実行
+StHistoryHint¦時間やサイズが急に増えた場合は、問題の可能性があります。ファイルを暗号化するウイルスかもしれません。
+StColWhen¦日時
+StColTime¦時間
+StColSize¦サイズ
+StColFiles¦ファイル
+StSchedule¦スケジュール
+StDiskConnected¦ディスクの接続時
+StByHand¦手動
+StByHandFrom¦手動（{0} から）
+StPeriodic¦定期検証
+StNoRun¦先に一覧から実行を選択してください。
+PhaseShort.Starting¦開始
+PhaseShort.Scanning¦ファイル検索
+PhaseShort.Copying¦コピー
+PhaseShort.Cleaning¦整理
+PhaseShort.Reading¦ファイル読み取り
+PhaseShort.Archiving¦7-Zip 圧縮
+PhaseShort.Testing¦7-Zip テスト
+PhaseShort.Checking¦比較
+PhaseShort.Verifying¦コピーの検証
+PhaseShort.RestoreTest¦復元テスト
+Edit¦編集
+Pause¦一時停止
+Resume¦再開
+Paused¦一時停止中
+PausedSince¦{0} から一時停止中です。「再開」を押すまで、このコンピューターの他のタスクは待機します。
+PauseDone¦{0}: 一時停止しました
+ResumeDone¦{0}: 再開しました
+NeedsUpdate¦{0} の MaxaBackup は古く、この操作ができません。先に更新してください。
+LeftWhole¦残り約 {0}（{1} まで）
+LeftStep¦この手順：残り約 {0}。全体の時間は最初の完全な実行の後にわかります
+LeftSoon¦まもなく完了…
+LeftUnknown¦残り時間：計算中…
+LeftShort¦残り {0}
+GaugeCpu¦プロセッサ
+GaugeMemory¦メモリ
+MemoryOf¦{0} / {1}
+LoadOld¦相手側の更新後に表示
+SelectTaskHint¦上のタスクをクリックすると、そのコピーがあるディスクの使用量が表示されます。
+DiskFreeOf¦空き {0} / {1}
+DiskAsOf¦{0} 時点
+DiskUnknownShort¦現在アクセスできません
+DiskMeasuring¦調べています…
+ProblemsTitle¦最近の実行で発生した問題
+ProblemsNone¦最近の実行にエラーはありません。
+ProblemSkipped¦スキップしたファイル：{0}
+ProblemMore¦… ほか {0} 件（タスクの「履歴」タブ）
+NoHistoryYet¦このタスクはまだバックアップを実行していません。
+# help, and the window since 0.6.0
+Help¦ヘルプ
+Donate¦支援
+DonateText¦MaxaBackup は無料です。お役に立てたら、専用ページから支援していただけます。
+About¦バージョン情報
+AboutText¦MaxaBackup {0} · Maxa Soft。7-Zip を含みます（Igor Pavlov、GNU LGPL）。
+Website¦ウェブサイト
+CheckUpdates¦更新を確認
+UpdateChecking¦確認しています…
+UpToDate¦最新バージョンです（{0}）。
+UpdateInstalling¦新しいバージョンをインストールしています。このウィンドウは閉じます。約 1 分後に MaxaBackup を開き直してください。
+UpdateWaits¦新しいバージョンの準備ができました。バックアップや復元が実行されていないときにインストールされます。
+UpdateFailed¦確認できませんでした。後でもう一度お試しください。
+H1_T¦MaxaBackup の役割
+H1_B¦MaxaBackup は、フォルダーのコピーを別のディスク、USB ディスク、ネットワークフォルダー（NAS）、または Google ドライブのフォルダーに保存します。作業は Windows のサービスが行うため、誰もサインインしていなくてもスケジュールどおりに動きます。ウィンドウは表示と設定のためのもので、閉じてもかまいません。\n新しいコピーはすべて読み直され、元のファイルと比較されます。
+H2_T¦最初のタスク
+H2_B¦「新しいタスク」を押し、名前、フォルダー、コピーの保存先、検証、確認の 5 つの手順に従ってください。「保存して今すぐ実行」を押すと、最初のコピーがすぐに作成されます。\n後でタスクを変更するには、「編集」を押すか、タスクをダブルクリックします。タスクを削除しても、そのコピーは削除されません。
+H3_T¦コピーの保存先
+H3_B¦1 つのタスクに、2 台目のディスクと NAS のように複数の保存先を設定できます。\nこのコンピューターのディスク：誤操作には有効ですが、そのディスク自体が壊れた場合は守れません。\n外付けディスク：シリアル番号で識別するため、ドライブ文字が変わっても問題ありません。\nネットワークフォルダー（NAS）：専用のユーザー名で接続し、ドライブ文字を使わないため、ドライブを探すウイルスからは見えません。NAS には長すぎる名前は短縮されますが、復元すると元の名前に戻ります。\nGoogle ドライブ：このコンピューターの Google ドライブのフォルダー。\nUSB メモリ：追加のコピーとしてのみ使い、唯一のコピーにはしないでください。前触れなく壊れることがあります。\n外付けディスクへのコピーが終わったら、取り外して別の場所に保管してください。そうすればウイルスも火災も届きません。
+H4_T¦コピーの方式
+H4_B¦ファイルのコピー：ファイルがそのまま保存され、エクスプローラーで開けます。変更・削除されたファイルは以前の版として残ります。\n7-Zip 完全：毎回、完全な新しいアーカイブを作ります。\n7-Zip 増分：完全アーカイブの後は、前回のバックアップ以降に変わったものだけを保存します。最も小さく済みます。\n7-Zip 差分：完全アーカイブの後は、その完全アーカイブ以降に変わったものをすべて保存します。復元に必要なファイルは 2 つだけです。\n圧縮を高くすると、時間とメモリが多く必要です。写真、動画、PDF には 1 で十分です。アーカイブにはパスワードを設定できます。パスワードがなければ、私たちを含め誰も開けません。\n他のプログラムで開いているファイルは、バックアップの間だけ Windows が作るスナップショットから読み取ります。NTFS または ReFS の内蔵・外付けディスクで働き、それ以外では直接読み取ります。このチェックボックスは保存先の設定にあります。
+H5_T¦スケジュールと除外
+H5_B¦保存先ごとにスケジュールを設定できます。手動、N 分ごと、毎日、選択した曜日、または外付けディスクの接続時です。コンピューターの電源が切れていて実行できなかった分は、次に電源が入ったときに始まります。\nタスクは 1 つずつ実行されます。一時ファイルは除外されます。「フォルダー」タブで独自のルールやサイズの上限を追加できます。
+H6_T¦開始画面
+H6_B¦コンピューターごとにタスクが表示されます。「実行」でタスクをすぐに始めます。「一時停止」でしばらく止め、「再開」で同じところから続けます。その間、そのコンピューターの他のタスクは待機します。タスクの実行中は、手順、進み具合、残り時間が表示されます。\n下のメーターはプロセッサとメモリを示します。タスクをクリックすると、そのコピーがあるディスクの使用量と、最近の実行で起きた問題が表示されます。その文章はコピーできます。\nその下にはコンピューターのディスクがあります。新しいディスクは自動的に表示されます。なくなった内蔵ディスクやネットワークの場所は、戻るか、✕ で一覧から削除するまで赤く表示されます。外付けディスクと USB メモリは、接続中だけ表示されます。
+H7_T¦検証
+H7_B¦読み取れないコピーは、頼りにしてしまう分、コピーがないよりも危険です。そのため MaxaBackup は、新しいコピーを毎回検証するだけでなく、ときどき古いコピーを読み直し、いくつかのファイルを試しに復元します。頻度は、すべてのタスクについては「全般設定…」で、個別のタスクについてはその「検証」タブで設定します。
+H8_T¦ファイルの復元
+H8_B¦タスクを開き、「復元」タブで保存先と時点を選び、「フォルダーへ復元…」を押します。ファイルは選んだフォルダーに入り、元のファイルが上書きされることはありません。一部だけを復元するには、パスの先頭部分を入力します。\nMaxaBackup がなくても、ファイルのコピーはエクスプローラーで（「current」フォルダー）、アーカイブは 7-Zip で開けます。
+H9_T¦履歴と統計
+H9_B¦タスクの「履歴」タブには、すべての実行とそのメッセージが並びます。「統計」には、各手順の時間、サイズと速度、使用したプロセッサとメモリ、前後の空き容量、最も大きいファイルとフォルダー、以前の実行が表示されます。サイズや時間が急に増えた場合は、問題の可能性があります。ファイルを暗号化するウイルスのこともあります。
+H10_T¦他のコンピューターの管理
+H10_B¦1 つのウィンドウから、サーバーなど他のコンピューターの MaxaBackup を管理できます。\n1. 相手のコンピューターで：「リモート管理…」と「ペアリングコードを表示」。\n2. こちらで：「コンピューターを追加…」、相手のアドレスとコード。\nその後、相手のタスクがここに表示され、「リモートデスクトップ」で相手の画面を表示できます。その画面には、誰が接続しているかを示す赤いバーが出ます。ローカルネットワーク内または VPN 経由で、ペアリング済みのコンピューター同士でのみ働きます。
+H11_T¦更新
+H11_B¦MaxaBackup は自動的に、静かに更新されます。サービスが 1 日 1 回、maxasoft.app に新しいバージョンがあるかを問い合わせます。送信されるのはプログラムの名前とバージョンだけです。ファイルは Maxa Soft の署名がある場合にのみインストールされ、バックアップや復元の実行中、またはウィンドウで作業しているときには決してインストールされません。新しいバージョンが起動しない場合は、前のバージョンに戻ります。設定とコピーはそのまま残ります。\n下の「更新を確認」ですぐに確認できます。
+H13_T¦うまくいかないとき
+H13_B¦「サービス：停止中」：Windows の「サービス」を開いて MaxaBackup を開始するか、コンピューターを再起動してください。\n「スキップしたファイル」：他のプログラムが使用していたか、権限がありませんでした。読み取れれば次回の実行でコピーされます。\n「アーカイブ中にファイルが変更された」：誰かが作業していました。次回もう一度取り込まれます。誰も作業していない時間帯が最適です。\n「ディスクがいっぱい」：保存先に残す版やアーカイブの数を減らしてください。\n他のコンピューターに接続できない：電源が入っているか、相手側でリモート管理がオンになっているか、同じネットワークまたは VPN にいるかを確認してください。\nときどき自分でファイルを復元してみてください。そうして初めて、バックアップが役に立つとわかります。
+H12_T¦ディスク、RAID、メール
+H12_B¦MaxaBackup は 1 日 1 回、コンピューターのディスクと、Windows で作られた RAID を調べます。「ディスク」ボタンのランプは、何も見つからなければ緑、警告なら黄、問題があれば赤です。押すと、内容と対処方法が表示されます。\n以前の状態を覚えているため、なくなったディスクや、もう存在しないミラーも報告されます。\nNAS の中のディスクやコントローラーで作られた RAID など、Windows が表示しないものは「見えない」と記されます。正常という意味ではありません。\n「全般設定…」で「メール通知…」をオンにすると、バックアップの失敗やディスクの問題をメールで受け取れます。電源の切れたコンピューターからは誰もメールを送れないので、ときどきウィンドウも見てください。\nメールには、何が起きたか、何を確認すべきかが簡単な言葉で書かれます。予定されたタスクが長い間成功していないときのメールや、指定した時刻に届く毎日の報告も選べます。
+Disks¦ディスク
+DisksTitle¦ディスク – {0}
+DisksGood¦問題は見つかりませんでした。
+DisksNotYet¦ディスクはまだ調べられていません。
+DisksChecked¦確認日時 {0}
+DisksCheckNow¦今すぐ確認
+DisksKnown¦承知しています
+DisksKnownMark¦（承知済み）
+DisksRaid¦Windows の RAID
+DisksNoRaid¦ここには Windows の RAID はありません。
+DisksNotVisible¦ここから見えないもの
+DiskOk¦正常
+DiskAttention¦注意が必要
+DiskNoData¦状態を読み取れません
+DiskCounters¦代替済みセクター {0}、読み取り不能 {1}、接続エラー {2}
+ArrayState.Good¦正常
+ArrayState.Rebuilding¦コピー中
+ArrayState.Degraded¦予備なし
+ArrayState.Failed¦故障
+ArrayState.Unknown¦不明
+MailButton¦メール通知…
+MailTitle¦メール通知 – {0}
+MailIntro¦バックアップの失敗やディスクの問題をメールでお知らせします。メールはそのコンピューターから直接、ご自身のメールアカウントで送信されます。Gmail など多くのサービスでは、通常のパスワードではなく、アカウントで作成した「アプリ パスワード」が必要です。
+MailEnabled¦メール通知を送信する
+MailServer¦送信メールサーバー（例：smtp.gmail.com）
+MailPort¦ポート（通常は 587）
+MailTls¦暗号化された接続（TLS）
+MailUser¦ユーザー名
+MailPassword¦パスワード
+MailFrom¦差出人（空欄 = ユーザー名）
+MailTo¦宛先
+MailWhen¦送信する条件
+NotifyLevel.ErrorsOnly¦エラーとディスクの問題
+NotifyLevel.ErrorsAndWarnings¦警告付きで終わったバックアップも
+NotifyLevel.Always¦バックアップのたびに
+MailTest¦テストメールを送信
+MailTestOk¦送信しました。迷惑メールも含めて受信トレイを確認してください。
+MailTesting¦送信しています…
+MailLastError¦前回のメールを送信できませんでした：{0}
+MailNoServer¦送信メールサーバーを入力してください。
+MailBadPort¦ポートは 1~65535 の数字です。
+MailNoTo¦「宛先」に正しいアドレスを入力してください。
+MailNoFrom¦「差出人」に正しいアドレスを入力してください。
+MailPasswordAgain¦サーバーが変わりました。パスワードをもう一度入力してください。
+MailDaily¦問題がなくても毎日短い報告を送る
+MailDailyTime¦時刻（hh:mm）
+MailLate¦予定されたタスクのバックアップがこの時間数、成功していないときに警告する（0 = しない）
+MailBadHours¦時間数は 0~8760 の数字です。
+DiskGone¦見つかりません
+DiskNobody¦誰もサインインしていません
+DiskReachable¦アクセス可能
+DiskSeen¦最後の確認：{0}
+DiskForget¦一覧から削除
+DiskForgetAsk¦{0} を一覧から削除しますか？ディスクの内容は変わりません。もう一度接続すると、また表示されます。
+Storage.Unknown¦ディスク
+Storage.Internal¦内蔵ディスク
+Storage.External¦外付けディスク
+Storage.Flash¦USB メモリ
+Storage.Network¦ネットワークの場所
+Storage.Other¦クラウドまたは仮想ディスク
+FlashTitle¦USB メモリ
+FlashWarning¦USB メモリはバックアップの安全な保存場所ではありません。前触れなく壊れることがあり、なくしやすいものです。追加のコピーにだけ使い、主なコピーは別のディスクかネットワークに保存してください。
+FlashOther¦別の場所を選ぶ
+FlashGo¦USB メモリのまま続ける
+OnlyFlash¦⚠ USB メモリのみ
+ExternalAdvice¦コピーが終わったらディスクを取り外し、別の場所に保管してください。
+# service: findings, mails, messages
+disk.failing¦ディスク {0} がまもなく故障すると報告しています。
+disk.failing.do¦今すぐ別のディスクに新しいバックアップを作り、このディスクを交換してください。
+disk.bad¦ディスク {0} に読み取れないセクターが {1} 個あります。
+disk.bad.do¦一部のファイルがすでに壊れている可能性があります。コピーを検証し、ディスクの交換を計画してください。
+disk.warning¦Windows がディスク {0} について警告しています。
+disk.warning.do¦そのファイルのコピーが別のディスクにあることを確かめ、様子を見てください。
+disk.realloc¦ディスク {0} は劣化したセクター {1} 個を予備に置き換えました。
+disk.realloc.do¦まだ使えます。数が増えるようなら、ディスクを交換してください。
+disk.cable¦ディスク {0} の接続で新しいエラーが {1} 件発生しました。
+disk.cable.do¦多くはケーブルが原因です。コンピューターの電源を切り、しっかり差し込むか交換してください。
+disk.missing¦ディスク {0} がなくなっています。
+disk.missing.do¦ご自身で取り外した場合は「承知しています」を押してください。そうでなければケーブルを確認してください。故障した可能性があります。
+raid.degraded¦RAID {0} は予備なしで動いています。ディスクの 1 台が外れました。
+raid.degraded.do¦ファイルはまだありますが、次に故障すると失われます。今すぐバックアップを作り、壊れたディスクを交換してください。
+raid.failed¦RAID {0} が故障しました。
+raid.failed.do¦何も書き込まないでください。別のディスクのコピーからファイルを復元するか、専門家に相談してください。
+raid.rebuilding¦RAID {0} がディスクにコピーされています。
+raid.rebuilding.do¦終わるまで予備はありません。コンピューターの電源を切らないでください。何時間もかかることがあります。
+raid.gone¦RAID {0} はもう存在しません。
+raid.gone.do¦ファイルは 1 台のディスクにしかありません。ご自身で RAID を解除した場合は「承知しています」を押してください。そうでなければ、もう一度設定してもらってください。
+raid.split¦{0} は、分割されたミラーの 2 つの半分です。
+raid.split.do¦最新のファイルは片方にしかなく、もう何もミラーされていません。ミラーを設定し直すか（古い方は消去されます）、「承知しています」を押してください。
+disk.unused¦{0} に、ドライブ文字がなく誰も使っていないボリュームがあります。
+disk.unused.do¦コピーの保存先に使えるかもしれません。先に古いファイルがないか確認してください。
+copy.samedisk¦{0} のコピー（タスク「{1}」）は同じディスクにしかありません。
+copy.samedisk.do¦そのディスクが壊れると両方とも失われます。別のディスクか NAS に保存先を追加してください。
+note.disks¦このコンピューターのディスクを読み取れませんでした。
+note.arrays¦ここに Windows の RAID があるかどうかを読み取れませんでした。
+note.smart¦ディスク {0} の状態を読み取れません。
+note.controller¦RAID コントローラーがあります。それで作られた RAID は、製造元のプログラムでしか見えません。
+note.nas¦NAS({0})の中のディスクはここから見えません。NAS の管理ページで確認し、そこでメール通知をオンにしてください。
+mail.disk¦{0}: ディスクを確認してください
+mail.disk.intro¦MaxaBackup がコンピューター {0} で次のことを見つけました：
+mail.failed¦{0}: バックアップ「{1}」が失敗しました
+mail.warned¦{0}: バックアップ「{1}」が警告付きで終了しました
+mail.ok¦{0}: バックアップ「{1}」が成功しました
+mail.run¦保存先：{0}\n開始：{1}\nコピーしたファイル：{2}、スキップ：{3}
+mail.more¦… ほか {0} 件。すべてタスクの履歴にあります。
+mail.quiet¦この状態が続く場合は、1 日 1 通お知らせします。
+mail.test¦{0}: テストメール
+mail.test.body¦{0} の MaxaBackup のメール通知は正常に動いています。
+Msg.Cancelled¦完了前に停止しました（サービスの停止、更新、または再起動）。
+Msg.Denied¦{f}: アクセスが拒否されました
+Msg.NoFolder¦{f}: コピー用のフォルダーを作成できませんでした
+Msg.NotFound¦{f}: ファイルが見つかりません
+Msg.InUse¦{f}: 他のプログラムで開かれています
+Msg.BadName¦{f}: 保存先で使えない名前です（多くは長すぎるため）
+Msg.Full¦{f}: ディスクがいっぱいです
+Msg.Changed¦{f}: コピー中に変更されました。次回もう一度取り込まれます
+Msg.NoMatch¦{f}: {a} の記録と一致しません
+Msg.Differs¦{f}: アーカイブ内の内容が元と異なります
+Msg.Missing¦{f}: コピーにありません
+Msg.Damaged¦{f}: コピーが壊れています
+Msg.NoDisk¦外付けディスクが接続されていません。
+Msg.NoServer¦{p} に接続できません：{m}
+Msg.NoPlace¦コピーの保存場所にアクセスできません：{p}
+Msg.NoPlace.do¦ディスクまたはネットワークフォルダーがあり、電源が入っているか、タスクのパスが正しいかを確認してください。
+Msg.PlaceDenied¦コピーの保存場所へのアクセスが拒否されました：{p}
+Msg.PlaceDenied.do¦保存先のユーザー名とパスワード、このフォルダーへの権限を確認してください。
+Msg.PlaceFull¦コピー用のディスクがいっぱいです。
+Msg.PlaceFull.do¦空き容量を増やすか、タスクで残す版の数を減らすか、より大きいディスクを選んでください。
+Msg.NoDisk.do¦ディスクを接続して、もう一度バックアップを開始してください。
+Msg.NoServer.do¦ネットワーク機器の電源が入りネットワークにつながっているか、保存先のユーザー名とパスワードが正しいかを確認してください。
+Msg.NoGoogle¦Google ドライブのフォルダーがありません：{p}
+Msg.NoGoogle.do¦パソコン版 Google ドライブが起動し、ログインしているかを確認してください。
+Msg.NoSource¦バックアップするフォルダーがありません：{p}
+Msg.NoSource.do¦移動や名前の変更がないか、ディスクが外れていないかを確認し、タスクを修正してください。
+Msg.FolderUnread¦{f}: フォルダーを読み取れません
+Msg.NothingToArchive¦アーカイブするものがありません。フォルダー内のファイルを 1 つも読み取れません。
+Msg.NoSources¦タスクにバックアップするフォルダーがありません。
+Msg.BadArchive¦新しいアーカイブは検証に合格せず、保存されませんでした。
+Msg.BadArchive.do¦もう一度バックアップを開始してください。繰り返す場合は、コピー用のディスクを確認してください。
+Msg.Damaged.do¦もう一度バックアップを開始し、コピー用のディスクを確認してください。
+mail.check¦確認すること：
+mail.late¦{0}: 長い間バックアップが成功していません
+mail.late.intro¦コンピューター {0} で、次のバックアップが予定どおり行われていません：
+mail.late.last¦最後の成功：{0}。
+mail.late.never¦一度も成功していません。
+mail.late.do¦MaxaBackup を開き、タスクを選択して、ウィンドウ下部の問題を確認してください。
+mail.day.good¦{0}: すべて正常
+mail.day.bad¦{0}: 問題 – {1}
+mail.day.intro¦コンピューター {0} の毎日の報告、{1}
+mail.day.none¦バックアップはまだありません
+mail.day.run.Success¦前回のバックアップ：{0}、成功。
+mail.day.run.Warning¦前回のバックアップ：{0}、警告あり。
+mail.day.run.Error¦前回のバックアップ：{0}、失敗。
+mail.day.run.Skipped¦前回のバックアップ：{0}、未実行 – ディスクが接続されていませんでした。
+mail.day.check¦{0} のコピーの検証でエラーが見つかりました。
+mail.day.free¦空き容量：{0} / {1}
+mail.day.disks.good¦✔ コンピューターのディスク：問題は見つかりませんでした。
+mail.day.disks.unknown¦– コンピューターのディスクはまだ調べられていません。
+mail.day.end¦この報告は毎日届きます。届かない日があれば、{0} の電源が入っていてインターネットにつながっているか確認してください。
+# the bar of the remote desktop
+Red.From¦リモート接続元：
+Red.Stop¦切断

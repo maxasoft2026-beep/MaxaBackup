@@ -1,0 +1,557 @@
+# key¦text. \n is a new line (not after another \, as in \\nas), {0} is a value. The same keys in the same order in every language.
+# window
+NewTask¦Tugas baru
+TaskName¦Nama tugas
+Enabled¦Aktif
+Save¦Simpan pengaturan
+TabFolders¦Folder
+TabRestore¦Pulihkan
+TabHistory¦Riwayat
+Sources¦Folder yang dicadangkan
+AddFolder¦Tambah folder…
+Remove¦Hapus
+Exclusions¦Pengecualian
+UseDefaults¦Lewati file sementara (file sementara Office, Thumbs.db, Temp, node_modules, bin, obj …)
+Patterns¦Aturan sendiri, satu per baris (mis. *.iso, Arsip 2015/, Proyek/*/bin/)
+MaxSize¦Lewati file yang lebih besar dari (MB, kosong = tanpa batas)
+Targets¦Tujuan: ke mana dan bagaimana tugas ini disalin. Satu tugas dapat memiliki beberapa tujuan dengan metode berbeda.
+AddTarget¦Tambah tujuan
+VerifyNow¦Periksa salinan sekarang
+ColName¦Nama
+ColPlace¦Tempat
+ColPath¦Folder
+ColMethod¦Metode
+ColVersions¦Versi
+ColSchedule¦Jadwal
+TargetName¦Nama tujuan
+Folder¦Folder untuk salinan
+Browse¦Telusuri…
+Method¦Metode
+DeletedDays¦Simpan file yang dihapus (hari)
+FullEvery¦Arsip penuh baru setiap (hari)
+Compression¦Kompresi 0–9
+ArchivePassword¦Kata sandi arsip (opsional)
+NasUser¦Pengguna NAS
+NasPassword¦Kata sandi NAS
+PasswordSaved¦(tersimpan – ketik untuk mengubah)
+Serial¦Nomor seri disk
+DetectSerial¦Baca dari disk folder ini
+Every¦Setiap (menit)
+At¦Pukul (JJ:mm)
+Days¦Hari
+Snapshot¦Salin file yang sedang terbuka (snapshot Windows)
+RestorePoints¦Titik pemulihan
+RestoreTo¦Pulihkan ke folder…
+RestoreFilter¦Hanya jalur yang diawali dengan (opsional, mis. Akuntansi/2026/)
+RestoreHelp¦File dipulihkan ke folder yang Anda pilih, tidak pernah menimpa aslinya.
+Refresh¦Segarkan
+ColTime¦Waktu
+ColTask¦Tugas
+ColTarget¦Tujuan
+ColOperation¦Operasi
+ColResult¦Hasil
+ColCopied¦Disalin
+Language¦Bahasa
+VerifyEvery¦Periksa salinan lama setiap (hari)
+RestoreTestEvery¦Uji pemulihan setiap (hari)
+SevenZip¦7-Zip (kosong = yang disertakan)
+ServiceOk¦Layanan: berjalan
+ServiceDown¦Layanan: tidak berjalan – pencadangan terjadwal tidak dibuat
+Saved¦Pengaturan disimpan.
+SavedNoService¦Pengaturan disimpan ke file; layanan tidak berjalan.
+Queued¦Dimulai. Lihat hasilnya di Riwayat.
+SelectTarget¦Pilih tujuan terlebih dahulu.
+ConfirmDelete¦Hapus tugas ini? Salinan yang sudah dibuat tidak dihapus.
+NewTaskName¦Tugas baru
+RestoreDone¦Pemulihan selesai
+EditTarget¦Ubah…
+TargetsHint¦Klik dua kali sebuah baris untuk mengubahnya.
+NoTargets¦Belum ada tujuan. Tekan “Tambah tujuan” dan pilih ke mana, bagaimana, dan kapan tugas ini disalin.
+StepWhere¦1. Ke mana
+StepHow¦2. Bagaimana
+StepWhen¦3. Kapan
+Back¦‹ Kembali
+Next¦Lanjut ›
+OkTarget¦OK
+Cancel¦Batal
+WhereTitle¦Ke mana salinan disimpan?
+KindLocalHint¦Disk atau partisi lain di komputer ini, mis. D:\Backup.
+KindExternalHint¦Disk USB; dikenali dari nomor serinya, bukan dari hurufnya. Boleh dilepas di antara pencadangan.
+KindNasHint¦Folder jaringan \\server\folder dengan pengguna sendiri; tidak dipetakan sebagai huruf drive.
+KindGoogleHint¦Folder Google Drive untuk desktop, mis. G:\Drive Saya\Backup.
+HowTitle¦Bagaimana cara menyalinnya?
+MirrorHint¦File apa adanya; dapat dibuka dengan Explorer. File yang diubah dan dihapus disimpan sebagai versi.
+FullHint¦Setiap kali satu arsip baru yang utuh. Sederhana, tetapi memakan tempat paling banyak.
+IncrHint¦Satu arsip penuh, lalu hanya perubahan sejak cadangan terakhir. Paling kecil; pemulihan memerlukan arsip penuh dan semua arsip setelahnya.
+DiffHint¦Satu arsip penuh, lalu perubahan sejak arsip penuh terakhir. Pemulihan memerlukan arsip penuh dan yang terakhir.
+VersionsMirror¦Versi lama yang disimpan per file
+VersionsArchive¦Rangkaian arsip penuh yang disimpan
+WhenTitle¦Kapan dijalankan?
+DriveScheduleHint¦“Saat disk tersambung” ditujukan untuk disk eksternal.
+TargetNameHint¦Opsional; kosong = metode dan folder.
+ErrNoFolder¦Pilih folder untuk salinan.
+ErrNasPath¦Folder jaringan diawali dengan \\, mis. \\nas\backup.
+ErrFullPath¦Tulis jalur lengkap, mis. D:\Backup.
+ErrVersions¦Versi: angka dari 1 sampai 1000.
+ErrDays¦Hari: bilangan bulat.
+ErrCompression¦Kompresi: angka dari 0 sampai 9.
+ErrInterval¦Menit: bilangan bulat.
+ErrTime¦Waktu dalam bentuk JJ:mm, mis. 02:00.
+ErrDaysOfWeek¦Pilih sedikitnya satu hari.
+RestoreTarget¦Tujuan
+NoPoints¦Belum ada titik pemulihan untuk tujuan ini – buat cadangan terlebih dahulu.
+SaveFailed¦Pengaturan tidak dapat disimpan: layanan tidak berjalan dan jendela ini tidak berhak menulis ke file (jalankan MaxaBackup sebagai administrator).
+SelectPoint¦Pilih titik pemulihan.
+ThisComputer¦Komputer ini
+AddComputer¦Tambah komputer…
+RemoveComputer¦Hapus
+RemoteManagement¦Pengelolaan jarak jauh…
+ConfirmRemoveComputer¦Hapus komputer ini dari daftar? Untuk mengelolanya lagi, komputer harus dipasangkan ulang.
+RemoteDown¦Tidak ada koneksi ke {0}
+UpdateTo¦Perbarui ke v{0}
+ConfirmUpdate¦Perbarui MaxaBackup di {0} dari v{1} ke v{2}?\n\nPenginstal ditandatangani oleh Maxa Soft dan diperiksa di sana sebelum dijalankan. Layanan di {0} dimulai ulang (sekitar satu menit); pengaturan dan salinan tetap ada.
+UpdateSending¦Mengirim pembaruan ke {0}…
+UpdateStarted¦{0} sedang menginstal v{1}. Koneksi kembali dalam sekitar satu menit.
+UpdateDone¦{0} telah diperbarui ke v{1}.
+RemoteOk¦Tersambung ke {0}
+RemoteTitle¦Pengelolaan jarak jauh
+RemoteIntro¦Komputer lain dengan MaxaBackup dapat mengelola pencadangan komputer ini: tugas, tujuan, riwayat, dan pemulihan. Hanya komputer yang dipasangkan, hanya dari jaringan lokal atau VPN, melalui koneksi terenkripsi.
+RemoteEnable¦Izinkan pengelolaan dari komputer lain
+Port¦Port
+ApplyPort¦Ganti port
+RemoteListening¦Menunggu koneksi. Alamat komputer ini: {0}, port {1}.
+RemoteOff¦Mati – tidak ada komputer lain yang dapat tersambung.
+RemoteStarting¦Memulai…
+Fingerprint¦Sidik jari komputer ini: {0}
+Pairing¦Pasangkan komputer
+PairingHelp¦Tekan “Tampilkan kode pemasangan” (ini juga menyalakan pengelolaan jarak jauh) dan ketik kode itu di komputer lain pada “Tambah komputer…”. Kode berlaku satu kali, selama 3 hari, juga setelah komputer dimulai ulang; “Akhiri pemasangan” membatalkannya.
+ShowCode¦Tampilkan kode pemasangan
+CloseCode¦Akhiri pemasangan
+CodeValidUntil¦Berlaku sampai {0}
+PairedWith¦Dipasangkan dengan {0}.
+PairedComputers¦Komputer yang boleh mengelola komputer ini
+ColPaired¦Dipasangkan
+ColLastSeen¦Koneksi terakhir
+Close¦Tutup
+ErrPort¦Port: angka dari 1024 sampai 65535.
+AddComputerTitle¦Tambah komputer untuk dikelola
+AddComputerHelp¦Di komputer lain, buka MaxaBackup → “Pengelolaan jarak jauh…”, nyalakan, lalu tekan “Tampilkan kode pemasangan”. Kemudian ketik alamatnya dan kodenya di sini.
+Address¦Alamat (IP atau nama komputer)
+PairingCode¦Kode pemasangan
+ComputerName¦Nama dalam daftar (opsional)
+Pair¦Pasangkan
+Pairing…¦Menyambungkan…
+ErrAddress¦Ketik alamat komputer.
+ErrCode¦Kode terdiri dari 12 huruf dan angka, mis. ABCD-EFGH-JKLM.
+ChooseFolderOn¦Pilih folder di {0}
+Up¦Naik
+Go¦Buka
+Choose¦Pilih
+NewFolder¦Folder baru…
+NewFolderTitle¦Folder baru
+NewFolderIn¦Folder dibuat di dalam {0}
+NewFolderDefault¦Cadangan
+Create¦Buat
+ErrFolderName¦Nama ini tidak dapat dipakai untuk folder (tidak boleh: \ / : * ? " < > |, spasi atau titik di akhir).
+Op.Backup¦Pencadangan
+Op.Verify¦Pemeriksaan salinan
+Op.RestoreTest¦Uji pemulihan
+Phase.Starting¦Memulai…
+Phase.Scanning¦Mencari file di dalam folder
+Phase.Copying¦Menyalin file baru dan yang berubah (setiap salinan dibaca kembali dan dibandingkan)
+Phase.Cleaning¦Memindahkan file yang dihapus dan membuang versi lama
+Phase.Reading¦Membaca file untuk arsip
+Phase.Archiving¦7-Zip sedang membuat arsip
+Phase.Testing¦7-Zip sedang menguji arsip baru
+Phase.Checking¦Membandingkan arsip dengan file
+Phase.Verifying¦Memeriksa salinan yang ada
+Phase.RestoreTest¦Memulihkan beberapa file ke folder sementara dan membandingkannya
+ProgressFound¦{0} file ditemukan, {1}
+ProgressFiles¦file {0} dari {1}
+ProgressBytes¦{0} dari {1}
+ProgressElapsed¦sudah berjalan {0}
+ProgressNothing¦tidak ada yang perlu disalin
+RemoteDesktop¦Desktop jarak jauh
+DesktopTitle¦Desktop jarak jauh – {0}
+DesktopConnecting¦Menyambung ke {0}…
+DesktopEnded¦Sesi desktop jarak jauh telah berakhir.
+DesktopTooOld¦{0} memiliki MaxaBackup lama tanpa desktop jarak jauh. Perbarui dahulu (“Perbarui ke v…” di layar awal).
+Disconnect¦Putuskan
+Connecting¦Menyambung…
+WaitingCount¦{0} menunggu
+TaskOff¦(nonaktif)
+NoFolders¦belum ada folder
+NoTargetsShort¦belum ada tujuan
+Never¦belum pernah
+Today¦hari ini {0}
+Tomorrow¦besok {0}
+Yesterday¦kemarin {0}
+Sched.Manual¦manual
+Sched.Interval¦setiap {0} menit
+Sched.Daily¦setiap hari {0}
+Sched.Weekly¦{0} {1}
+Sched.OnDriveConnected¦saat disk tersambung
+Method.Mirror¦Salinan
+Method.FullArchive¦7z penuh
+Method.IncrementalArchive¦7z inkremental
+Method.DifferentialArchive¦7z diferensial
+ColWhat¦Apa
+ColWhere¦Ke mana
+ColWhen¦Kapan
+ColLast¦Cadangan terakhir
+ColNext¦Berikutnya
+ColNow¦Sekarang
+Run¦Jalankan
+NoTasksHere¦Belum ada tugas di komputer ini. Tekan “Tugas baru”.
+TasksHint¦Klik sebuah tugas untuk melihat disknya. “Edit” membukanya.
+GeneralSettings¦Pengaturan umum…
+GeneralTitle¦Pengaturan umum – {0}
+GeneralIntro¦Berlaku untuk semua tugas di komputer ini. Sebuah tugas dapat memiliki pemeriksaan sendiri (tab “Pemeriksaan” pada tugas).
+SaveTask¦Simpan
+RunTaskNow¦Jalankan tugas sekarang
+DeleteTaskBtn¦Hapus tugas
+RunTargetNow¦Jalankan tujuan ini sekarang
+TabTargetsSchedule¦Tujuan dan jadwal
+TabChecks¦Pemeriksaan
+ChecksIntro¦Seberapa sering layanan memeriksa salinan tugas ini: layanan membaca salinan lama dan membandingkannya, serta memulihkan beberapa file ke folder sementara.
+ChecksZero¦0 = tidak pernah.
+UseComputerDefault¦Seperti di pengaturan umum ({0} hari)
+ConfirmSaveChanges¦Tugas ini memiliki perubahan yang belum disimpan. Simpan?
+ErrTaskName¦Beri nama tugas ini.
+ErrChecksDays¦Hari harus berupa bilangan bulat dari 0 sampai 3650.
+TaskOn¦di {0}
+QueuedTask¦Tugas masuk antrean. Kemajuannya terlihat di layar awal.
+NeedSaveTask¦Tekan “Simpan” untuk mempertahankan perubahan.
+Restoring¦Memulihkan… ini bisa memakan waktu.
+DestinationKind.LocalFolder¦Disk komputer ini
+DestinationKind.ExternalDrive¦Disk eksternal
+DestinationKind.NetworkShare¦Folder jaringan (NAS)
+DestinationKind.GoogleDrive¦Google Drive
+BackupMethod.Mirror¦Salinan file (dengan versi)
+BackupMethod.FullArchive¦7-Zip: arsip penuh setiap kali
+BackupMethod.IncrementalArchive¦7-Zip: inkremental
+BackupMethod.DifferentialArchive¦7-Zip: diferensial
+ScheduleKind.Manual¦Hanya manual
+ScheduleKind.Interval¦Setiap N menit
+ScheduleKind.Daily¦Setiap hari
+ScheduleKind.Weekly¦Hari tertentu dalam seminggu
+ScheduleKind.OnDriveConnected¦Saat disk tersambung
+RunStatus.Success¦✔ Berhasil
+RunStatus.Warning¦⚠ Peringatan
+RunStatus.Error¦✖ Kesalahan
+RunStatus.Skipped¦– Dilewati
+DiskLine¦{0}: {1}, kosong {2} (terpakai {3:0} %)
+DiskFits¦Folder tugas ini sekitar {0}: ruang kosong cukup untuk sekitar {1} salinan penuh.
+DiskUnknown¦Ukuran disk ini sedang tidak diketahui (tidak terjangkau).
+DiskType.Fixed¦disk
+DiskType.Removable¦disk lepas-pasang
+DiskType.Network¦jaringan
+DiskType.CDRom¦CD/DVD
+DiskType.Ram¦disk RAM
+FolderOnThisDisk¦Folder ini berada di {0}
+WizardTitle¦Tugas baru di {0}
+WizStepName¦1. Nama
+WizStepFolders¦2. Folder
+WizStepTargets¦3. Ke mana
+WizStepChecks¦4. Pemeriksaan
+WizStepSummary¦5. Ringkasan
+WizNameTitle¦Apa yang akan disimpan tugas ini?
+WizNameHint¦Nama singkat, mis. “Akuntansi”. Salinan disimpan dalam folder dengan nama yang sama.
+WizFoldersTitle¦Folder mana yang dicadangkan?
+WizFoldersHint¦Tambahkan satu atau beberapa folder di {0}. Semua isinya disimpan, kecuali file sementara dan file sampah.
+RemoveFolder¦Hapus
+Measuring¦Mengukur folder…
+Measured¦{0} file, {1}
+MeasuredIncomplete¦sedikitnya {0} file, {1} – masih ada lagi, menghitung semuanya terlalu lama
+MeasureOld¦Ukuran ditampilkan bila {0} memiliki MaxaBackup 0.4 atau yang lebih baru.
+WizTargetsTitle¦Ke mana, bagaimana, dan kapan salinan dibuat?
+WizTargetsHint¦Tambahkan sedikitnya satu tujuan: tempat, metode, dan jadwal. Nanti Anda dapat menambah tujuan lain di jendela tugas.
+WizChecksTitle¦Pemeriksaan salinan
+WizChecksHint¦Setiap salinan baru selalu diperiksa segera setelah pencadangan. Di sini: seberapa sering salinan lama dibaca ulang dan beberapa file dipulihkan sebagai uji coba.
+WizSummaryTitle¦Periksa dan simpan
+SumName¦Tugas
+SumFolders¦Folder
+SumTargets¦Tujuan
+SumChecks¦Pemeriksaan
+SumChecksValue¦salinan lama setiap {0} hari, uji pemulihan setiap {1} hari
+SaveAndRun¦Simpan dan jalankan sekarang
+ErrNoSources¦Tambahkan sedikitnya satu folder.
+ErrNoTargets¦Tambahkan sedikitnya satu tujuan.
+EditTargetShort¦Ubah…
+RemoveTargetShort¦Hapus
+Statistics¦Statistik
+StatsTitle¦Statistik – {0}
+StOld¦Proses ini dijalankan oleh MaxaBackup lama (sebelum 0.4): hanya angka dasar yang diketahui.
+StWhen¦Kapan
+StDuration¦Lama
+StTrigger¦Dimulai
+StResult¦Hasil
+StSource¦Folder tugas
+StSourceValue¦{0} file, {1}
+StFiles¦File dalam proses ini
+StFilesValue¦{0} disalin · {1} tidak berubah · {2} dibuang · {3} dilewati
+StArchive¦File arsip
+StCompressionValue¦{0} → {1} ({2:0} % dari aslinya)
+StSpeed¦Kecepatan
+StSpeedValue¦{0} per detik · {1} file per detik
+StPhases¦Langkah
+StCpu¦Prosesor
+StCpuValue¦MaxaBackup + 7-Zip: rata-rata {0:0.#} %, tertinggi {1:0.#} % dari komputer ({2} inti, {3:0.#} dtk waktu prosesor)\nSeluruh komputer: rata-rata {4:0.#} %, tertinggi {5:0.#} %
+StMemory¦Memori
+StMemoryValue¦MaxaBackup + 7-Zip: hingga {0}\nSeluruh komputer: terpakai hingga {1} % dari {2}
+StIo¦Dibaca / ditulis
+StDest¦Disk tujuan
+StDestValue¦kosong sebelumnya {0}, sesudahnya {1} (dari {2})
+StDestFits¦cukup untuk sekitar {0} arsip lagi seukuran ini
+StLargestFiles¦File terbesar
+StLargestFolders¦Folder terbesar
+StHistory¦Proses sebelumnya untuk tujuan ini
+StHistoryHint¦Lonjakan mendadak pada waktu atau ukuran bisa berarti ada masalah – atau virus yang mengenkripsi file.
+StColWhen¦Kapan
+StColTime¦Waktu
+StColSize¦Ukuran
+StColFiles¦File
+StSchedule¦sesuai jadwal
+StDiskConnected¦saat disk tersambung
+StByHand¦manual
+StByHandFrom¦manual dari {0}
+StPeriodic¦pemeriksaan berkala
+StNoRun¦Pilih dahulu satu proses dari daftar.
+PhaseShort.Starting¦Mulai
+PhaseShort.Scanning¦Mencari file
+PhaseShort.Copying¦Menyalin
+PhaseShort.Cleaning¦Pembersihan
+PhaseShort.Reading¦Membaca file
+PhaseShort.Archiving¦Pengarsipan 7-Zip
+PhaseShort.Testing¦Uji 7-Zip
+PhaseShort.Checking¦Perbandingan
+PhaseShort.Verifying¦Pemeriksaan salinan
+PhaseShort.RestoreTest¦Uji pemulihan
+Edit¦Edit
+Pause¦Jeda
+Resume¦Lanjutkan
+Paused¦dijeda
+PausedSince¦Dijeda sejak {0}. Tugas lain di komputer ini menunggu sampai Anda menekan “Lanjutkan”.
+PauseDone¦{0}: dijeda
+ResumeDone¦{0}: dilanjutkan
+NeedsUpdate¦{0} memiliki MaxaBackup lama yang tidak dapat melakukan ini. Perbarui dahulu.
+LeftWhole¦sisa sekitar {0} (sampai {1})
+LeftStep¦langkah ini: sisa sekitar {0}; waktu keseluruhan diketahui setelah proses penuh pertama
+LeftSoon¦hampir selesai…
+LeftUnknown¦sisa waktu: sedang dihitung…
+LeftShort¦sisa {0}
+GaugeCpu¦Prosesor
+GaugeMemory¦Memori
+MemoryOf¦{0} dari {1}
+LoadOld¦diketahui setelah pembaruan di sana
+SelectTaskHint¦Klik sebuah tugas di atas untuk melihat seberapa penuh disk yang berisi salinannya.
+DiskFreeOf¦kosong {0} dari {1}
+DiskAsOf¦per {0}
+DiskUnknownShort¦sedang tidak terjangkau
+DiskMeasuring¦mengukur…
+ProblemsTitle¦Masalah pada proses terakhir
+ProblemsNone¦Tidak ada kesalahan pada proses terakhir.
+ProblemSkipped¦File yang dilewati: {0}
+ProblemMore¦… dan {0} lagi (tab “Riwayat” pada tugas)
+NoHistoryYet¦Tugas ini belum pernah membuat cadangan.
+# help, and the window since 0.6.0
+Help¦Bantuan
+Donate¦Dukung
+DonateText¦MaxaBackup gratis. Jika bermanfaat bagi Anda, Anda dapat mendukungnya di halamannya.
+About¦Tentang
+AboutText¦MaxaBackup {0} · Maxa Soft. Berisi 7-Zip (Igor Pavlov, GNU LGPL).
+Website¦Situs web
+CheckUpdates¦Periksa pembaruan
+UpdateChecking¦Memeriksa…
+UpToDate¦Anda memiliki versi terbaru ({0}).
+UpdateInstalling¦Versi baru sedang diinstal. Jendela ini akan tertutup; buka lagi MaxaBackup sekitar satu menit kemudian.
+UpdateWaits¦Versi baru sudah siap. Versi itu diinstal saat tidak ada pencadangan atau pemulihan yang berjalan.
+UpdateFailed¦Pemeriksaan tidak berhasil. Coba lagi nanti.
+H1_T¦Apa yang dilakukan MaxaBackup
+H1_B¦MaxaBackup menyimpan salinan folder Anda di disk lain, disk USB, folder jaringan (NAS), atau folder Google Drive. Ia bekerja menurut jadwal, bahkan saat tidak ada yang masuk ke Windows, karena pekerjaannya dilakukan oleh layanan Windows. Jendela hanya menampilkan dan mengatur; Anda boleh menutupnya.\nSetiap salinan baru dibaca kembali dan dibandingkan dengan aslinya.
+H2_T¦Tugas pertama Anda
+H2_B¦Tekan “Tugas baru” dan ikuti lima langkahnya: nama, folder, ke mana salinan disimpan, pemeriksaan, dan ringkasan. “Simpan dan jalankan sekarang” langsung membuat salinan pertama.\nUntuk mengubah tugas nanti, tekan “Edit” atau klik dua kali tugas itu. Menghapus tugas tidak menghapus salinannya.
+H3_T¦Ke mana salinan disimpan
+H3_B¦Satu tugas dapat memiliki beberapa tujuan, misalnya disk kedua dan NAS.\nDisk komputer ini: melindungi dari kekeliruan, tetapi tidak bila disk yang sama rusak.\nDisk eksternal: dikenali dari nomor serinya, jadi hurufnya boleh berubah.\nFolder jaringan (NAS): dengan nama pengguna sendiri dan tanpa huruf drive, sehingga virus yang mencari drive tidak melihatnya. Nama yang terlalu panjang untuk NAS dipendekkan di sana; pemulihan mengembalikan nama lengkapnya.\nGoogle Drive: folder program Google Drive di komputer ini.\nFlash disk USB: hanya sebagai salinan tambahan, jangan pernah sebagai satu-satunya; bisa rusak tanpa peringatan.\nSetelah menyalin ke disk eksternal, lepaskan dan simpan di tempat lain: dengan begitu virus maupun kebakaran tidak menjangkaunya.
+H4_T¦Bagaimana cara menyalinnya
+H4_B¦Salinan file: file apa adanya, dapat Anda buka di Explorer. File yang diubah dan dihapus disimpan sebagai versi lama.\n7-Zip penuh: setiap kali satu arsip baru yang utuh.\n7-Zip inkremental: satu arsip penuh, lalu hanya yang berubah sejak cadangan terakhir. Paling kecil.\n7-Zip diferensial: satu arsip penuh, lalu semua yang berubah sejak arsip penuh itu. Pemulihan hanya memerlukan dua file.\nKompresi yang lebih tinggi memerlukan lebih banyak waktu dan memori. Untuk foto, video, dan file PDF cukup 1. Arsip dapat diberi kata sandi; tanpa kata sandi itu tidak seorang pun, termasuk kami, dapat membukanya.\nFile yang terbuka di program lain dibaca dari snapshot yang dibuat Windows selama pencadangan. Ini berfungsi untuk disk internal dan eksternal dengan NTFS atau ReFS; di tempat lain file dibaca langsung. Kotak centangnya ada di pengaturan tujuan.
+H5_T¦Jadwal dan pengecualian
+H5_B¦Setiap tujuan memiliki jadwal sendiri: manual, setiap N menit, setiap hari, pada hari tertentu, atau saat disk eksternal tersambung. Proses yang terlewat karena komputer mati dimulai saat komputer menyala lagi.\nTugas berjalan satu per satu. File sementara dilewati; di tab “Folder” Anda dapat menambah aturan sendiri dan batas ukuran.
+H6_T¦Layar awal
+H6_B¦Setiap komputer ditampilkan bersama tugas-tugasnya. “Jalankan” memulai tugas sekarang. “Jeda” menghentikannya sementara dan “Lanjutkan” meneruskannya dari tempat yang sama; sementara itu tugas lain di komputer tersebut menunggu. Selama tugas berjalan, Anda melihat langkah, persentase, dan sisa waktunya.\nPengukur di bawah menunjukkan prosesor dan memori. Klik sebuah tugas untuk melihat seberapa penuh disk yang berisi salinannya dan apa yang salah pada proses terakhir; teks itu dapat Anda salin.\nDi bawahnya ada disk komputer. Disk baru muncul dengan sendirinya. Disk internal atau lokasi jaringan yang hilang tetap berwarna merah sampai kembali atau sampai Anda menghapusnya dari daftar dengan ✕. Disk eksternal dan flash disk USB hanya ditampilkan selama tersambung.
+H7_T¦Pemeriksaan
+H7_B¦Salinan yang tidak dapat dibaca lebih buruk daripada tidak ada sama sekali, karena Anda mengandalkannya. Karena itu, selain memeriksa setiap salinan baru, MaxaBackup sesekali membaca ulang salinan lama dan memulihkan beberapa file sebagai uji coba. Seberapa sering, ditentukan untuk semua tugas di “Pengaturan umum…” atau untuk satu tugas di tab “Pemeriksaan” miliknya.
+H8_T¦Memulihkan file
+H8_B¦Buka tugas, tab “Pulihkan”, pilih tujuan dan waktunya, lalu tekan “Pulihkan ke folder…”. File masuk ke folder yang Anda pilih, tidak pernah menimpa aslinya. Untuk memulihkan sebagian saja, ketik awal jalurnya.\nTanpa MaxaBackup: salinan file dibuka di Explorer (folder “current”), arsip dibuka dengan 7-Zip.
+H9_T¦Riwayat dan statistik
+H9_B¦Tab “Riwayat” pada tugas mencantumkan setiap proses beserta pesannya. “Statistik” menampilkan waktu tiap langkah, ukuran dan kecepatan, prosesor dan memori yang dipakai, ruang kosong sebelum dan sesudahnya, file dan folder terbesar, serta proses sebelumnya. Lonjakan mendadak pada ukuran atau waktu bisa berarti ada masalah, bahkan virus yang mengenkripsi file.
+H10_T¦Mengelola komputer lain
+H10_B¦Dari satu jendela Anda dapat mengelola MaxaBackup di komputer lain, misalnya di server.\n1. Di komputer lain: “Pengelolaan jarak jauh…” dan “Tampilkan kode pemasangan”.\n2. Di sini: “Tambah komputer…”, alamatnya, dan kodenya.\nSetelah itu tugas-tugasnya muncul di sini, dan “Desktop jarak jauh” menampilkan layarnya; di layar itu sebuah bilah merah memberi tahu siapa yang tersambung. Hanya berfungsi di jaringan lokal atau melalui VPN dan hanya di antara komputer yang dipasangkan.
+H11_T¦Pembaruan
+H11_B¦MaxaBackup memperbarui dirinya sendiri tanpa mengganggu. Sekali sehari layanan menanyakan versi yang lebih baru kepada maxasoft.app; yang dikirim hanya nama dan versi program. File hanya diinstal bila memiliki tanda tangan Maxa Soft, dan tidak pernah saat pencadangan atau pemulihan berjalan atau saat Anda bekerja di jendela. Jika versi baru tidak dapat dimulai, versi sebelumnya dikembalikan. Pengaturan dan salinan tetap ada.\nDengan “Periksa pembaruan” di bawah, Anda dapat langsung memeriksanya.
+H13_T¦Jika ada yang tidak beres
+H13_B¦“Layanan: tidak berjalan”: buka program Windows “Layanan” dan mulai MaxaBackup, atau mulai ulang komputer.\n“File yang dilewati”: file itu sedang dipakai program lain atau tidak ada izin; file disalin pada proses berikutnya bila dapat dibaca.\n“File berubah saat diarsipkan”: seseorang sedang mengerjakannya; file diambil lagi lain kali. Waktu terbaik adalah saat tidak ada yang bekerja.\n“Disk penuh”: simpan lebih sedikit versi atau arsip di tujuan.\nTidak ada koneksi ke komputer lain: periksa apakah komputer itu menyala, pengelolaan jarak jauh diaktifkan di sana, dan Anda berada di jaringan atau VPN yang sama.\nSesekali pulihkan sendiri sebuah file: baru saat itulah Anda tahu bahwa cadangan Anda berfungsi.
+H12_T¦Disk, RAID, dan email
+H12_B¦Sekali sehari MaxaBackup melihat disk komputer dan RAID yang dibuat oleh Windows. Lampu pada tombol “Disk” berwarna hijau bila tidak ditemukan apa-apa, kuning untuk peringatan, dan merah untuk masalah; tekan untuk melihat apa itu dan apa yang harus dilakukan.\nProgram mengingat keadaan sebelumnya: disk yang hilang atau mirror yang sudah tidak ada juga dilaporkan.\nYang tidak ditampilkan Windows, seperti disk di dalam NAS atau RAID buatan pengontrol, dicantumkan sebagai tidak terlihat; itu tidak berarti semuanya baik.\nDi “Pengaturan umum…” Anda dapat menyalakan “Notifikasi email…”: sebuah email saat pencadangan gagal atau disk bermasalah. Tidak ada yang dapat mengirim email dari komputer yang mati, jadi sesekali lihatlah jendelanya.\nEmail itu menjelaskan dengan kata-kata sederhana apa yang salah dan apa yang harus diperiksa. Di sana Anda juga dapat memilih email bila tugas terjadwal terlalu lama tidak memiliki cadangan yang berhasil, serta laporan harian pada jam yang Anda tentukan.
+Disks¦Disk
+DisksTitle¦Disk – {0}
+DisksGood¦Tidak ditemukan masalah.
+DisksNotYet¦Disk belum diperiksa.
+DisksChecked¦Diperiksa {0}
+DisksCheckNow¦Periksa sekarang
+DisksKnown¦Saya sudah tahu
+DisksKnownMark¦(Anda sudah tahu)
+DisksRaid¦RAID Windows
+DisksNoRaid¦Windows tidak memiliki RAID di sini.
+DisksNotVisible¦Yang tidak terlihat dari sini
+DiskOk¦baik
+DiskAttention¦perlu perhatian
+DiskNoData¦keadaan tidak dapat dibaca
+DiskCounters¦sektor diganti {0}, tidak terbaca {1}, kesalahan koneksi {2}
+ArrayState.Good¦baik
+ArrayState.Rebuilding¦sedang disalin
+ArrayState.Degraded¦tanpa cadangan
+ArrayState.Failed¦rusak
+ArrayState.Unknown¦tidak diketahui
+MailButton¦Notifikasi email…
+MailTitle¦Notifikasi email – {0}
+MailIntro¦Email datang saat pencadangan gagal atau disk bermasalah. Email dikirim melalui akun email Anda sendiri, langsung dari komputer itu. Gmail dan banyak lainnya meminta “sandi aplikasi” yang dibuat di akun, bukan kata sandi biasa.
+MailEnabled¦Kirim notifikasi email
+MailServer¦Server email keluar (mis. smtp.gmail.com)
+MailPort¦Port (biasanya 587)
+MailTls¦Koneksi terenkripsi (TLS)
+MailUser¦Nama pengguna
+MailPassword¦Kata sandi
+MailFrom¦Dari (kosong = nama pengguna)
+MailTo¦Kepada
+MailWhen¦Kapan
+NotifyLevel.ErrorsOnly¦Kesalahan dan masalah disk
+NotifyLevel.ErrorsAndWarnings¦Juga saat pencadangan selesai dengan peringatan
+NotifyLevel.Always¦Setelah setiap pencadangan
+MailTest¦Kirim email percobaan
+MailTestOk¦Terkirim. Lihat kotak masuk Anda, juga folder spam.
+MailTesting¦Mengirim…
+MailLastError¦Email terakhir tidak dapat dikirim: {0}
+MailNoServer¦Ketik server email keluar.
+MailBadPort¦Port adalah angka dari 1 sampai 65535.
+MailNoTo¦Ketik alamat yang benar di “Kepada”.
+MailNoFrom¦Ketik alamat yang benar di “Dari”.
+MailPasswordAgain¦Servernya berbeda: ketik lagi kata sandinya.
+MailDaily¦Laporan singkat setiap hari, juga saat semuanya baik
+MailDailyTime¦Pukul (jj:mm)
+MailLate¦Peringatkan bila tugas terjadwal tidak memiliki cadangan yang berhasil selama sekian jam (0 = tidak pernah)
+MailBadHours¦Jam adalah angka dari 0 sampai 8760.
+DiskGone¦hilang
+DiskNobody¦tidak ada yang masuk
+DiskReachable¦terjangkau
+DiskSeen¦Terakhir terlihat: {0}
+DiskForget¦Hapus dari daftar
+DiskForgetAsk¦Hapus {0} dari daftar? Tidak ada yang berubah di disk. Jika disambungkan lagi, disk itu muncul kembali.
+Storage.Unknown¦disk
+Storage.Internal¦disk internal
+Storage.External¦disk eksternal
+Storage.Flash¦flash disk USB
+Storage.Network¦lokasi jaringan
+Storage.Other¦disk cloud atau virtual
+FlashTitle¦Flash disk USB
+FlashWarning¦Flash disk USB bukan tempat yang aman untuk cadangan. Bisa rusak tanpa peringatan dan mudah hilang. Gunakan hanya sebagai salinan tambahan dan simpan yang utama di disk lain atau di jaringan.
+FlashOther¦Pilih tempat lain
+FlashGo¦Lanjutkan dengan flash disk USB
+OnlyFlash¦⚠ hanya di flash disk USB
+ExternalAdvice¦Setelah menyalin, lepaskan disk dan simpan di tempat lain.
+# service: findings, mails, messages
+disk.failing¦Disk {0} melaporkan bahwa ia akan segera rusak.
+disk.failing.do¦Buat cadangan baru ke disk lain sekarang dan ganti disk ini.
+disk.bad¦Disk {0} memiliki {1} sektor yang tidak dapat dibaca.
+disk.bad.do¦Beberapa file mungkin sudah rusak. Periksa salinan Anda dan rencanakan penggantian disk.
+disk.warning¦Windows memiliki peringatan untuk disk {0}.
+disk.warning.do¦Pastikan file-filenya memiliki salinan di disk lain dan pantau disk ini.
+disk.realloc¦Disk {0} telah mengganti {1} sektor aus dengan sektor cadangan.
+disk.realloc.do¦Disk masih berfungsi. Jika jumlahnya bertambah, ganti disknya.
+disk.cable¦Koneksi disk {0} mengalami {1} kesalahan baru.
+disk.cable.do¦Biasanya karena kabel: matikan komputer, pasang kabelnya dengan kuat atau ganti.
+disk.missing¦Disk {0} sudah tidak ada.
+disk.missing.do¦Jika Anda sendiri yang melepasnya, tekan “Saya sudah tahu”. Jika tidak, periksa kabelnya: disk mungkin rusak.
+raid.degraded¦RAID {0} bekerja tanpa cadangan: salah satu disknya terlepas.
+raid.degraded.do¦File Anda masih ada, tetapi pada kerusakan berikutnya akan hilang. Buat cadangan sekarang dan ganti disk yang rusak.
+raid.failed¦RAID {0} telah rusak.
+raid.failed.do¦Jangan menulis apa pun ke sana. Pulihkan file dari salinan di disk lain atau tanyakan kepada ahlinya.
+raid.rebuilding¦RAID {0} sedang menyalin dirinya ke sebuah disk.
+raid.rebuilding.do¦Sampai selesai, tidak ada cadangan. Jangan matikan komputer; ini bisa memakan waktu berjam-jam.
+raid.gone¦RAID {0} sudah tidak ada.
+raid.gone.do¦File hanya ada di satu disk. Jika Anda sendiri yang menghapus RAID itu, tekan “Saya sudah tahu”; jika tidak, mintalah agar disiapkan lagi.
+raid.split¦{0} adalah dua paruh dari mirror yang telah dipisahkan.
+raid.split.do¦Hanya satu yang berisi file terbaru, dan tidak ada lagi yang dicerminkan. Siapkan lagi mirror itu (ini menghapus paruh yang lama) atau tekan “Saya sudah tahu”.
+disk.unused¦Ada volume pada {0} tanpa huruf yang tidak dipakai siapa pun.
+disk.unused.do¦Volume itu bisa menyimpan salinan Anda. Lihat dahulu apakah ada file lama di sana.
+copy.samedisk¦Satu-satunya salinan {0} (tugas “{1}”) berada di disk yang sama.
+copy.samedisk.do¦Bila disk itu rusak, keduanya hilang. Tambahkan tujuan di disk lain atau NAS.
+note.disks¦Disk komputer ini tidak dapat dibaca.
+note.arrays¦Tidak dapat dibaca apakah Windows memiliki RAID di sini.
+note.smart¦Keadaan disk {0} tidak dapat dibaca.
+note.controller¦Ada pengontrol RAID. RAID yang dibuatnya hanya terlihat di program produsennya.
+note.nas¦Disk di dalam NAS ({0}) tidak terlihat dari sini. Lihat di halamannya sendiri dan nyalakan notifikasi email di sana.
+mail.disk¦{0}: periksa disk
+mail.disk.intro¦MaxaBackup menemukan ini di komputer {0}:
+mail.failed¦{0}: pencadangan “{1}” gagal
+mail.warned¦{0}: pencadangan “{1}” selesai dengan peringatan
+mail.ok¦{0}: pencadangan “{1}” berhasil
+mail.run¦Tujuan: {0}\nDimulai: {1}\nFile disalin: {2}, dilewati: {3}
+mail.more¦… dan {0} lagi. Semuanya ada di riwayat tugas.
+mail.quiet¦Jika terus berlanjut, Anda menerima satu email sehari tentang hal ini.
+mail.test¦{0}: email percobaan
+mail.test.body¦Notifikasi email MaxaBackup di {0} berfungsi.
+Msg.Cancelled¦Dihentikan sebelum selesai (layanan berhenti, pembaruan, atau mulai ulang).
+Msg.Denied¦{f}: akses ditolak
+Msg.NoFolder¦{f}: folder untuk salinan tidak dapat dibuat
+Msg.NotFound¦{f}: file tidak ditemukan
+Msg.InUse¦{f}: terbuka di program lain
+Msg.BadName¦{f}: nama tidak diterima di sana (biasanya terlalu panjang)
+Msg.Full¦{f}: disk penuh
+Msg.Changed¦{f}: berubah saat disalin; akan diambil lagi lain kali
+Msg.NoMatch¦{f}: tidak cocok dengan yang tercatat di {a}
+Msg.Differs¦{f}: di dalam arsip berbeda dari aslinya
+Msg.Missing¦{f}: tidak ada dalam salinan
+Msg.Damaged¦{f}: salinan rusak
+Msg.NoDisk¦Disk eksternal tidak tersambung.
+Msg.NoServer¦Tidak ada koneksi ke {p}: {m}
+Msg.NoPlace¦Tempat untuk salinan tidak terjangkau: {p}
+Msg.NoPlace.do¦Periksa apakah disk atau folder jaringan ini ada dan menyala, dan apakah jalur dalam tugas sudah benar.
+Msg.PlaceDenied¦Akses ke tempat untuk salinan ditolak: {p}
+Msg.PlaceDenied.do¦Periksa nama pengguna dan kata sandi tujuan serta haknya atas folder ini.
+Msg.PlaceFull¦Disk untuk salinan penuh.
+Msg.PlaceFull.do¦Kosongkan ruang di sana, simpan lebih sedikit versi dalam tugas, atau pilih disk yang lebih besar.
+Msg.NoDisk.do¦Sambungkan disk dan mulai lagi pencadangan.
+Msg.NoServer.do¦Periksa apakah perangkat jaringan menyala dan ada di jaringan, serta nama pengguna dan kata sandi tujuan.
+Msg.NoGoogle¦Folder Google Drive tidak ada: {p}
+Msg.NoGoogle.do¦Periksa apakah Google Drive untuk desktop berjalan dan sudah masuk.
+Msg.NoSource¦Folder yang dicadangkan tidak ada: {p}
+Msg.NoSource.do¦Periksa apakah folder dipindahkan, diganti namanya, atau disknya hilang, lalu perbaiki tugasnya.
+Msg.FolderUnread¦{f}: folder tidak dapat dibaca
+Msg.NothingToArchive¦Tidak ada yang diarsipkan: tidak satu pun file di folder dapat dibaca.
+Msg.NoSources¦Tugas ini tidak memiliki folder untuk dicadangkan.
+Msg.BadArchive¦Arsip baru tidak lolos pemeriksaan dan tidak disimpan.
+Msg.BadArchive.do¦Mulai lagi pencadangan. Jika terjadi lagi, periksa disk untuk salinan.
+Msg.Damaged.do¦Mulai lagi pencadangan dan periksa disk untuk salinan.
+mail.check¦Yang perlu diperiksa:
+mail.late¦{0}: sudah lama tidak ada cadangan yang berhasil
+mail.late.intro¦Pencadangan berikut di komputer {0} seharusnya dibuat, tetapi tidak dibuat:
+mail.late.last¦Terakhir berhasil: {0}.
+mail.late.never¦Belum pernah berhasil.
+mail.late.do¦Buka MaxaBackup, pilih tugasnya, dan lihat masalahnya di bagian bawah jendela.
+mail.day.good¦{0}: semuanya baik
+mail.day.bad¦{0}: masalah – {1}
+mail.day.intro¦Laporan harian komputer {0}, {1}
+mail.day.none¦belum ada cadangan
+mail.day.run.Success¦Cadangan terakhir: {0}, berhasil.
+mail.day.run.Warning¦Cadangan terakhir: {0}, dengan peringatan.
+mail.day.run.Error¦Cadangan terakhir: {0}, GAGAL.
+mail.day.run.Skipped¦Cadangan terakhir: {0}, tidak dibuat – disk tidak tersambung.
+mail.day.check¦Pemeriksaan salinan pada {0} menemukan kesalahan.
+mail.day.free¦Kosong di sana: {0} dari {1}
+mail.day.disks.good¦✔ Disk komputer: tidak ditemukan masalah.
+mail.day.disks.unknown¦– Disk komputer belum diperiksa.
+mail.day.end¦Laporan ini datang setiap hari. Jika suatu hari tidak datang, periksa apakah {0} menyala dan memiliki internet.
+# the bar of the remote desktop
+Red.From¦Koneksi jarak jauh dari
+Red.Stop¦Putuskan

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>MaxaBackup.App</RootNamespace>
+    <AssemblyName>MaxaBackup</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\..\installer\maxabackup.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="..\..\installer\maxabackup.ico" Link="maxabackup.ico" />
+    <Resource Include="..\..\installer\maxasoft-logo.png" Link="maxasoft-logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MaxaBackup.Core\MaxaBackup.Core.csproj" />
+  </ItemGroup>
+</Project>

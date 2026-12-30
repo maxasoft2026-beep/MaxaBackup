@@ -1,0 +1,557 @@
+# key¦text. \n is a new line (not after another \, as in \\nas), {0} is a value. The same keys in the same order in every language.
+# window
+NewTask¦Neue Aufgabe
+TaskName¦Name der Aufgabe
+Enabled¦Aktiviert
+Save¦Einstellungen speichern
+TabFolders¦Ordner
+TabRestore¦Wiederherstellen
+TabHistory¦Verlauf
+Sources¦Zu sichernde Ordner
+AddFolder¦Ordner hinzufügen…
+Remove¦Entfernen
+Exclusions¦Ausnahmen
+UseDefaults¦Temporäre Dateien überspringen (Office-Temporärdateien, Thumbs.db, Temp, node_modules, bin, obj …)
+Patterns¦Eigene Regeln, eine pro Zeile (z. B. *.iso, Archiv 2015/, Projects/*/bin/)
+MaxSize¦Dateien überspringen, die größer sind als (MB, leer = keine Grenze)
+Targets¦Ziele: wohin und wie diese Aufgabe kopiert wird. Eine Aufgabe kann mehrere Ziele mit verschiedenen Methoden haben.
+AddTarget¦Ziel hinzufügen
+VerifyNow¦Kopien jetzt prüfen
+ColName¦Name
+ColPlace¦Ort
+ColPath¦Ordner
+ColMethod¦Methode
+ColVersions¦Versionen
+ColSchedule¦Zeitplan
+TargetName¦Name des Ziels
+Folder¦Ordner für die Kopien
+Browse¦Auswählen…
+Method¦Methode
+DeletedDays¦Gelöschte Dateien aufbewahren (Tage)
+FullEvery¦Neues vollständiges Archiv alle (Tage)
+Compression¦Komprimierung 0–9
+ArchivePassword¦Archivkennwort (optional)
+NasUser¦NAS-Benutzer
+NasPassword¦NAS-Kennwort
+PasswordSaved¦(gespeichert – zum Ändern neu eingeben)
+Serial¦Seriennummer des Datenträgers
+DetectSerial¦Vom Datenträger des Ordners lesen
+Every¦Alle (Minuten)
+At¦Um (HH:mm)
+Days¦Tage
+Snapshot¦Geöffnete Dateien kopieren (Windows-Schattenkopie)
+RestorePoints¦Wiederherstellungspunkte
+RestoreTo¦In Ordner wiederherstellen…
+RestoreFilter¦Nur Pfade, die so beginnen (optional, z. B. Buchhaltung/2026/)
+RestoreHelp¦Die Dateien werden in den gewählten Ordner wiederhergestellt, nie über die Originale.
+Refresh¦Aktualisieren
+ColTime¦Zeit
+ColTask¦Aufgabe
+ColTarget¦Ziel
+ColOperation¦Vorgang
+ColResult¦Ergebnis
+ColCopied¦Kopiert
+Language¦Sprache
+VerifyEvery¦Alte Kopien prüfen alle (Tage)
+RestoreTestEvery¦Probewiederherstellung alle (Tage)
+SevenZip¦7-Zip (leer = mitgeliefert)
+ServiceOk¦Dienst: läuft
+ServiceDown¦Dienst: läuft nicht – geplante Sicherungen werden nicht ausgeführt
+Saved¦Einstellungen gespeichert.
+SavedNoService¦Einstellungen in die Datei gespeichert; der Dienst läuft nicht.
+Queued¦Gestartet. Das Ergebnis steht im Verlauf.
+SelectTarget¦Wählen Sie zuerst ein Ziel.
+ConfirmDelete¦Diese Aufgabe löschen? Bereits erstellte Kopien werden nicht gelöscht.
+NewTaskName¦Neue Aufgabe
+RestoreDone¦Wiederherstellung abgeschlossen
+EditTarget¦Ändern…
+TargetsHint¦Doppelklick auf eine Zeile, um sie zu ändern.
+NoTargets¦Noch keine Ziele. Klicken Sie auf „Ziel hinzufügen“ und wählen Sie, wohin, wie und wann diese Aufgabe kopiert wird.
+StepWhere¦1. Wohin
+StepHow¦2. Wie
+StepWhen¦3. Wann
+Back¦‹ Zurück
+Next¦Weiter ›
+OkTarget¦OK
+Cancel¦Abbrechen
+WhereTitle¦Wohin sollen die Kopien?
+KindLocalHint¦Ein anderer Datenträger oder eine Partition dieses Computers, z. B. D:\Backup.
+KindExternalHint¦USB-Datenträger; wird an der Seriennummer erkannt, nicht am Buchstaben. Er darf zwischen den Sicherungen getrennt sein.
+KindNasHint¦Netzwerkordner \\Server\Ordner mit eigenem Benutzer; wird nicht als Laufwerk verbunden.
+KindGoogleHint¦Der Ordner von Google Drive für den Desktop, z. B. G:\Meine Ablage\Backup.
+HowTitle¦Wie soll kopiert werden?
+MirrorHint¦Die Dateien, wie sie sind; im Explorer zu öffnen. Geänderte und gelöschte Dateien bleiben als Versionen erhalten.
+FullHint¦Jedes Mal ein ganz neues Archiv. Einfach, braucht aber am meisten Platz.
+IncrHint¦Ein vollständiges Archiv, danach nur die Änderungen seit der letzten Sicherung. Am kleinsten; zum Wiederherstellen braucht man das vollständige und alle danach.
+DiffHint¦Ein vollständiges Archiv, danach die Änderungen seit dem letzten vollständigen. Zum Wiederherstellen braucht man das vollständige und das letzte.
+VersionsMirror¦Alte Versionen pro Datei aufbewahren
+VersionsArchive¦Vollständige Archivketten aufbewahren
+WhenTitle¦Wann soll es laufen?
+DriveScheduleHint¦„Beim Anschließen des Datenträgers“ ist für externe Datenträger gedacht.
+TargetNameHint¦Optional; leer = Methode und Ordner.
+ErrNoFolder¦Wählen Sie den Ordner für die Kopien.
+ErrNasPath¦Ein Netzwerkordner beginnt mit \\, z. B. \\nas\backup.
+ErrFullPath¦Geben Sie den vollständigen Pfad an, z. B. D:\Backup.
+ErrVersions¦Versionen: eine Zahl von 1 bis 1000.
+ErrDays¦Tage: eine ganze Zahl.
+ErrCompression¦Komprimierung: eine Zahl von 0 bis 9.
+ErrInterval¦Minuten: eine ganze Zahl.
+ErrTime¦Uhrzeit als HH:mm, z. B. 02:00.
+ErrDaysOfWeek¦Wählen Sie mindestens einen Tag.
+RestoreTarget¦Ziel
+NoPoints¦Für dieses Ziel gibt es noch keine Wiederherstellungspunkte – führen Sie zuerst eine Sicherung aus.
+SaveFailed¦Die Einstellungen konnten nicht gespeichert werden: Der Dienst läuft nicht und das Fenster darf die Datei nicht schreiben (starten Sie MaxaBackup als Administrator).
+SelectPoint¦Wählen Sie einen Wiederherstellungspunkt.
+ThisComputer¦Dieser Computer
+AddComputer¦Computer hinzufügen…
+RemoveComputer¦Entfernen
+RemoteManagement¦Fernverwaltung…
+ConfirmRemoveComputer¦Diesen Computer aus der Liste entfernen? Um ihn wieder zu verwalten, muss er neu gekoppelt werden.
+RemoteDown¦Keine Verbindung zu {0}
+UpdateTo¦Auf v{0} aktualisieren
+ConfirmUpdate¦MaxaBackup auf {0} von v{1} auf v{2} aktualisieren?\n\nDas Installationsprogramm ist von Maxa Soft signiert und wird dort vor dem Start geprüft. Der Dienst auf {0} startet neu (etwa eine Minute); Einstellungen und Kopien bleiben.
+UpdateSending¦Die Aktualisierung wird an {0} gesendet…
+UpdateStarted¦{0} installiert v{1}. Die Verbindung kommt in etwa einer Minute zurück.
+UpdateDone¦{0} ist auf v{1} aktualisiert.
+RemoteOk¦Verbunden mit {0}
+RemoteTitle¦Fernverwaltung
+RemoteIntro¦Andere Computer mit MaxaBackup können die Sicherungen dieses Computers verwalten: Aufgaben, Ziele, Verlauf und Wiederherstellung. Nur gekoppelte Computer, nur aus dem lokalen Netzwerk oder über VPN, über eine verschlüsselte Verbindung.
+RemoteEnable¦Verwaltung von anderen Computern erlauben
+Port¦Port
+ApplyPort¦Port ändern
+RemoteListening¦Wartet auf Verbindungen. Adresse dieses Computers: {0}, Port {1}.
+RemoteOff¦Ausgeschaltet – kein anderer Computer kann sich verbinden.
+RemoteStarting¦Wird gestartet…
+Fingerprint¦Fingerabdruck dieses Computers: {0}
+Pairing¦Computer koppeln
+PairingHelp¦Klicken Sie auf „Kopplungscode anzeigen“ (das schaltet auch die Fernverwaltung ein) und geben Sie den Code auf dem anderen Computer unter „Computer hinzufügen…“ ein. Der Code gilt einmal, 3 Tage, auch nach einem Neustart; „Kopplung beenden“ macht ihn ungültig.
+ShowCode¦Kopplungscode anzeigen
+CloseCode¦Kopplung beenden
+CodeValidUntil¦Gültig bis {0}
+PairedWith¦Mit {0} gekoppelt.
+PairedComputers¦Computer, die diesen verwalten dürfen
+ColPaired¦Gekoppelt
+ColLastSeen¦Letzte Verbindung
+Close¦Schließen
+ErrPort¦Port: eine Zahl von 1024 bis 65535.
+AddComputerTitle¦Computer zum Verwalten hinzufügen
+AddComputerHelp¦Öffnen Sie auf dem anderen Computer MaxaBackup → „Fernverwaltung…“, schalten Sie sie ein und klicken Sie auf „Kopplungscode anzeigen“. Geben Sie dann hier seine Adresse und den Code ein.
+Address¦Adresse (IP oder Computername)
+PairingCode¦Kopplungscode
+ComputerName¦Name in der Liste (optional)
+Pair¦Koppeln
+Pairing…¦Verbindung wird hergestellt…
+ErrAddress¦Geben Sie die Adresse des Computers ein.
+ErrCode¦Der Code hat 12 Buchstaben und Ziffern, z. B. ABCD-EFGH-JKLM.
+ChooseFolderOn¦Ordner auf {0} auswählen
+Up¦Nach oben
+Go¦Öffnen
+Choose¦Auswählen
+NewFolder¦Neuer Ordner…
+NewFolderTitle¦Neuer Ordner
+NewFolderIn¦Der Ordner wird in {0} angelegt
+NewFolderDefault¦Backup
+Create¦Erstellen
+ErrFolderName¦Dieser Name ist für einen Ordner nicht möglich (nicht erlaubt: \ / : * ? " < > |, Leerzeichen oder Punkt am Ende).
+Op.Backup¦Sicherung
+Op.Verify¦Prüfung der Kopien
+Op.RestoreTest¦Probewiederherstellung
+Phase.Starting¦Startet…
+Phase.Scanning¦Dateien in den Ordnern werden gesucht
+Phase.Copying¦Neue und geänderte Dateien werden kopiert (jede Kopie wird gelesen und verglichen)
+Phase.Cleaning¦Gelöschte Dateien werden verschoben, alte Versionen entfernt
+Phase.Reading¦Dateien für das Archiv werden gelesen
+Phase.Archiving¦7-Zip packt das Archiv
+Phase.Testing¦7-Zip prüft das neue Archiv
+Phase.Checking¦Das Archiv wird mit den Dateien verglichen
+Phase.Verifying¦Vorhandene Kopien werden geprüft
+Phase.RestoreTest¦Einige Dateien werden in einen temporären Ordner wiederhergestellt und verglichen
+ProgressFound¦{0} Dateien gefunden, {1}
+ProgressFiles¦Datei {0} von {1}
+ProgressBytes¦{0} von {1}
+ProgressElapsed¦läuft seit {0}
+ProgressNothing¦nichts zu kopieren
+RemoteDesktop¦Remotedesktop
+DesktopTitle¦Remotedesktop – {0}
+DesktopConnecting¦Verbindung zu {0} wird hergestellt…
+DesktopEnded¦Die Remotedesktop-Sitzung ist beendet.
+DesktopTooOld¦Auf {0} ist ein älteres MaxaBackup ohne Remotedesktop. Aktualisieren Sie es zuerst („Auf v… aktualisieren“ auf dem Startbildschirm).
+Disconnect¦Trennen
+Connecting¦Verbindung wird hergestellt…
+WaitingCount¦{0} warten
+TaskOff¦(aus)
+NoFolders¦noch keine Ordner
+NoTargetsShort¦noch kein Ziel
+Never¦nie
+Today¦heute {0}
+Tomorrow¦morgen {0}
+Yesterday¦gestern {0}
+Sched.Manual¦von Hand
+Sched.Interval¦alle {0} Min.
+Sched.Daily¦täglich {0}
+Sched.Weekly¦{0} {1}
+Sched.OnDriveConnected¦beim Anschließen des Datenträgers
+Method.Mirror¦Kopie
+Method.FullArchive¦7z vollständig
+Method.IncrementalArchive¦7z inkrementell
+Method.DifferentialArchive¦7z differenziell
+ColWhat¦Was
+ColWhere¦Wohin
+ColWhen¦Wann
+ColLast¦Letzte Sicherung
+ColNext¦Nächste
+ColNow¦Jetzt
+Run¦Starten
+NoTasksHere¦Auf diesem Computer gibt es noch keine Aufgaben. Klicken Sie auf „Neue Aufgabe“.
+TasksHint¦Klick auf eine Aufgabe: Datenträger und Fehler. „Bearbeiten“ öffnet sie.
+GeneralSettings¦Allgemeine Einstellungen…
+GeneralTitle¦Allgemeine Einstellungen von {0}
+GeneralIntro¦Sie gelten für alle Aufgaben dieses Computers. Eine Aufgabe kann eigene Prüfungen haben (Registerkarte „Prüfungen“ der Aufgabe).
+SaveTask¦Speichern
+RunTaskNow¦Aufgabe jetzt starten
+DeleteTaskBtn¦Aufgabe löschen
+RunTargetNow¦Dieses Ziel jetzt starten
+TabTargetsSchedule¦Ziele und Zeitplan
+TabChecks¦Prüfungen
+ChecksIntro¦Wie oft der Dienst die Kopien dieser Aufgabe prüft: Er liest die alten Kopien und vergleicht sie, und er stellt einige Dateien in einen temporären Ordner wieder her.
+ChecksZero¦0 = nie.
+UseComputerDefault¦Wie in den allgemeinen Einstellungen ({0} Tage)
+ConfirmSaveChanges¦Die Aufgabe hat nicht gespeicherte Änderungen. Speichern?
+ErrTaskName¦Geben Sie der Aufgabe einen Namen.
+ErrChecksDays¦Die Tage müssen eine ganze Zahl von 0 bis 3650 sein.
+TaskOn¦auf {0}
+QueuedTask¦Die Aufgabe ist eingereiht. Der Fortschritt steht auf dem Startbildschirm.
+NeedSaveTask¦Klicken Sie auf „Speichern“, um die Änderung zu behalten.
+Restoring¦Wird wiederhergestellt… das kann dauern.
+DestinationKind.LocalFolder¦Datenträger dieses Computers
+DestinationKind.ExternalDrive¦Externer Datenträger
+DestinationKind.NetworkShare¦Netzwerkordner (NAS)
+DestinationKind.GoogleDrive¦Google Drive
+BackupMethod.Mirror¦Kopie der Dateien (mit Versionen)
+BackupMethod.FullArchive¦7-Zip: jedes Mal vollständiges Archiv
+BackupMethod.IncrementalArchive¦7-Zip: inkrementell
+BackupMethod.DifferentialArchive¦7-Zip: differenziell
+ScheduleKind.Manual¦Nur von Hand
+ScheduleKind.Interval¦Alle N Minuten
+ScheduleKind.Daily¦Jeden Tag
+ScheduleKind.Weekly¦Bestimmte Wochentage
+ScheduleKind.OnDriveConnected¦Beim Anschließen des Datenträgers
+RunStatus.Success¦✔ Erfolgreich
+RunStatus.Warning¦⚠ Mit Warnung
+RunStatus.Error¦✖ Fehler
+RunStatus.Skipped¦– Übersprungen
+DiskLine¦{0}: {1}, frei {2} ({3:0} % belegt)
+DiskFits¦Die Ordner der Aufgabe sind etwa {0} groß: Der freie Platz reicht für etwa {1} vollständige Kopien.
+DiskUnknown¦Die Größe dieses Datenträgers ist jetzt nicht bekannt (nicht erreichbar).
+DiskType.Fixed¦Festplatte
+DiskType.Removable¦Wechseldatenträger
+DiskType.Network¦Netzwerk
+DiskType.CDRom¦CD/DVD
+DiskType.Ram¦RAM-Disk
+FolderOnThisDisk¦Dieser Ordner ist auf {0}
+WizardTitle¦Neue Aufgabe auf {0}
+WizStepName¦1. Name
+WizStepFolders¦2. Ordner
+WizStepTargets¦3. Wohin
+WizStepChecks¦4. Prüfungen
+WizStepSummary¦5. Übersicht
+WizNameTitle¦Was soll diese Aufgabe sichern?
+WizNameHint¦Ein kurzer Name, z. B. „Buchhaltung“. Die Kopien liegen in einem Ordner mit demselben Namen.
+WizFoldersTitle¦Welche Ordner werden gesichert?
+WizFoldersHint¦Fügen Sie einen oder mehrere Ordner von {0} hinzu. Alles darin wird gesichert, außer temporären und überflüssigen Dateien.
+RemoveFolder¦Entfernen
+Measuring¦Ordner werden gemessen…
+Measured¦{0} Dateien, {1}
+MeasuredIncomplete¦mindestens {0} Dateien, {1} – es gibt mehr, das Zählen dauerte zu lange
+MeasureOld¦Die Größe wird angezeigt, wenn {0} MaxaBackup 0.4 oder neuer hat.
+WizTargetsTitle¦Wohin, wie und wann werden die Kopien gemacht?
+WizTargetsHint¦Fügen Sie mindestens ein Ziel hinzu: Ort, Methode und Zeitplan. Weitere Ziele können Sie später im Fenster der Aufgabe hinzufügen.
+WizChecksTitle¦Prüfungen der Kopien
+WizChecksHint¦Jede neue Kopie wird immer gleich nach der Sicherung geprüft. Hier: wie oft ältere Kopien erneut gelesen und wie oft einige Dateien zur Probe wiederhergestellt werden.
+WizSummaryTitle¦Prüfen und speichern
+SumName¦Aufgabe
+SumFolders¦Ordner
+SumTargets¦Ziele
+SumChecks¦Prüfungen
+SumChecksValue¦ältere Kopien alle {0} Tage, Probewiederherstellung alle {1} Tage
+SaveAndRun¦Speichern und jetzt starten
+ErrNoSources¦Fügen Sie mindestens einen Ordner hinzu.
+ErrNoTargets¦Fügen Sie mindestens ein Ziel hinzu.
+EditTargetShort¦Ändern…
+RemoveTargetShort¦Entfernen
+Statistics¦Statistik
+StatsTitle¦Statistik – {0}
+StOld¦Dieser Lauf stammt von einem älteren MaxaBackup (vor 0.4): Nur die Grundzahlen sind bekannt.
+StWhen¦Wann
+StDuration¦Dauer
+StTrigger¦Gestartet
+StResult¦Ergebnis
+StSource¦Ordner der Aufgabe
+StSourceValue¦{0} Dateien, {1}
+StFiles¦Dateien in diesem Lauf
+StFilesValue¦{0} kopiert · {1} unverändert · {2} entfernt · {3} übersprungen
+StArchive¦Archivdatei
+StCompressionValue¦{0} → {1} ({2:0} % des Originals)
+StSpeed¦Geschwindigkeit
+StSpeedValue¦{0} pro Sekunde · {1} Dateien pro Sekunde
+StPhases¦Schritte
+StCpu¦Prozessor
+StCpuValue¦MaxaBackup + 7-Zip: im Mittel {0:0.#} %, höchstens {1:0.#} % des Computers ({2} Kerne, {3:0.#} s Prozessorzeit)\nGanzer Computer: im Mittel {4:0.#} %, höchstens {5:0.#} %
+StMemory¦Arbeitsspeicher
+StMemoryValue¦MaxaBackup + 7-Zip: bis zu {0}\nGanzer Computer: bis zu {1} % von {2} belegt
+StIo¦Gelesen / geschrieben
+StDest¦Datenträger des Ziels
+StDestValue¦frei vorher {0}, nachher {1} (von {2})
+StDestFits¦reicht für etwa {0} weitere Archive dieser Größe
+StLargestFiles¦Größte Dateien
+StLargestFolders¦Größte Ordner
+StHistory¦Frühere Läufe dieses Ziels
+StHistoryHint¦Ein plötzlicher Sprung bei Zeit oder Größe kann ein Problem bedeuten – oder einen Virus, der Dateien verschlüsselt.
+StColWhen¦Wann
+StColTime¦Dauer
+StColSize¦Größe
+StColFiles¦Dateien
+StSchedule¦nach Zeitplan
+StDiskConnected¦beim Anschließen des Datenträgers
+StByHand¦von Hand
+StByHandFrom¦von Hand von {0}
+StPeriodic¦regelmäßige Prüfung
+StNoRun¦Wählen Sie zuerst einen Lauf in der Liste.
+PhaseShort.Starting¦Start
+PhaseShort.Scanning¦Dateien suchen
+PhaseShort.Copying¦Kopieren
+PhaseShort.Cleaning¦Aufräumen
+PhaseShort.Reading¦Dateien lesen
+PhaseShort.Archiving¦Packen (7-Zip)
+PhaseShort.Testing¦Test (7-Zip)
+PhaseShort.Checking¦Vergleichen
+PhaseShort.Verifying¦Kopien prüfen
+PhaseShort.RestoreTest¦Probewiederherstellung
+Edit¦Bearbeiten
+Pause¦Pause
+Resume¦Fortsetzen
+Paused¦pausiert
+PausedSince¦Pausiert seit {0}. Die anderen Aufgaben dieses Computers warten, bis Sie auf „Fortsetzen“ klicken.
+PauseDone¦{0}: pausiert
+ResumeDone¦{0}: läuft weiter
+NeedsUpdate¦Auf {0} ist ein älteres MaxaBackup, das dies nicht kann. Aktualisieren Sie es zuerst.
+LeftWhole¦noch etwa {0} (bis {1})
+LeftStep¦dieser Schritt: noch etwa {0}; die Gesamtzeit ist nach dem ersten vollständigen Lauf bekannt
+LeftSoon¦gleich fertig…
+LeftUnknown¦Restzeit: wird berechnet…
+LeftShort¦noch {0}
+GaugeCpu¦Prozessor
+GaugeMemory¦Arbeitsspeicher
+MemoryOf¦{0} von {1}
+LoadOld¦nach einem Update dort
+SelectTaskHint¦Klicken Sie oben auf eine Aufgabe, um zu sehen, wie voll der Datenträger mit ihren Kopien ist.
+DiskFreeOf¦frei {0} von {1}
+DiskAsOf¦Stand {0}
+DiskUnknownShort¦jetzt nicht erreichbar
+DiskMeasuring¦wird gemessen…
+ProblemsTitle¦Probleme bei den letzten Läufen
+ProblemsNone¦Keine Fehler bei den letzten Läufen.
+ProblemSkipped¦Übersprungene Dateien: {0}
+ProblemMore¦… und {0} weitere (Registerkarte „Verlauf“ der Aufgabe)
+NoHistoryYet¦Diese Aufgabe hat noch keine Sicherung gemacht.
+# help, and the window since 0.6.0
+Help¦Hilfe
+Donate¦Unterstützen
+DonateText¦MaxaBackup ist kostenlos. Wenn es Ihnen nützt, können Sie es auf seiner Seite unterstützen.
+About¦Über das Programm
+AboutText¦MaxaBackup {0} · Maxa Soft. Enthält 7-Zip (Igor Pavlov, GNU LGPL).
+Website¦Webseite
+CheckUpdates¦Nach Updates suchen
+UpdateChecking¦Wird geprüft…
+UpToDate¦Sie haben die neueste Version ({0}).
+UpdateInstalling¦Eine neue Version wird installiert. Dieses Fenster wird geschlossen; öffnen Sie MaxaBackup in etwa einer Minute wieder.
+UpdateWaits¦Eine neue Version ist bereit. Sie wird installiert, wenn keine Sicherung oder Wiederherstellung läuft.
+UpdateFailed¦Die Prüfung ist fehlgeschlagen. Versuchen Sie es später erneut.
+H1_T¦Was MaxaBackup macht
+H1_B¦MaxaBackup bewahrt Kopien Ihrer Ordner auf einem anderen Datenträger, einem USB-Datenträger, in einem Netzwerkordner (NAS) oder im Google-Drive-Ordner auf. Es arbeitet nach Zeitplan, auch wenn niemand angemeldet ist, denn die Arbeit macht ein Windows-Dienst. Das Fenster zeigt nur an und stellt ein; Sie können es schließen.\nJede neue Kopie wird zurückgelesen und mit dem Original verglichen.
+H2_T¦Ihre erste Aufgabe
+H2_B¦Klicken Sie auf „Neue Aufgabe“ und folgen Sie den fünf Schritten: Name, Ordner, Ziel der Kopien, Prüfungen und Übersicht. „Speichern und jetzt starten“ macht sofort die erste Kopie.\nUm eine Aufgabe später zu ändern, klicken Sie auf „Bearbeiten“ oder doppelt auf die Aufgabe. Beim Löschen einer Aufgabe bleiben ihre Kopien erhalten.
+H3_T¦Wohin die Kopien kommen
+H3_B¦Eine Aufgabe kann mehrere Ziele haben, zum Beispiel einen zweiten Datenträger und ein NAS.\nDatenträger dieses Computers: schützt vor Fehlern, aber nicht, wenn derselbe Datenträger ausfällt.\nExterner Datenträger: wird an der Seriennummer erkannt, der Buchstabe darf sich ändern.\nNetzwerkordner (NAS): mit eigenem Benutzer und ohne Laufwerksbuchstaben, damit ein Virus, der Laufwerke sucht, ihn nicht sieht. Für das NAS zu lange Namen werden dort gekürzt; beim Wiederherstellen kommen die vollen Namen zurück.\nGoogle Drive: der Ordner des Programms Google Drive auf diesem Computer.\nUSB-Stick: nur als zusätzliche Kopie, nie als einzige; er kann ohne Vorwarnung ausfallen.\nTrennen Sie einen externen Datenträger nach dem Kopieren und bewahren Sie ihn an einem anderen Ort auf: So erreichen ihn weder ein Virus noch ein Brand.
+H4_T¦Wie kopiert wird
+H4_B¦Kopie der Dateien: die Dateien, wie sie sind, im Explorer zu öffnen. Geänderte und gelöschte Dateien bleiben als ältere Versionen erhalten.\n7-Zip vollständig: jedes Mal ein ganz neues Archiv.\n7-Zip inkrementell: ein vollständiges Archiv, danach nur das seit der letzten Sicherung Geänderte. Am kleinsten.\n7-Zip differenziell: ein vollständiges Archiv, danach alles seither Geänderte. Zum Wiederherstellen genügen zwei Dateien.\nEine höhere Komprimierung braucht mehr Zeit und Arbeitsspeicher. Für Fotos, Videos und PDF genügt 1. Ein Archiv kann ein Kennwort haben; ohne es kann niemand, auch wir nicht, das Archiv öffnen.\nDateien, die in einem anderen Programm geöffnet sind, werden aus einer Momentaufnahme gelesen, die Windows für die Dauer der Sicherung erstellt. Das geht bei internen und externen Datenträgern mit NTFS oder ReFS; sonst werden die Dateien direkt gelesen. Das Häkchen ist in den Einstellungen des Ziels.
+H5_T¦Zeitplan und Ausnahmen
+H5_B¦Jedes Ziel hat seinen eigenen Zeitplan: von Hand, alle N Minuten, täglich, an bestimmten Tagen oder beim Anschließen des externen Datenträgers. Ein Lauf, der ausfiel, weil der Computer aus war, startet nach dem Einschalten.\nDie Aufgaben laufen nacheinander. Temporäre Dateien werden übersprungen; auf der Registerkarte „Ordner“ können Sie eigene Regeln und eine Größengrenze angeben.
+H6_T¦Der Startbildschirm
+H6_B¦Jeder Computer wird mit seinen Aufgaben gezeigt. „Starten“ startet eine Aufgabe sofort. „Pause“ hält sie an, „Fortsetzen“ macht an derselben Stelle weiter; inzwischen warten die anderen Aufgaben dieses Computers. Während eine Aufgabe läuft, sehen Sie Schritt, Prozent und Restzeit.\nDie Anzeigen unten zeigen Prozessor und Arbeitsspeicher. Klicken Sie auf eine Aufgabe, um zu sehen, wie voll der Datenträger mit ihren Kopien ist und was bei den letzten Läufen schiefging; der Text lässt sich kopieren.\nDarunter stehen die Datenträger des Computers. Ein neuer erscheint von selbst. Ein interner Datenträger oder Netzwerkort, der fehlt, bleibt rot, bis er wieder da ist oder Sie ihn mit ✕ aus der Liste löschen. Externe Datenträger und USB-Sticks sind nur zu sehen, solange sie angeschlossen sind.
+H7_T¦Prüfungen
+H7_B¦Eine Kopie, die sich nicht lesen lässt, ist schlimmer als keine, denn Sie verlassen sich darauf. Darum liest MaxaBackup neben der Prüfung jeder neuen Kopie auch die alten Kopien von Zeit zu Zeit erneut und stellt einige Dateien zur Probe wieder her. Wie oft, stellen Sie für alle Aufgaben unter „Allgemeine Einstellungen…“ oder für eine Aufgabe auf der Registerkarte „Prüfungen“ ein.
+H8_T¦Dateien wiederherstellen
+H8_B¦Öffnen Sie die Aufgabe, Registerkarte „Wiederherstellen“, wählen Sie Ziel und Zeitpunkt und klicken Sie auf „In Ordner wiederherstellen…“. Die Dateien kommen in den gewählten Ordner, nie über die Originale. Für nur einen Teil geben Sie den Anfang seines Pfads ein.\nOhne MaxaBackup: Eine Kopie der Dateien öffnen Sie im Explorer (Ordner „current“), ein Archiv mit 7-Zip.
+H9_T¦Verlauf und Statistik
+H9_B¦Die Registerkarte „Verlauf“ einer Aufgabe zeigt jeden Lauf mit seinen Meldungen. „Statistik“ zeigt die Dauer jedes Schritts, Größe und Geschwindigkeit, Prozessor und Arbeitsspeicher, den freien Platz vorher und nachher, die größten Dateien und Ordner und frühere Läufe. Ein plötzlicher Sprung bei Größe oder Zeit kann ein Problem bedeuten, sogar einen Virus, der Dateien verschlüsselt.
+H10_T¦Andere Computer verwalten
+H10_B¦Aus einem Fenster können Sie MaxaBackup auf anderen Computern verwalten, zum Beispiel auf einem Server.\n1. Auf dem anderen Computer: „Fernverwaltung…“ und „Kopplungscode anzeigen“.\n2. Hier: „Computer hinzufügen…“, seine Adresse und der Code.\nDanach erscheinen seine Aufgaben hier, und „Remotedesktop“ zeigt seinen Bildschirm; dort nennt eine rote Leiste, wer verbunden ist. Es funktioniert nur im lokalen Netzwerk oder über VPN und nur zwischen gekoppelten Computern.
+H11_T¦Updates
+H11_B¦MaxaBackup aktualisiert sich still von selbst. Einmal am Tag fragt der Dienst maxasoft.app nach einer neueren Version; gesendet werden nur Name und Version des Programms. Installiert wird nur eine Datei mit der Signatur von Maxa Soft und nie, während eine Sicherung oder Wiederherstellung läuft oder Sie im Fenster arbeiten. Startet die neue Version nicht, kommt die vorherige zurück. Einstellungen und Kopien bleiben.\nMit „Nach Updates suchen“ unten können Sie sofort prüfen.
+H13_T¦Wenn etwas nicht stimmt
+H13_B¦„Dienst: läuft nicht“: Öffnen Sie das Windows-Programm „Dienste“ und starten Sie MaxaBackup oder starten Sie den Computer neu.\n„Übersprungene Dateien“: Ein anderes Programm hielt sie fest oder es fehlte die Berechtigung; sie werden beim nächsten Lauf kopiert, wenn sie lesbar sind.\n„Die Datei wurde beim Archivieren geändert“: Jemand arbeitete daran; sie wird nächstes Mal erneut genommen. Am besten ist eine Zeit, in der niemand arbeitet.\n„Der Datenträger ist voll“: Bewahren Sie im Ziel weniger Versionen oder Archive auf.\nKeine Verbindung zu einem anderen Computer: Prüfen Sie, ob er eingeschaltet ist, ob die Fernverwaltung dort aktiv ist und ob Sie im selben Netzwerk oder VPN sind.\nStellen Sie ab und zu selbst eine Datei wieder her: Nur so wissen Sie, dass Ihre Sicherung funktioniert.
+H12_T¦Datenträger, RAID und E-Mail
+H12_B¦Einmal am Tag sieht MaxaBackup nach den Datenträgern des Computers und nach einem RAID von Windows. Das Licht auf der Schaltfläche „Datenträger“ ist grün, wenn nichts gefunden wurde, gelb bei einer Warnung und rot bei einem Problem; ein Klick zeigt, was es ist und was zu tun ist.\nEs merkt sich, wie es war: Auch ein fehlender Datenträger oder ein Spiegel, den es nicht mehr gibt, wird gemeldet.\nWas Windows nicht zeigt, etwa die Datenträger in einem NAS oder ein RAID eines Controllers, steht als nicht sichtbar da; das heißt nicht, dass es in Ordnung ist.\nUnter „Allgemeine Einstellungen…“ können Sie „E-Mail-Meldungen…“ einschalten: eine Mail, wenn eine Sicherung fehlschlägt oder ein Datenträger ein Problem hat. Ein ausgeschalteter Computer kann keine Mail senden, sehen Sie also ab und zu ins Fenster.\nDie E-Mail sagt in einfachen Worten, was schiefgegangen ist und was zu prüfen ist. Dort können Sie auch eine E-Mail wählen, wenn eine geplante Aufgabe zu lange keine erfolgreiche Sicherung hatte, und einen Tagesbericht zu einer von Ihnen festgelegten Uhrzeit.
+Disks¦Datenträger
+DisksTitle¦Datenträger von {0}
+DisksGood¦Es wurde nichts gefunden.
+DisksNotYet¦Die Datenträger wurden noch nicht geprüft.
+DisksChecked¦Geprüft {0}
+DisksCheckNow¦Jetzt prüfen
+DisksKnown¦Das weiß ich
+DisksKnownMark¦(Ihnen bekannt)
+DisksRaid¦RAID von Windows
+DisksNoRaid¦Windows hat hier kein RAID.
+DisksNotVisible¦Was von hier nicht sichtbar ist
+DiskOk¦in Ordnung
+DiskAttention¦braucht Aufmerksamkeit
+DiskNoData¦Zustand nicht lesbar
+DiskCounters¦ersetzte Stellen {0}, unlesbar {1}, Verbindungsfehler {2}
+ArrayState.Good¦in Ordnung
+ArrayState.Rebuilding¦wird kopiert
+ArrayState.Degraded¦ohne Reserve
+ArrayState.Failed¦ausgefallen
+ArrayState.Unknown¦unbekannt
+MailButton¦E-Mail-Meldungen…
+MailTitle¦E-Mail-Meldungen von {0}
+MailIntro¦Sie erhalten eine Mail, wenn eine Sicherung fehlschlägt oder ein Datenträger ein Problem hat. Sie geht über Ihr eigenes Mailkonto direkt von jenem Computer. Gmail und viele andere verlangen ein im Konto erstelltes „App-Passwort“, nicht Ihr übliches.
+MailEnabled¦E-Mail-Meldungen senden
+MailServer¦Postausgangsserver (z. B. smtp.gmail.com)
+MailPort¦Port (meist 587)
+MailTls¦Verschlüsselte Verbindung (TLS)
+MailUser¦Benutzername
+MailPassword¦Kennwort
+MailFrom¦Von (leer = Benutzername)
+MailTo¦An
+MailWhen¦Wann
+NotifyLevel.ErrorsOnly¦Fehler und Datenträgerprobleme
+NotifyLevel.ErrorsAndWarnings¦Auch bei Sicherungen mit Warnungen
+NotifyLevel.Always¦Nach jeder Sicherung
+MailTest¦Testmail senden
+MailTestOk¦Gesendet. Sehen Sie im Postfach nach, auch im Spam.
+MailTesting¦Wird gesendet…
+MailLastError¦Die letzte Mail konnte nicht gesendet werden: {0}
+MailNoServer¦Geben Sie den Postausgangsserver ein.
+MailBadPort¦Der Port ist eine Zahl von 1 bis 65535.
+MailNoTo¦Geben Sie unter „An“ eine gültige Adresse ein.
+MailNoFrom¦Geben Sie unter „Von“ eine gültige Adresse ein.
+MailPasswordAgain¦Der Server ist ein anderer: Geben Sie das Kennwort erneut ein.
+MailDaily¦Jeden Tag ein kurzer Bericht, auch wenn alles in Ordnung ist
+MailDailyTime¦Um (hh:mm)
+MailLate¦Warnen, wenn eine geplante Aufgabe so viele Stunden keine erfolgreiche Sicherung hatte (0 = nie)
+MailBadHours¦Die Stunden sind eine Zahl von 0 bis 8760.
+DiskGone¦fehlt
+DiskNobody¦niemand ist angemeldet
+DiskReachable¦erreichbar
+DiskSeen¦Zuletzt gesehen: {0}
+DiskForget¦Aus der Liste löschen
+DiskForgetAsk¦{0} aus der Liste löschen? Auf dem Datenträger ändert sich nichts. Wird er wieder angeschlossen, erscheint er erneut.
+Storage.Unknown¦Datenträger
+Storage.Internal¦interner Datenträger
+Storage.External¦externer Datenträger
+Storage.Flash¦USB-Stick
+Storage.Network¦Netzwerkort
+Storage.Other¦Cloud- oder virtueller Datenträger
+FlashTitle¦USB-Stick
+FlashWarning¦Ein USB-Stick ist kein sicherer Ort für eine Sicherung. Er kann ohne Vorwarnung ausfallen und geht leicht verloren. Nutzen Sie ihn nur als zusätzliche Kopie und bewahren Sie die Hauptkopie auf einem anderen Datenträger oder im Netzwerk auf.
+FlashOther¦Anderen Ort wählen
+FlashGo¦Mit dem USB-Stick fortfahren
+OnlyFlash¦⚠ nur auf einem USB-Stick
+ExternalAdvice¦Trennen Sie den Datenträger nach dem Kopieren und bewahren Sie ihn an einem anderen Ort auf.
+# service: findings, mails, messages
+disk.failing¦Datenträger {0} meldet, dass er bald ausfällt.
+disk.failing.do¦Sichern Sie jetzt auf einen anderen Datenträger und ersetzen Sie diesen.
+disk.bad¦Datenträger {0} hat {1} Stellen, die er nicht lesen kann.
+disk.bad.do¦Einige Dateien können schon beschädigt sein. Prüfen Sie Ihre Kopien und planen Sie den Austausch.
+disk.warning¦Windows warnt vor Datenträger {0}.
+disk.warning.do¦Stellen Sie sicher, dass seine Dateien auf einem anderen Datenträger gesichert sind, und beobachten Sie ihn.
+disk.realloc¦Datenträger {0} hat {1} verschlissene Stellen durch Reserven ersetzt.
+disk.realloc.do¦Er funktioniert noch. Wenn die Zahl steigt, ersetzen Sie ihn.
+disk.cable¦Die Verbindung von Datenträger {0} hatte {1} neue Fehler.
+disk.cable.do¦Meist ist es das Kabel: Computer ausschalten und es fest einstecken oder ersetzen.
+disk.missing¦Datenträger {0} ist nicht mehr da.
+disk.missing.do¦Wenn Sie ihn selbst entfernt haben, klicken Sie auf „Das weiß ich“. Sonst prüfen Sie die Kabel: Er kann defekt sein.
+raid.degraded¦RAID {0} läuft ohne Reserve: Ein Datenträger ist ausgefallen.
+raid.degraded.do¦Ihre Dateien sind noch da, aber beim nächsten Ausfall verloren. Sichern Sie jetzt und ersetzen Sie den defekten Datenträger.
+raid.failed¦RAID {0} ist ausgefallen.
+raid.failed.do¦Schreiben Sie nicht darauf. Stellen Sie die Dateien aus einer Kopie wieder her oder fragen Sie Fachleute.
+raid.rebuilding¦RAID {0} kopiert sich gerade auf einen Datenträger.
+raid.rebuilding.do¦Bis zum Ende gibt es keine Reserve. Schalten Sie den Computer nicht aus; es kann viele Stunden dauern.
+raid.gone¦RAID {0} gibt es nicht mehr.
+raid.gone.do¦Die Dateien liegen nur noch auf einem Datenträger. Wenn Sie das RAID selbst aufgelöst haben, klicken Sie auf „Das weiß ich“; sonst richten Sie es neu ein.
+raid.split¦{0} sind die zwei Hälften eines getrennten Spiegels.
+raid.split.do¦Nur eine hat die neuesten Dateien, gespiegelt wird nichts mehr. Richten Sie den Spiegel neu ein (die alte Hälfte wird gelöscht) oder klicken Sie auf „Das weiß ich“.
+disk.unused¦Es gibt ein Volume mit {0} ohne Buchstaben, das niemand nutzt.
+disk.unused.do¦Es könnte Ihre Kopien aufnehmen. Sehen Sie zuerst nach, ob alte Dateien darauf sind.
+copy.samedisk¦Die einzigen Kopien von {0} (Aufgabe „{1}“) liegen auf demselben Datenträger.
+copy.samedisk.do¦Fällt er aus, ist beides weg. Fügen Sie ein Ziel auf einem anderen Datenträger oder NAS hinzu.
+note.disks¦Die Datenträger dieses Computers konnten nicht gelesen werden.
+note.arrays¦Ob Windows hier ein RAID hat, konnte nicht gelesen werden.
+note.smart¦Der Zustand von Datenträger {0} lässt sich nicht lesen.
+note.controller¦Es gibt einen RAID-Controller. Dessen RAID sieht man nur im Programm des Herstellers.
+note.nas¦Die Datenträger im NAS ({0}) sind von hier nicht sichtbar. Sehen Sie auf seiner Seite nach und schalten Sie dort Mail-Meldungen ein.
+mail.disk¦{0}: Datenträger prüfen
+mail.disk.intro¦MaxaBackup hat auf dem Computer {0} Folgendes gefunden:
+mail.failed¦{0}: Sicherung „{1}“ fehlgeschlagen
+mail.warned¦{0}: Sicherung „{1}“ mit Warnungen beendet
+mail.ok¦{0}: Sicherung „{1}“ erfolgreich
+mail.run¦Ziel: {0}\nBeginn: {1}\nKopierte Dateien: {2}, übersprungen: {3}
+mail.more¦… und {0} weitere. Alles steht im Verlauf der Aufgabe.
+mail.quiet¦Wenn das anhält, erhalten Sie dazu eine Mail pro Tag.
+mail.test¦{0}: Testmail
+mail.test.body¦Die Mail-Meldungen von MaxaBackup auf {0} funktionieren.
+Msg.Cancelled¦Vor dem Ende abgebrochen (Dienst angehalten, Update oder Neustart).
+Msg.Denied¦{f}: Zugriff verweigert
+Msg.NoFolder¦{f}: Der Ordner für die Kopie konnte nicht erstellt werden
+Msg.NotFound¦{f}: Datei nicht gefunden
+Msg.InUse¦{f}: in einem anderen Programm geöffnet
+Msg.BadName¦{f}: Der Name wird dort nicht angenommen (meist zu lang)
+Msg.Full¦{f}: Der Datenträger ist voll
+Msg.Changed¦{f}: während des Kopierens geändert; wird nächstes Mal erneut genommen
+Msg.NoMatch¦{f}: stimmt nicht mit dem Eintrag in {a} überein
+Msg.Differs¦{f}: im Archiv anders als das Original
+Msg.Missing¦{f}: fehlt in der Kopie
+Msg.Damaged¦{f}: Die Kopie ist beschädigt
+Msg.NoDisk¦Der externe Datenträger ist nicht angeschlossen.
+Msg.NoServer¦Keine Verbindung zu {p}: {m}
+Msg.NoPlace¦Der Ort für die Kopien ist nicht erreichbar: {p}
+Msg.NoPlace.do¦Prüfen Sie, ob dieser Datenträger oder Netzwerkordner eingeschaltet und erreichbar ist und ob der Pfad in der Aufgabe stimmt.
+Msg.PlaceDenied¦Zugriff auf den Ort für die Kopien verweigert: {p}
+Msg.PlaceDenied.do¦Prüfen Sie Benutzername und Kennwort des Ziels und seine Rechte für diesen Ordner.
+Msg.PlaceFull¦Der Datenträger für die Kopien ist voll.
+Msg.PlaceFull.do¦Schaffen Sie dort Platz, behalten Sie weniger Versionen oder wählen Sie einen größeren Datenträger.
+Msg.NoDisk.do¦Schließen Sie den Datenträger an und starten Sie die Sicherung erneut.
+Msg.NoServer.do¦Prüfen Sie, ob das Netzwerkgerät eingeschaltet und im Netz ist, sowie Benutzername und Kennwort des Ziels.
+Msg.NoGoogle¦Der Google-Drive-Ordner ist nicht da: {p}
+Msg.NoGoogle.do¦Prüfen Sie, ob Google Drive for Desktop läuft und angemeldet ist.
+Msg.NoSource¦Der zu sichernde Ordner fehlt: {p}
+Msg.NoSource.do¦Prüfen Sie, ob er verschoben oder umbenannt wurde oder sein Datenträger fehlt, und korrigieren Sie die Aufgabe.
+Msg.FolderUnread¦{f}: Der Ordner ist nicht lesbar
+Msg.NothingToArchive¦Es gibt nichts zu archivieren: Keine Datei in den Ordnern ist lesbar.
+Msg.NoSources¦Die Aufgabe hat keine Ordner zum Sichern.
+Msg.BadArchive¦Das neue Archiv hat die Prüfung nicht bestanden und wurde nicht behalten.
+Msg.BadArchive.do¦Starten Sie die Sicherung erneut. Passiert es wieder, prüfen Sie den Datenträger für die Kopien.
+Msg.Damaged.do¦Starten Sie die Sicherung erneut und prüfen Sie den Datenträger für die Kopien.
+mail.check¦Was zu prüfen ist:
+mail.late¦{0}: seit Langem keine erfolgreiche Sicherung
+mail.late.intro¦Diese Sicherungen auf dem Computer {0} hätten laufen sollen, sind es aber nicht:
+mail.late.last¦Letzte erfolgreiche: {0}.
+mail.late.never¦Noch nie erfolgreich.
+mail.late.do¦Öffnen Sie MaxaBackup, wählen Sie die Aufgabe und sehen Sie sich unten im Fenster die Probleme an.
+mail.day.good¦{0}: alles in Ordnung
+mail.day.bad¦{0}: Probleme – {1}
+mail.day.intro¦Tagesbericht des Computers {0}, {1}
+mail.day.none¦noch keine Sicherung
+mail.day.run.Success¦Letzte Sicherung: {0}, erfolgreich.
+mail.day.run.Warning¦Letzte Sicherung: {0}, mit Warnungen.
+mail.day.run.Error¦Letzte Sicherung: {0}, FEHLGESCHLAGEN.
+mail.day.run.Skipped¦Letzte Sicherung: {0}, nicht gemacht – der Datenträger war nicht angeschlossen.
+mail.day.check¦Die Prüfung der Kopien am {0} hat Fehler gefunden.
+mail.day.free¦Dort frei: {0} von {1}
+mail.day.disks.good¦✔ Datenträger des Computers: keine Probleme gefunden.
+mail.day.disks.unknown¦– Die Datenträger des Computers wurden noch nicht geprüft.
+mail.day.end¦Dieser Bericht kommt jeden Tag. Bleibt er einmal aus, prüfen Sie, ob {0} eingeschaltet ist und Internet hat.
+# the bar of the remote desktop
+Red.From¦Fernverbindung von
+Red.Stop¦Trennen

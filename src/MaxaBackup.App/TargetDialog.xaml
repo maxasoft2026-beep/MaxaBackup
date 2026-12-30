@@ -1,0 +1,182 @@
+<Window x:Class="MaxaBackup.App.TargetDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:MaxaBackup.App"
+        Title="MaxaBackup" Icon="maxabackup.ico" Width="640" Height="600" MinHeight="480" ResizeMode="CanResize"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False" FontSize="13" Background="White">
+    <Window.Resources>
+        <Style x:Key="Step" TargetType="Button">
+            <Setter Property="Padding" Value="14,6" />
+            <Setter Property="Margin" Value="0,0,6,0" />
+            <Setter Property="Background" Value="White" />
+            <Setter Property="Foreground" Value="#444" />
+            <Setter Property="BorderBrush" Value="#CCC" />
+        </Style>
+        <Style x:Key="Choice" TargetType="RadioButton">
+            <Setter Property="Margin" Value="0,0,0,10" />
+        </Style>
+        <Style x:Key="Hint" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="Gray" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+    </Window.Resources>
+    <DockPanel>
+        <!-- Steps -->
+        <Border DockPanel.Dock="Top" Background="{StaticResource Panel}" Padding="16,12" BorderBrush="#DDD" BorderThickness="0,0,0,1">
+            <StackPanel Orientation="Horizontal">
+                <Button x:Name="Step1Button" Style="{StaticResource Step}" Click="Step_Click" Tag="0" Content="{Binding [StepWhere], Source={x:Static local:Loc.I}}" />
+                <Button x:Name="Step2Button" Style="{StaticResource Step}" Click="Step_Click" Tag="1" Content="{Binding [StepHow], Source={x:Static local:Loc.I}}" />
+                <Button x:Name="Step3Button" Style="{StaticResource Step}" Click="Step_Click" Tag="2" Content="{Binding [StepWhen], Source={x:Static local:Loc.I}}" />
+            </StackPanel>
+        </Border>
+
+        <!-- Buttons -->
+        <Border DockPanel.Dock="Bottom" Padding="16,10" BorderBrush="#DDD" BorderThickness="0,1,0,0">
+            <DockPanel>
+                <TextBlock x:Name="ErrorText" Foreground="DarkRed" VerticalAlignment="Center" TextWrapping="Wrap" MaxWidth="300" />
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <Button x:Name="BackButton" Content="{Binding [Back], Source={x:Static local:Loc.I}}" Click="Back_Click" />
+                    <Button x:Name="NextButton" Style="{StaticResource Primary}" Content="{Binding [Next], Source={x:Static local:Loc.I}}" Click="Next_Click" />
+                    <Button x:Name="OkButton" Style="{StaticResource Primary}" Content="{Binding [OkTarget], Source={x:Static local:Loc.I}}" Click="Ok_Click" />
+                    <Button Content="{Binding [Cancel], Source={x:Static local:Loc.I}}" IsCancel="True" Margin="0" />
+                </StackPanel>
+            </DockPanel>
+        </Border>
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="20,14">
+            <Grid>
+                <!-- 1. Where -->
+                <StackPanel x:Name="PageWhere">
+                    <TextBlock Style="{StaticResource Header}" Text="{Binding [WhereTitle], Source={x:Static local:Loc.I}}" />
+                    <RadioButton x:Name="KindLocal" Style="{StaticResource Choice}" GroupName="Kind" Checked="Kind_Checked">
+                        <StackPanel>
+                            <TextBlock FontWeight="SemiBold" Text="{Binding [DestinationKind.LocalFolder], Source={x:Static local:Loc.I}}" />
+                            <TextBlock Style="{StaticResource Hint}" Text="{Binding [KindLocalHint], Source={x:Static local:Loc.I}}" />
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="KindExternal" Style="{StaticResource Choice}" GroupName="Kind" Checked="Kind_Checked">
+                        <StackPanel>
+                            <TextBlock FontWeight="SemiBold" Text="{Binding [DestinationKind.ExternalDrive], Source={x:Static local:Loc.I}}" />
+                            <TextBlock Style="{StaticResource Hint}" Text="{Binding [KindExternalHint], Source={x:Static local:Loc.I}}" />
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="KindNas" Style="{StaticResource Choice}" GroupName="Kind" Checked="Kind_Checked">
+                        <StackPanel>
+                            <TextBlock FontWeight="SemiBold" Text="{Binding [DestinationKind.NetworkShare], Source={x:Static local:Loc.I}}" />
+                            <TextBlock Style="{StaticResource Hint}" Text="{Binding [KindNasHint], Source={x:Static local:Loc.I}}" />
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="KindGoogle" Style="{StaticResource Choice}" GroupName="Kind" Checked="Kind_Checked">
+                        <StackPanel>
+                            <TextBlock FontWeight="SemiBold" Text="{Binding [DestinationKind.GoogleDrive], Source={x:Static local:Loc.I}}" />
+                            <TextBlock Style="{StaticResource Hint}" Text="{Binding [KindGoogleHint], Source={x:Static local:Loc.I}}" />
+                        </StackPanel>
+                    </RadioButton>
+
+                    <TextBlock Style="{StaticResource Label}" Margin="0,8,0,0" Text="{Binding [Folder], Source={x:Static local:Loc.I}}" />
+                    <DockPanel>
+                        <Button x:Name="BrowseButton" DockPanel.Dock="Right" Content="{Binding [Browse], Source={x:Static local:Loc.I}}" Click="Browse_Click" Margin="8,2,0,8" />
+                        <TextBox x:Name="PathBox" TextChanged="PathBox_TextChanged" />
+                    </DockPanel>
+                    <!-- Size and free space of the disk of the chosen folder (0.4.0) -->
+                    <StackPanel x:Name="DiskPanel" Margin="0,-2,0,10" Visibility="Collapsed">
+                        <TextBlock x:Name="DiskText" Style="{StaticResource Hint}" Foreground="#333" />
+                        <ProgressBar x:Name="DiskBar" Height="8" Maximum="1" Margin="0,3,0,3" />
+                        <TextBlock x:Name="DiskFitText" Style="{StaticResource Hint}" />
+                        <TextBlock x:Name="ExternalAdvice" Visibility="Collapsed" Style="{StaticResource Hint}" Text="{Binding [ExternalAdvice], Source={x:Static local:Loc.I}}" />
+                    </StackPanel>
+
+                    <StackPanel x:Name="NasPanel">
+                        <TextBlock Style="{StaticResource Label}" Text="{Binding [NasUser], Source={x:Static local:Loc.I}}" />
+                        <TextBox x:Name="NasUserBox" />
+                        <TextBlock Style="{StaticResource Label}" Text="{Binding [NasPassword], Source={x:Static local:Loc.I}}" />
+                        <PasswordBox x:Name="NasPasswordBox" />
+                        <TextBlock x:Name="NasPasswordHint" Style="{StaticResource Hint}" Margin="0,-6,0,8" Text="{Binding [PasswordSaved], Source={x:Static local:Loc.I}}" />
+                    </StackPanel>
+                    <StackPanel x:Name="ExternalPanel">
+                        <TextBlock Style="{StaticResource Label}" Text="{Binding [Serial], Source={x:Static local:Loc.I}}" />
+                        <DockPanel>
+                            <Button DockPanel.Dock="Right" Content="{Binding [DetectSerial], Source={x:Static local:Loc.I}}" Click="DetectSerial_Click" Margin="8,2,0,8" />
+                            <TextBox x:Name="SerialBox" />
+                        </DockPanel>
+                    </StackPanel>
+                </StackPanel>
+
+                <!-- 2. How -->
+                <StackPanel x:Name="PageHow">
+                    <TextBlock Style="{StaticResource Header}" Text="{Binding [HowTitle], Source={x:Static local:Loc.I}}" />
+                    <RadioButton x:Name="MethodMirror" Style="{StaticResource Choice}" GroupName="Method" Checked="Method_Checked">
+                        <StackPanel>
+                            <TextBlock FontWeight="SemiBold" Text="{Binding [BackupMethod.Mirror], Source={x:Static local:Loc.I}}" />
+                            <TextBlock Style="{StaticResource Hint}" Text="{Binding [MirrorHint], Source={x:Static local:Loc.I}}" />
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="MethodFull" Style="{StaticResource Choice}" GroupName="Method" Checked="Method_Checked">
+                        <StackPanel>
+                            <TextBlock FontWeight="SemiBold" Text="{Binding [BackupMethod.FullArchive], Source={x:Static local:Loc.I}}" />
+                            <TextBlock Style="{StaticResource Hint}" Text="{Binding [FullHint], Source={x:Static local:Loc.I}}" />
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="MethodIncr" Style="{StaticResource Choice}" GroupName="Method" Checked="Method_Checked">
+                        <StackPanel>
+                            <TextBlock FontWeight="SemiBold" Text="{Binding [BackupMethod.IncrementalArchive], Source={x:Static local:Loc.I}}" />
+                            <TextBlock Style="{StaticResource Hint}" Text="{Binding [IncrHint], Source={x:Static local:Loc.I}}" />
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="MethodDiff" Style="{StaticResource Choice}" GroupName="Method" Checked="Method_Checked">
+                        <StackPanel>
+                            <TextBlock FontWeight="SemiBold" Text="{Binding [BackupMethod.DifferentialArchive], Source={x:Static local:Loc.I}}" />
+                            <TextBlock Style="{StaticResource Hint}" Text="{Binding [DiffHint], Source={x:Static local:Loc.I}}" />
+                        </StackPanel>
+                    </RadioButton>
+
+                    <TextBlock x:Name="VersionsLabel" Style="{StaticResource Label}" Margin="0,8,0,0" />
+                    <TextBox x:Name="VersionsBox" Width="80" HorizontalAlignment="Left" />
+                    <StackPanel x:Name="MirrorPanel">
+                        <TextBlock Style="{StaticResource Label}" Text="{Binding [DeletedDays], Source={x:Static local:Loc.I}}" />
+                        <TextBox x:Name="DeletedDaysBox" Width="80" HorizontalAlignment="Left" />
+                    </StackPanel>
+                    <StackPanel x:Name="ArchivePanel">
+                        <StackPanel x:Name="FullEveryPanel">
+                            <TextBlock Style="{StaticResource Label}" Text="{Binding [FullEvery], Source={x:Static local:Loc.I}}" />
+                            <TextBox x:Name="FullEveryBox" Width="80" HorizontalAlignment="Left" />
+                        </StackPanel>
+                        <TextBlock Style="{StaticResource Label}" Text="{Binding [Compression], Source={x:Static local:Loc.I}}" />
+                        <TextBox x:Name="CompressionBox" Width="80" HorizontalAlignment="Left" />
+                        <TextBlock Style="{StaticResource Label}" Text="{Binding [ArchivePassword], Source={x:Static local:Loc.I}}" />
+                        <PasswordBox x:Name="ArchivePasswordBox" />
+                        <TextBlock x:Name="ArchivePasswordHint" Style="{StaticResource Hint}" Margin="0,-6,0,8" Text="{Binding [PasswordSaved], Source={x:Static local:Loc.I}}" />
+                    </StackPanel>
+                    <CheckBox x:Name="SnapshotBox" Margin="0,6,0,0" Content="{Binding [Snapshot], Source={x:Static local:Loc.I}}" />
+                </StackPanel>
+
+                <!-- 3. When -->
+                <StackPanel x:Name="PageWhen">
+                    <TextBlock Style="{StaticResource Header}" Text="{Binding [WhenTitle], Source={x:Static local:Loc.I}}" />
+                    <ComboBox x:Name="ScheduleBox" SelectionChanged="Schedule_Changed">
+                        <ComboBox.ItemTemplate>
+                            <DataTemplate><TextBlock Text="{Binding Converter={StaticResource EnumText}}" /></DataTemplate>
+                        </ComboBox.ItemTemplate>
+                    </ComboBox>
+                    <StackPanel x:Name="IntervalPanel">
+                        <TextBlock Style="{StaticResource Label}" Text="{Binding [Every], Source={x:Static local:Loc.I}}" />
+                        <TextBox x:Name="IntervalBox" Width="80" HorizontalAlignment="Left" />
+                    </StackPanel>
+                    <StackPanel x:Name="TimePanel">
+                        <TextBlock Style="{StaticResource Label}" Text="{Binding [At], Source={x:Static local:Loc.I}}" />
+                        <TextBox x:Name="TimeBox" Width="80" HorizontalAlignment="Left" />
+                    </StackPanel>
+                    <StackPanel x:Name="DaysPanel">
+                        <TextBlock Style="{StaticResource Label}" Text="{Binding [Days], Source={x:Static local:Loc.I}}" />
+                        <WrapPanel x:Name="DaysBoxes" Margin="0,2,0,8" />
+                    </StackPanel>
+                    <TextBlock x:Name="DriveHint" Style="{StaticResource Hint}" Margin="0,0,0,8" Text="{Binding [DriveScheduleHint], Source={x:Static local:Loc.I}}" />
+
+                    <TextBlock Style="{StaticResource Label}" Margin="0,12,0,0" Text="{Binding [TargetName], Source={x:Static local:Loc.I}}" />
+                    <TextBox x:Name="NameBox" />
+                    <TextBlock Style="{StaticResource Hint}" Text="{Binding [TargetNameHint], Source={x:Static local:Loc.I}}" />
+                </StackPanel>
+            </Grid>
+        </ScrollViewer>
+    </DockPanel>
+</Window>

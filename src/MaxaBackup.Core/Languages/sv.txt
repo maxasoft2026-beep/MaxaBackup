@@ -1,0 +1,557 @@
+# key¦text. \n is a new line (not after another \, as in \\nas), {0} is a value. The same keys in the same order in every language.
+# window
+NewTask¦Ny uppgift
+TaskName¦Uppgiftens namn
+Enabled¦Aktiverad
+Save¦Spara inställningar
+TabFolders¦Mappar
+TabRestore¦Återställ
+TabHistory¦Historik
+Sources¦Mappar att säkerhetskopiera
+AddFolder¦Lägg till mapp…
+Remove¦Ta bort
+Exclusions¦Undantag
+UseDefaults¦Hoppa över tillfälliga filer (tillfälliga Office-filer, Thumbs.db, Temp, node_modules, bin, obj …)
+Patterns¦Egna regler, en per rad (t.ex. *.iso, Arkiv 2015/, Projekt/*/bin/)
+MaxSize¦Hoppa över filer större än (MB, tomt = ingen gräns)
+Targets¦Mål: var och hur den här uppgiften kopieras. En uppgift kan ha flera mål med olika metoder.
+AddTarget¦Lägg till mål
+VerifyNow¦Kontrollera kopiorna nu
+ColName¦Namn
+ColPlace¦Plats
+ColPath¦Mapp
+ColMethod¦Metod
+ColVersions¦Versioner
+ColSchedule¦Schema
+TargetName¦Målets namn
+Folder¦Mapp för kopiorna
+Browse¦Bläddra…
+Method¦Metod
+DeletedDays¦Behåll borttagna filer (dagar)
+FullEvery¦Nytt fullständigt arkiv var (dagar)
+Compression¦Komprimering 0–9
+ArchivePassword¦Arkivets lösenord (valfritt)
+NasUser¦NAS-användare
+NasPassword¦NAS-lösenord
+PasswordSaved¦(sparat – skriv för att ändra)
+Serial¦Diskens serienummer
+DetectSerial¦Läs från mappens disk
+Every¦Var (minuter)
+At¦Kl. (HH:mm)
+Days¦Dagar
+Snapshot¦Kopiera öppna filer (ögonblicksbild i Windows)
+RestorePoints¦Återställningspunkter
+RestoreTo¦Återställ till mapp…
+RestoreFilter¦Endast sökvägar som börjar med (valfritt, t.ex. Bokföring/2026/)
+RestoreHelp¦Filerna återställs till den mapp du väljer, aldrig över originalen.
+Refresh¦Uppdatera
+ColTime¦Tid
+ColTask¦Uppgift
+ColTarget¦Mål
+ColOperation¦Åtgärd
+ColResult¦Resultat
+ColCopied¦Kopierat
+Language¦Språk
+VerifyEvery¦Kontrollera gamla kopior var (dagar)
+RestoreTestEvery¦Återställningstest var (dagar)
+SevenZip¦7-Zip (tomt = medföljande)
+ServiceOk¦Tjänst: körs
+ServiceDown¦Tjänst: körs inte – schemalagda säkerhetskopieringar görs inte
+Saved¦Inställningarna har sparats.
+SavedNoService¦Inställningarna har sparats i filen; tjänsten körs inte.
+Queued¦Startad. Se Historik för resultatet.
+SelectTarget¦Välj ett mål först.
+ConfirmDelete¦Ta bort den här uppgiften? Kopior som redan gjorts tas inte bort.
+NewTaskName¦Ny uppgift
+RestoreDone¦Återställningen är klar
+EditTarget¦Ändra…
+TargetsHint¦Dubbelklicka på en rad för att ändra den.
+NoTargets¦Inga mål än. Tryck på ”Lägg till mål” och välj var, hur och när uppgiften kopieras.
+StepWhere¦1. Var
+StepHow¦2. Hur
+StepWhen¦3. När
+Back¦‹ Tillbaka
+Next¦Nästa ›
+OkTarget¦OK
+Cancel¦Avbryt
+WhereTitle¦Var ska kopiorna hamna?
+KindLocalHint¦En annan disk eller partition på den här datorn, t.ex. D:\Backup.
+KindExternalHint¦USB-disk; känns igen på serienumret, inte på bokstaven. Den kan vara frånkopplad mellan kopieringarna.
+KindNasHint¦Nätverksmapp \\server\mapp med en egen användare; den ansluts inte som enhetsbokstav.
+KindGoogleHint¦Mappen för Google Drive för datorn, t.ex. G:\Min enhet\Backup.
+HowTitle¦Hur ska det kopieras?
+MirrorHint¦Filerna som de är; öppnas i Utforskaren. Ändrade och borttagna filer behålls som versioner.
+FullHint¦Ett helt nytt arkiv varje gång. Enkelt, men tar mest plats.
+IncrHint¦Ett fullständigt arkiv, sedan bara ändringarna sedan den senaste säkerhetskopian. Minst; återställning kräver det fullständiga och alla efter det.
+DiffHint¦Ett fullständigt arkiv, sedan ändringarna sedan det senaste fullständiga. Återställning kräver det fullständiga och det senaste.
+VersionsMirror¦Gamla versioner att behålla per fil
+VersionsArchive¦Fullständiga arkivserier att behålla
+WhenTitle¦När ska den köras?
+DriveScheduleHint¦”När disken ansluts” är avsett för en extern disk.
+TargetNameHint¦Valfritt; tomt = metod och mapp.
+ErrNoFolder¦Välj mappen för kopiorna.
+ErrNasPath¦En nätverksmapp börjar med \\, t.ex. \\nas\backup.
+ErrFullPath¦Ange den fullständiga sökvägen, t.ex. D:\Backup.
+ErrVersions¦Versioner: ett tal från 1 till 1000.
+ErrDays¦Dagar: ett heltal.
+ErrCompression¦Komprimering: ett tal från 0 till 9.
+ErrInterval¦Minuter: ett heltal.
+ErrTime¦Tid som HH:mm, t.ex. 02:00.
+ErrDaysOfWeek¦Välj minst en dag.
+RestoreTarget¦Mål
+NoPoints¦Inga återställningspunkter för det här målet än – gör en säkerhetskopia först.
+SaveFailed¦Inställningarna kunde inte sparas: tjänsten körs inte och fönstret får inte skriva till filen (starta MaxaBackup som administratör).
+SelectPoint¦Välj en återställningspunkt.
+ThisComputer¦Den här datorn
+AddComputer¦Lägg till dator…
+RemoveComputer¦Ta bort
+RemoteManagement¦Fjärrhantering…
+ConfirmRemoveComputer¦Ta bort den här datorn från listan? För att hantera den igen måste den parkopplas på nytt.
+RemoteDown¦Ingen anslutning till {0}
+UpdateTo¦Uppdatera till v{0}
+ConfirmUpdate¦Uppdatera MaxaBackup på {0} från v{1} till v{2}?\n\nInstallationsprogrammet är signerat av Maxa Soft och kontrolleras där innan det körs. Tjänsten på {0} startas om (ungefär en minut); inställningar och kopior finns kvar.
+UpdateSending¦Skickar uppdateringen till {0}…
+UpdateStarted¦{0} installerar v{1}. Anslutningen är tillbaka om ungefär en minut.
+UpdateDone¦{0} är uppdaterad till v{1}.
+RemoteOk¦Ansluten till {0}
+RemoteTitle¦Fjärrhantering
+RemoteIntro¦Andra datorer med MaxaBackup kan hantera den här datorns säkerhetskopior: uppgifter, mål, historik och återställning. Endast parkopplade datorer, endast från det lokala nätverket eller ett VPN, via en krypterad anslutning.
+RemoteEnable¦Tillåt hantering från andra datorer
+Port¦Port
+ApplyPort¦Ändra port
+RemoteListening¦Väntar på anslutningar. Den här datorns adress: {0}, port {1}.
+RemoteOff¦Avstängd – ingen annan dator kan ansluta.
+RemoteStarting¦Startar…
+Fingerprint¦Den här datorns fingeravtryck: {0}
+Pairing¦Parkoppla en dator
+PairingHelp¦Tryck på ”Visa parkopplingskod” (det slår också på fjärrhanteringen) och skriv koden på den andra datorn under ”Lägg till dator…”. Koden fungerar en gång, i 3 dagar, även efter en omstart; ”Avsluta parkoppling” gör den ogiltig.
+ShowCode¦Visa parkopplingskod
+CloseCode¦Avsluta parkoppling
+CodeValidUntil¦Giltig till {0}
+PairedWith¦Parkopplad med {0}.
+PairedComputers¦Datorer som får hantera den här
+ColPaired¦Parkopplad
+ColLastSeen¦Senaste anslutning
+Close¦Stäng
+ErrPort¦Port: ett tal från 1024 till 65535.
+AddComputerTitle¦Lägg till en dator att hantera
+AddComputerHelp¦Öppna MaxaBackup på den andra datorn → ”Fjärrhantering…”, slå på den och tryck på ”Visa parkopplingskod”. Skriv sedan dess adress och koden här.
+Address¦Adress (IP eller datornamn)
+PairingCode¦Parkopplingskod
+ComputerName¦Namn i listan (valfritt)
+Pair¦Parkoppla
+Pairing…¦Ansluter…
+ErrAddress¦Skriv datorns adress.
+ErrCode¦Koden har 12 bokstäver och siffror, t.ex. ABCD-EFGH-JKLM.
+ChooseFolderOn¦Välj en mapp på {0}
+Up¦Upp
+Go¦Gå
+Choose¦Välj
+NewFolder¦Ny mapp…
+NewFolderTitle¦Ny mapp
+NewFolderIn¦Mappen skapas i {0}
+NewFolderDefault¦Säkerhetskopia
+Create¦Skapa
+ErrFolderName¦Namnet kan inte användas för en mapp (otillåtet: \ / : * ? " < > |, ett blanksteg eller en punkt i slutet).
+Op.Backup¦Säkerhetskopiering
+Op.Verify¦Kontroll av kopiorna
+Op.RestoreTest¦Återställningstest
+Phase.Starting¦Startar…
+Phase.Scanning¦Söker efter filer i mapparna
+Phase.Copying¦Kopierar nya och ändrade filer (varje kopia läses tillbaka och jämförs)
+Phase.Cleaning¦Flyttar borttagna filer och rensar gamla versioner
+Phase.Reading¦Läser filerna till arkivet
+Phase.Archiving¦7-Zip packar arkivet
+Phase.Testing¦7-Zip testar det nya arkivet
+Phase.Checking¦Jämför arkivet med filerna
+Phase.Verifying¦Kontrollerar de befintliga kopiorna
+Phase.RestoreTest¦Återställer några filer till en tillfällig mapp och jämför
+ProgressFound¦{0} filer hittade, {1}
+ProgressFiles¦fil {0} av {1}
+ProgressBytes¦{0} av {1}
+ProgressElapsed¦har pågått i {0}
+ProgressNothing¦inget att kopiera
+RemoteDesktop¦Fjärrskrivbord
+DesktopTitle¦Fjärrskrivbord – {0}
+DesktopConnecting¦Ansluter till {0}…
+DesktopEnded¦Fjärrskrivbordssessionen har avslutats.
+DesktopTooOld¦{0} har en äldre MaxaBackup utan fjärrskrivbord. Uppdatera den först (”Uppdatera till v…” på startskärmen).
+Disconnect¦Koppla från
+Connecting¦Ansluter…
+WaitingCount¦{0} väntar
+TaskOff¦(av)
+NoFolders¦inga mappar än
+NoTargetsShort¦inget mål än
+Never¦aldrig
+Today¦i dag {0}
+Tomorrow¦i morgon {0}
+Yesterday¦i går {0}
+Sched.Manual¦manuellt
+Sched.Interval¦var {0}:e min
+Sched.Daily¦dagligen {0}
+Sched.Weekly¦{0} {1}
+Sched.OnDriveConnected¦när disken ansluts
+Method.Mirror¦Kopia
+Method.FullArchive¦7z fullständigt
+Method.IncrementalArchive¦7z inkrementellt
+Method.DifferentialArchive¦7z differentiellt
+ColWhat¦Vad
+ColWhere¦Var
+ColWhen¦När
+ColLast¦Senaste säkerhetskopia
+ColNext¦Nästa
+ColNow¦Nu
+Run¦Kör
+NoTasksHere¦Inga uppgifter på den här datorn än. Tryck på ”Ny uppgift”.
+TasksHint¦Klicka på en uppgift för att se dess disk. ”Redigera” öppnar den.
+GeneralSettings¦Allmänna inställningar…
+GeneralTitle¦Allmänna inställningar för {0}
+GeneralIntro¦De gäller alla uppgifter på den här datorn. En uppgift kan ha egna kontroller (fliken ”Kontroller” i uppgiften).
+SaveTask¦Spara
+RunTaskNow¦Kör uppgiften nu
+DeleteTaskBtn¦Ta bort uppgiften
+RunTargetNow¦Kör det här målet nu
+TabTargetsSchedule¦Mål och schema
+TabChecks¦Kontroller
+ChecksIntro¦Hur ofta tjänsten kontrollerar uppgiftens kopior: den läser de gamla kopiorna och jämför dem, och återställer några filer till en tillfällig mapp.
+ChecksZero¦0 = aldrig.
+UseComputerDefault¦Som i de allmänna inställningarna ({0} dagar)
+ConfirmSaveChanges¦Uppgiften har ändringar som inte sparats. Spara dem?
+ErrTaskName¦Ge uppgiften ett namn.
+ErrChecksDays¦Dagarna måste vara ett heltal från 0 till 3650.
+TaskOn¦på {0}
+QueuedTask¦Uppgiften står i kö. Förloppet visas på startskärmen.
+NeedSaveTask¦Tryck på ”Spara” för att behålla ändringen.
+Restoring¦Återställer… det kan ta en stund.
+DestinationKind.LocalFolder¦Disk i den här datorn
+DestinationKind.ExternalDrive¦Extern disk
+DestinationKind.NetworkShare¦Nätverksmapp (NAS)
+DestinationKind.GoogleDrive¦Google Drive
+BackupMethod.Mirror¦Kopia av filerna (med versioner)
+BackupMethod.FullArchive¦7-Zip: fullständigt arkiv varje gång
+BackupMethod.IncrementalArchive¦7-Zip: inkrementellt
+BackupMethod.DifferentialArchive¦7-Zip: differentiellt
+ScheduleKind.Manual¦Endast manuellt
+ScheduleKind.Interval¦Var N:e minut
+ScheduleKind.Daily¦Varje dag
+ScheduleKind.Weekly¦Valda veckodagar
+ScheduleKind.OnDriveConnected¦När disken ansluts
+RunStatus.Success¦✔ Lyckades
+RunStatus.Warning¦⚠ Varning
+RunStatus.Error¦✖ Fel
+RunStatus.Skipped¦– Hoppades över
+DiskLine¦{0}: {1}, ledigt {2} ({3:0} % använt)
+DiskFits¦Uppgiftens mappar är ungefär {0}: det lediga utrymmet räcker till ungefär {1} fullständiga kopior.
+DiskUnknown¦Diskens storlek är inte känd just nu (går inte att nå).
+DiskType.Fixed¦disk
+DiskType.Removable¦flyttbar disk
+DiskType.Network¦nätverk
+DiskType.CDRom¦CD/DVD
+DiskType.Ram¦RAM-disk
+FolderOnThisDisk¦Den här mappen finns på {0}
+WizardTitle¦Ny uppgift på {0}
+WizStepName¦1. Namn
+WizStepFolders¦2. Mappar
+WizStepTargets¦3. Vart
+WizStepChecks¦4. Kontroller
+WizStepSummary¦5. Sammanfattning
+WizNameTitle¦Vad ska den här uppgiften bevara?
+WizNameHint¦Ett kort namn, t.ex. ”Bokföring”. Kopiorna sparas i en mapp med samma namn.
+WizFoldersTitle¦Vilka mappar säkerhetskopieras?
+WizFoldersHint¦Lägg till en eller flera mappar på {0}. Allt i dem bevaras, utom tillfälliga filer och skräpfiler.
+RemoveFolder¦Ta bort
+Measuring¦Mäter mapparna…
+Measured¦{0} filer, {1}
+MeasuredIncomplete¦minst {0} filer, {1} – det finns fler, att räkna alla tog för lång tid
+MeasureOld¦Storleken visas när {0} har MaxaBackup 0.4 eller senare.
+WizTargetsTitle¦Var, hur och när görs kopiorna?
+WizTargetsHint¦Lägg till minst ett mål: en plats, en metod och ett schema. Senare kan du lägga till fler i uppgiftens fönster.
+WizChecksTitle¦Kontroller av kopiorna
+WizChecksHint¦Varje ny kopia kontrolleras alltid direkt efter säkerhetskopieringen. Här: hur ofta äldre kopior läses igen och några filer återställs som test.
+WizSummaryTitle¦Kontrollera och spara
+SumName¦Uppgift
+SumFolders¦Mappar
+SumTargets¦Mål
+SumChecks¦Kontroller
+SumChecksValue¦äldre kopior var {0}:e dag, återställningstest var {1}:e dag
+SaveAndRun¦Spara och kör nu
+ErrNoSources¦Lägg till minst en mapp.
+ErrNoTargets¦Lägg till minst ett mål.
+EditTargetShort¦Ändra…
+RemoveTargetShort¦Ta bort
+Statistics¦Statistik
+StatsTitle¦Statistik – {0}
+StOld¦Den här körningen gjordes av en äldre MaxaBackup (före 0.4): endast grunduppgifterna är kända.
+StWhen¦När
+StDuration¦Tog
+StTrigger¦Startad
+StResult¦Resultat
+StSource¦Uppgiftens mappar
+StSourceValue¦{0} filer, {1}
+StFiles¦Filer i den här körningen
+StFilesValue¦{0} kopierade · {1} oförändrade · {2} borttagna · {3} överhoppade
+StArchive¦Arkivfil
+StCompressionValue¦{0} → {1} ({2:0} % av originalet)
+StSpeed¦Hastighet
+StSpeedValue¦{0} per sekund · {1} filer per sekund
+StPhases¦Steg
+StCpu¦Processor
+StCpuValue¦MaxaBackup + 7-Zip: i snitt {0:0.#} %, högst {1:0.#} % av datorn ({2} kärnor, {3:0.#} s processortid)\nHela datorn: i snitt {4:0.#} %, högst {5:0.#} %
+StMemory¦Minne
+StMemoryValue¦MaxaBackup + 7-Zip: upp till {0}\nHela datorn: upp till {1} % av {2} används
+StIo¦Läst / skrivet
+StDest¦Måldisk
+StDestValue¦ledigt före {0}, efter {1} (av {2})
+StDestFits¦räcker till ungefär {0} arkiv till av den här storleken
+StLargestFiles¦Största filerna
+StLargestFolders¦Största mapparna
+StHistory¦Tidigare körningar av det här målet
+StHistoryHint¦Ett plötsligt hopp i tid eller storlek kan betyda ett problem – eller ett virus som krypterar filer.
+StColWhen¦När
+StColTime¦Tid
+StColSize¦Storlek
+StColFiles¦Filer
+StSchedule¦enligt schemat
+StDiskConnected¦när disken anslöts
+StByHand¦manuellt
+StByHandFrom¦manuellt från {0}
+StPeriodic¦regelbunden kontroll
+StNoRun¦Välj först en körning i listan.
+PhaseShort.Starting¦Start
+PhaseShort.Scanning¦Söker filer
+PhaseShort.Copying¦Kopiering
+PhaseShort.Cleaning¦Rensning
+PhaseShort.Reading¦Läser filer
+PhaseShort.Archiving¦7-Zip packar
+PhaseShort.Testing¦7-Zip-test
+PhaseShort.Checking¦Jämförelse
+PhaseShort.Verifying¦Kontroll av kopior
+PhaseShort.RestoreTest¦Återställningstest
+Edit¦Redigera
+Pause¦Pausa
+Resume¦Fortsätt
+Paused¦pausad
+PausedSince¦Pausad sedan {0}. Datorns övriga uppgifter väntar tills du trycker på ”Fortsätt”.
+PauseDone¦{0}: pausad
+ResumeDone¦{0}: fortsätter
+NeedsUpdate¦{0} har en äldre MaxaBackup som inte kan göra detta. Uppdatera den först.
+LeftWhole¦ungefär {0} kvar (till {1})
+LeftStep¦det här steget: ungefär {0} kvar; hela tiden blir känd efter den första fullständiga körningen
+LeftSoon¦avslutar…
+LeftUnknown¦återstående tid: beräknas…
+LeftShort¦{0} kvar
+GaugeCpu¦Processor
+GaugeMemory¦Minne
+MemoryOf¦{0} av {1}
+LoadOld¦känt efter en uppdatering där
+SelectTaskHint¦Klicka på en uppgift ovan för att se hur full disken med dess kopior är.
+DiskFreeOf¦ledigt {0} av {1}
+DiskAsOf¦per {0}
+DiskUnknownShort¦går inte att nå just nu
+DiskMeasuring¦mäter…
+ProblemsTitle¦Problem i de senaste körningarna
+ProblemsNone¦Inga fel i de senaste körningarna.
+ProblemSkipped¦Överhoppade filer: {0}
+ProblemMore¦… och {0} till (fliken ”Historik” i uppgiften)
+NoHistoryYet¦Den här uppgiften har inte gjort någon säkerhetskopia än.
+# help, and the window since 0.6.0
+Help¦Hjälp
+Donate¦Stöd
+DonateText¦MaxaBackup är gratis. Om du har nytta av det kan du stödja det på dess sida.
+About¦Om
+AboutText¦MaxaBackup {0} · Maxa Soft. Innehåller 7-Zip (Igor Pavlov, GNU LGPL).
+Website¦Webbplats
+CheckUpdates¦Sök efter uppdateringar
+UpdateChecking¦Söker…
+UpToDate¦Du har den senaste versionen ({0}).
+UpdateInstalling¦En ny version installeras. Det här fönstret stängs; öppna MaxaBackup igen om ungefär en minut.
+UpdateWaits¦En ny version är klar. Den installeras när ingen säkerhetskopiering eller återställning pågår.
+UpdateFailed¦Sökningen lyckades inte. Försök igen senare.
+H1_T¦Vad MaxaBackup gör
+H1_B¦MaxaBackup sparar kopior av dina mappar på en annan disk, en USB-disk, i en nätverksmapp (NAS) eller i mappen för Google Drive. Det arbetar efter ett schema, även när ingen är inloggad, eftersom en Windows-tjänst gör arbetet. Fönstret visar och ställer bara in; du kan stänga det.\nVarje ny kopia läses tillbaka och jämförs med originalet.
+H2_T¦Din första uppgift
+H2_B¦Tryck på ”Ny uppgift” och följ de fem stegen: ett namn, mapparna, vart kopiorna ska, kontrollerna och en sammanfattning. ”Spara och kör nu” gör den första kopian direkt.\nFör att ändra en uppgift senare trycker du på ”Redigera” eller dubbelklickar på den. När en uppgift tas bort finns dess kopior kvar.
+H3_T¦Vart kopiorna hamnar
+H3_B¦En uppgift kan ha flera mål, till exempel en andra disk och en NAS.\nDisk i den här datorn: skyddar mot misstag, men inte när samma disk går sönder.\nExtern disk: känns igen på serienumret, så bokstaven kan ändras.\nNätverksmapp (NAS): med ett eget användarnamn och utan enhetsbokstav, så att ett virus som letar efter enheter inte ser den. Namn som är för långa för NAS:en förkortas där; vid återställning får du tillbaka de fullständiga namnen.\nGoogle Drive: mappen för programmet Google Drive på den här datorn.\nUSB-minne: bara som en extra kopia, aldrig som den enda; det kan gå sönder utan förvarning.\nKoppla från en extern disk efter kopieringen och förvara den på en annan plats: då når varken virus eller brand den.
+H4_T¦Hur det kopieras
+H4_B¦Kopia av filerna: filerna som de är, du kan öppna dem i Utforskaren. Ändrade och borttagna filer behålls som äldre versioner.\n7-Zip fullständigt: ett helt nytt arkiv varje gång.\n7-Zip inkrementellt: ett fullständigt arkiv, sedan bara det som ändrats sedan den senaste säkerhetskopian. Minst.\n7-Zip differentiellt: ett fullständigt arkiv, sedan allt som ändrats sedan det fullständiga. En återställning kräver bara två filer.\nHögre komprimering tar mer tid och minne. För foton, videor och PDF-filer räcker 1. Ett arkiv kan ha ett lösenord; utan det kan ingen, inte ens vi, öppna arkivet.\nFiler som är öppna i ett annat program läses från en ögonblicksbild som Windows gör under säkerhetskopieringen. Det fungerar för interna och externa diskar med NTFS eller ReFS; i övrigt läses filerna direkt. Kryssrutan finns i målets inställningar.
+H5_T¦Schema och undantag
+H5_B¦Varje mål har ett eget schema: manuellt, var N:e minut, varje dag, valda dagar eller när den externa disken ansluts. En körning som missades för att datorn var avstängd startar när den är på igen.\nUppgifterna körs en i taget. Tillfälliga filer hoppas över; på fliken ”Mappar” kan du lägga till egna regler och en storleksgräns.
+H6_T¦Startskärmen
+H6_B¦Varje dator visas med sina uppgifter. ”Kör” startar en uppgift nu. ”Pausa” stoppar den ett tag och ”Fortsätt” går vidare från samma ställe; under tiden väntar datorns övriga uppgifter. Medan en uppgift körs ser du steget, procenten och återstående tid.\nMätarna längst ned visar processorn och minnet. Klicka på en uppgift för att se hur full disken med dess kopior är och vad som gick fel i de senaste körningarna; du kan kopiera texten.\nUnder dem finns datorns diskar. En ny visas av sig själv. En intern disk eller nätverksplats som försvunnit står kvar i rött tills den är tillbaka eller tills du tar bort den från listan med ✕. Externa diskar och USB-minnen visas bara medan de är anslutna.
+H7_T¦Kontroller
+H7_B¦En kopia som inte går att läsa är värre än ingen, eftersom du räknar med den. Därför läser MaxaBackup, utöver kontrollen av varje ny kopia, då och då de gamla kopiorna igen och återställer några filer som test. Hur ofta ställs in för alla uppgifter i ”Allmänna inställningar…” eller för en enda uppgift på dess flik ”Kontroller”.
+H8_T¦Återställa filer
+H8_B¦Öppna uppgiften, fliken ”Återställ”, välj mål och tidpunkt och tryck på ”Återställ till mapp…”. Filerna hamnar i den mapp du väljer, aldrig över originalen. För att återställa bara en del skriver du början av dess sökväg.\nUtan MaxaBackup: en kopia av filerna öppnas i Utforskaren (mappen ”current”), ett arkiv öppnas med 7-Zip.
+H9_T¦Historik och statistik
+H9_B¦Fliken ”Historik” i en uppgift listar varje körning med dess meddelanden. ”Statistik” visar tiden för varje steg, storleken och hastigheten, använd processor och minne, ledigt utrymme före och efter, de största filerna och mapparna och tidigare körningar. Ett plötsligt hopp i storlek eller tid kan betyda ett problem, till och med ett virus som krypterar filer.
+H10_T¦Hantera andra datorer
+H10_B¦Från ett enda fönster kan du hantera MaxaBackup på andra datorer, till exempel på en server.\n1. På den andra datorn: ”Fjärrhantering…” och ”Visa parkopplingskod”.\n2. Här: ”Lägg till dator…”, dess adress och koden.\nSedan visas dess uppgifter här, och ”Fjärrskrivbord” visar dess skärm; på den skärmen talar en röd list om vem som är ansluten. Det fungerar bara i det lokala nätverket eller via ett VPN och bara mellan parkopplade datorer.
+H11_T¦Uppdateringar
+H11_B¦MaxaBackup uppdaterar sig själv i det tysta. En gång om dagen frågar tjänsten maxasoft.app efter en nyare version; bara programmets namn och version skickas. En fil installeras endast om den bär Maxa Softs signatur, och aldrig medan en säkerhetskopiering eller återställning pågår eller du arbetar i fönstret. Om den nya versionen inte startar kommer den tidigare tillbaka. Inställningar och kopior finns kvar.\nMed ”Sök efter uppdateringar” nedan kan du kontrollera direkt.
+H13_T¦Om något är fel
+H13_B¦”Tjänst: körs inte”: öppna Windows-programmet ”Tjänster” och starta MaxaBackup, eller starta om datorn.\n”Överhoppade filer”: ett annat program höll dem eller behörighet saknades; de kopieras vid nästa körning om de går att läsa.\n”Filen ändrades medan den arkiverades”: någon arbetade med den; den tas med igen nästa gång. Bäst är en tid när ingen arbetar.\n”Disken är full”: behåll färre versioner eller arkiv i målet.\nIngen anslutning till en annan dator: kontrollera att den är på, att fjärrhanteringen är påslagen där och att du är i samma nätverk eller VPN.\nÅterställ själv en fil då och då: först då vet du att din säkerhetskopia fungerar.
+H12_T¦Diskar, RAID och e-post
+H12_B¦En gång om dagen ser MaxaBackup över datorns diskar och en RAID som gjorts av Windows. Lampan på knappen ”Diskar” är grön när inget hittats, gul vid en varning och röd vid ett problem; tryck på den för att se vad det är och vad du kan göra.\nDet minns hur det var: en disk som saknas eller en spegling som inte längre finns rapporteras också.\nDet Windows inte visar, som diskarna i en NAS eller en RAID som gjorts av en styrenhet, listas som ej synligt; det betyder inte att det är i ordning.\nI ”Allmänna inställningar…” kan du slå på ”E-postaviseringar…”: ett mejl när en säkerhetskopiering misslyckas eller en disk har problem. Ingen kan skicka mejl från en avstängd dator, så titta i fönstret då och då.\nMejlet säger med enkla ord vad som gick fel och vad du ska kontrollera. Där kan du också välja ett mejl när en schemalagd uppgift inte haft en lyckad säkerhetskopia på för länge, och en daglig rapport vid en tid du anger.
+Disks¦Diskar
+DisksTitle¦Diskar i {0}
+DisksGood¦Inget fel hittades.
+DisksNotYet¦Diskarna har inte kontrollerats än.
+DisksChecked¦Kontrollerat {0}
+DisksCheckNow¦Kontrollera nu
+DisksKnown¦Jag känner till detta
+DisksKnownMark¦(du känner till detta)
+DisksRaid¦RAID i Windows
+DisksNoRaid¦Windows har ingen RAID här.
+DisksNotVisible¦Det som inte syns härifrån
+DiskOk¦i ordning
+DiskAttention¦behöver ses över
+DiskNoData¦tillståndet går inte att läsa
+DiskCounters¦ersatta sektorer {0}, oläsbara {1}, anslutningsfel {2}
+ArrayState.Good¦i ordning
+ArrayState.Rebuilding¦kopieras
+ArrayState.Degraded¦utan reserv
+ArrayState.Failed¦trasig
+ArrayState.Unknown¦okänt
+MailButton¦E-postaviseringar…
+MailTitle¦E-postaviseringar för {0}
+MailIntro¦Ett mejl kommer när en säkerhetskopiering misslyckas eller en disk har problem. Det skickas via ditt eget e-postkonto, direkt från den datorn. Gmail och många andra kräver ett ”applösenord” som skapas i kontot, inte ditt vanliga.
+MailEnabled¦Skicka e-postaviseringar
+MailServer¦Server för utgående e-post (t.ex. smtp.gmail.com)
+MailPort¦Port (vanligtvis 587)
+MailTls¦Krypterad anslutning (TLS)
+MailUser¦Användarnamn
+MailPassword¦Lösenord
+MailFrom¦Från (tomt = användarnamnet)
+MailTo¦Till
+MailWhen¦När
+NotifyLevel.ErrorsOnly¦Fel och diskproblem
+NotifyLevel.ErrorsAndWarnings¦Även när en säkerhetskopiering slutar med varningar
+NotifyLevel.Always¦Efter varje säkerhetskopiering
+MailTest¦Skicka ett testmejl
+MailTestOk¦Skickat. Titta i din inkorg, även i skräpposten.
+MailTesting¦Skickar…
+MailLastError¦Det senaste mejlet kunde inte skickas: {0}
+MailNoServer¦Skriv servern för utgående e-post.
+MailBadPort¦Porten är ett tal från 1 till 65535.
+MailNoTo¦Skriv en giltig adress i ”Till”.
+MailNoFrom¦Skriv en giltig adress i ”Från”.
+MailPasswordAgain¦Det är en annan server: skriv lösenordet igen.
+MailDaily¦En kort rapport varje dag, även när allt är bra
+MailDailyTime¦Kl. (hh:mm)
+MailLate¦Varna när en schemalagd uppgift inte haft en lyckad säkerhetskopia på så här många timmar (0 = aldrig)
+MailBadHours¦Timmarna är ett tal från 0 till 8760.
+DiskGone¦saknas
+DiskNobody¦ingen är inloggad
+DiskReachable¦går att nå
+DiskSeen¦Sågs senast: {0}
+DiskForget¦Ta bort från listan
+DiskForgetAsk¦Ta bort {0} från listan? Inget på disken ändras. Om den ansluts igen kommer den tillbaka.
+Storage.Unknown¦disk
+Storage.Internal¦intern disk
+Storage.External¦extern disk
+Storage.Flash¦USB-minne
+Storage.Network¦nätverksplats
+Storage.Other¦molndisk eller virtuell disk
+FlashTitle¦USB-minne
+FlashWarning¦Ett USB-minne är ingen säker plats för en säkerhetskopia. Det kan gå sönder utan förvarning och är lätt att tappa bort. Använd det bara som en extra kopia och ha den viktigaste på en annan disk eller i nätverket.
+FlashOther¦Välj en annan plats
+FlashGo¦Fortsätt med USB-minnet
+OnlyFlash¦⚠ endast på ett USB-minne
+ExternalAdvice¦Koppla från disken efter kopieringen och förvara den på en annan plats.
+# service: findings, mails, messages
+disk.failing¦Disk {0} meddelar att den snart går sönder.
+disk.failing.do¦Gör en ny säkerhetskopia till en annan disk nu och byt ut den här.
+disk.bad¦Disk {0} har {1} sektorer som den inte kan läsa.
+disk.bad.do¦Vissa filer kan redan vara skadade. Kontrollera dina kopior och planera att byta disken.
+disk.warning¦Windows har en varning för disk {0}.
+disk.warning.do¦Se till att dess filer har en kopia på en annan disk och håll koll på den.
+disk.realloc¦Disk {0} har ersatt {1} utslitna sektorer med reservsektorer.
+disk.realloc.do¦Den fungerar fortfarande. Om antalet ökar, byt disken.
+disk.cable¦Anslutningen till disk {0} gav {1} nya fel.
+disk.cable.do¦Oftast är det kabeln: stäng av datorn, tryck in den ordentligt eller byt den.
+disk.missing¦Disk {0} finns inte längre.
+disk.missing.do¦Om du själv tog bort den, tryck på ”Jag känner till detta”. Kontrollera annars kablarna: den kan ha gått sönder.
+raid.degraded¦RAID {0} arbetar utan reserv: en av diskarna har fallit bort.
+raid.degraded.do¦Dina filer finns kvar, men vid nästa fel går de förlorade. Gör en säkerhetskopia nu och byt den trasiga disken.
+raid.failed¦RAID {0} har gått sönder.
+raid.failed.do¦Skriv inget till den. Återställ filerna från en kopia på en annan disk eller fråga en specialist.
+raid.rebuilding¦RAID {0} kopierar sig själv till en disk.
+raid.rebuilding.do¦Tills det är klart finns ingen reserv. Stäng inte av datorn; det kan ta många timmar.
+raid.gone¦RAID {0} finns inte längre.
+raid.gone.do¦Filerna finns bara på en disk. Om du själv tog bort RAID:en, tryck på ”Jag känner till detta”; låt annars konfigurera den på nytt.
+raid.split¦{0} är de två halvorna av en spegling som delats.
+raid.split.do¦Bara en av dem har de nyaste filerna och inget speglas längre. Konfigurera speglingen på nytt (det raderar den gamla halvan) eller tryck på ”Jag känner till detta”.
+disk.unused¦Det finns en volym på {0} utan bokstav som ingen använder.
+disk.unused.do¦Den skulle kunna rymma dina kopior. Titta först om det finns gamla filer på den.
+copy.samedisk¦De enda kopiorna av {0} (uppgiften ”{1}”) finns på samma disk.
+copy.samedisk.do¦Om den går sönder förloras båda. Lägg till ett mål på en annan disk eller en NAS.
+note.disks¦Den här datorns diskar kunde inte läsas.
+note.arrays¦Det gick inte att läsa om Windows har en RAID här.
+note.smart¦Tillståndet för disk {0} går inte att läsa.
+note.controller¦Det finns en RAID-styrenhet. En RAID som den gjort syns bara i tillverkarens program.
+note.nas¦Diskarna i NAS:en ({0}) syns inte härifrån. Titta på dess egen sida och slå på e-postaviseringarna där.
+mail.disk¦{0}: kontrollera diskarna
+mail.disk.intro¦MaxaBackup hittade detta på datorn {0}:
+mail.failed¦{0}: säkerhetskopieringen ”{1}” misslyckades
+mail.warned¦{0}: säkerhetskopieringen ”{1}” slutade med varningar
+mail.ok¦{0}: säkerhetskopieringen ”{1}” lyckades
+mail.run¦Mål: {0}\nStartad: {1}\nFiler kopierade: {2}, överhoppade: {3}
+mail.more¦… och {0} till. Allt finns i uppgiftens historik.
+mail.quiet¦Om det fortsätter får du ett mejl om dagen om det.
+mail.test¦{0}: testmejl
+mail.test.body¦E-postaviseringarna från MaxaBackup på {0} fungerar.
+Msg.Cancelled¦Stoppad innan den var klar (tjänsten stoppades, uppdatering eller omstart).
+Msg.Denied¦{f}: åtkomst nekad
+Msg.NoFolder¦{f}: mappen för kopian kunde inte skapas
+Msg.NotFound¦{f}: filen hittades inte
+Msg.InUse¦{f}: öppen i ett annat program
+Msg.BadName¦{f}: namnet godtas inte där (oftast för långt)
+Msg.Full¦{f}: disken är full
+Msg.Changed¦{f}: ändrades under kopieringen; tas med igen nästa gång
+Msg.NoMatch¦{f}: stämmer inte med det som registrerats i {a}
+Msg.Differs¦{f}: skiljer sig från originalet i arkivet
+Msg.Missing¦{f}: saknas i kopian
+Msg.Damaged¦{f}: kopian är skadad
+Msg.NoDisk¦Den externa disken är inte ansluten.
+Msg.NoServer¦Ingen anslutning till {p}: {m}
+Msg.NoPlace¦Platsen för kopiorna går inte att nå: {p}
+Msg.NoPlace.do¦Kontrollera att disken eller nätverksmappen finns och är påslagen och att sökvägen i uppgiften stämmer.
+Msg.PlaceDenied¦Åtkomst nekad till platsen för kopiorna: {p}
+Msg.PlaceDenied.do¦Kontrollera målets användarnamn och lösenord och dess rättigheter till mappen.
+Msg.PlaceFull¦Disken för kopiorna är full.
+Msg.PlaceFull.do¦Frigör utrymme där, behåll färre versioner i uppgiften eller välj en större disk.
+Msg.NoDisk.do¦Anslut disken och starta säkerhetskopieringen igen.
+Msg.NoServer.do¦Kontrollera att nätverksenheten är på och i nätverket, samt målets användarnamn och lösenord.
+Msg.NoGoogle¦Mappen för Google Drive finns inte där: {p}
+Msg.NoGoogle.do¦Kontrollera att Google Drive för datorn körs och är inloggat.
+Msg.NoSource¦Mappen att säkerhetskopiera finns inte där: {p}
+Msg.NoSource.do¦Kontrollera om den flyttats eller bytt namn eller om dess disk saknas, och rätta uppgiften.
+Msg.FolderUnread¦{f}: mappen går inte att läsa
+Msg.NothingToArchive¦Det finns inget att arkivera: ingen fil i mapparna går att läsa.
+Msg.NoSources¦Uppgiften har inga mappar att säkerhetskopiera.
+Msg.BadArchive¦Det nya arkivet klarade inte kontrollen och behölls inte.
+Msg.BadArchive.do¦Starta säkerhetskopieringen igen. Om det händer på nytt, kontrollera disken för kopiorna.
+Msg.Damaged.do¦Starta säkerhetskopieringen igen och kontrollera disken för kopiorna.
+mail.check¦Vad du ska kontrollera:
+mail.late¦{0}: ingen lyckad säkerhetskopia på länge
+mail.late.intro¦De här säkerhetskopiorna på datorn {0} skulle ha gjorts men gjordes inte:
+mail.late.last¦Senaste lyckade: {0}.
+mail.late.never¦Har aldrig lyckats.
+mail.late.do¦Öppna MaxaBackup, välj uppgiften och titta på problemen längst ned i fönstret.
+mail.day.good¦{0}: allt är bra
+mail.day.bad¦{0}: problem – {1}
+mail.day.intro¦Daglig rapport för datorn {0}, {1}
+mail.day.none¦ingen säkerhetskopia än
+mail.day.run.Success¦Senaste säkerhetskopia: {0}, lyckad.
+mail.day.run.Warning¦Senaste säkerhetskopia: {0}, med varningar.
+mail.day.run.Error¦Senaste säkerhetskopia: {0}, MISSLYCKADES.
+mail.day.run.Skipped¦Senaste säkerhetskopia: {0}, inte gjord – disken var inte ansluten.
+mail.day.check¦Kontrollen av kopiorna {0} hittade fel.
+mail.day.free¦Ledigt där: {0} av {1}
+mail.day.disks.good¦✔ Datorns diskar: inga problem hittades.
+mail.day.disks.unknown¦– Datorns diskar har inte kontrollerats än.
+mail.day.end¦Den här rapporten kommer varje dag. Om den uteblir en dag, kontrollera att {0} är på och har internet.
+# the bar of the remote desktop
+Red.From¦Fjärranslutning från
+Red.Stop¦Koppla från

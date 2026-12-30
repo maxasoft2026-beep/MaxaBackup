@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The screen helper of remote desktop (0.3.0): started by the service in the session that is on the
+       screen, it takes pictures of the screen and presses the mouse and keys sent by the paired computer. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>MaxaBackup.Desktop</RootNamespace>
+    <AssemblyName>MaxaBackup.Desktop</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationIcon>..\..\installer\maxabackup.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MaxaBackup.Core\MaxaBackup.Core.csproj" />
+  </ItemGroup>
+</Project>

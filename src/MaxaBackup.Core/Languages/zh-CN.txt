@@ -1,0 +1,557 @@
+# key¦text. \n is a new line (not after another \, as in \\nas), {0} is a value. The same keys in the same order in every language.
+# window
+NewTask¦新建任务
+TaskName¦任务名称
+Enabled¦启用
+Save¦保存设置
+TabFolders¦文件夹
+TabRestore¦恢复
+TabHistory¦历史记录
+Sources¦要备份的文件夹
+AddFolder¦添加文件夹…
+Remove¦移除
+Exclusions¦排除项
+UseDefaults¦跳过临时文件（Office 临时文件、Thumbs.db、Temp、node_modules、bin、obj …）
+Patterns¦自定义规则，每行一条（例如 *.iso、存档 2015/、项目/*/bin/）
+MaxSize¦跳过大于以下大小的文件（MB，留空 = 不限制）
+Targets¦目标：此任务复制到哪里、如何复制。一个任务可以有多个目标，并使用不同的方式。
+AddTarget¦添加目标
+VerifyNow¦立即检查副本
+ColName¦名称
+ColPlace¦位置
+ColPath¦文件夹
+ColMethod¦方式
+ColVersions¦版本
+ColSchedule¦计划
+TargetName¦目标名称
+Folder¦存放副本的文件夹
+Browse¦浏览…
+Method¦方式
+DeletedDays¦已删除文件的保留时间（天）
+FullEvery¦新建完整压缩包的间隔（天）
+Compression¦压缩 0–9
+ArchivePassword¦压缩包密码（可选）
+NasUser¦NAS 用户
+NasPassword¦NAS 密码
+PasswordSaved¦（已保存 – 输入可更改）
+Serial¦磁盘序列号
+DetectSerial¦从文件夹所在磁盘读取
+Every¦间隔（分钟）
+At¦时间（HH:mm）
+Days¦星期
+Snapshot¦复制正在打开的文件（Windows 快照）
+RestorePoints¦恢复点
+RestoreTo¦恢复到文件夹…
+RestoreFilter¦仅限以此开头的路径（可选，例如 财务/2026/）
+RestoreHelp¦文件会恢复到您选择的文件夹，绝不会覆盖原文件。
+Refresh¦刷新
+ColTime¦时间
+ColTask¦任务
+ColTarget¦目标
+ColOperation¦操作
+ColResult¦结果
+ColCopied¦已复制
+Language¦语言
+VerifyEvery¦检查旧副本的间隔（天）
+RestoreTestEvery¦恢复测试的间隔（天）
+SevenZip¦7-Zip（留空 = 使用自带的）
+ServiceOk¦服务：正在运行
+ServiceDown¦服务：未运行 – 计划的备份不会执行
+Saved¦设置已保存。
+SavedNoService¦设置已保存到文件；服务未运行。
+Queued¦已开始。请在“历史记录”中查看结果。
+SelectTarget¦请先选择一个目标。
+ConfirmDelete¦删除此任务吗？已有的副本不会被删除。
+NewTaskName¦新建任务
+RestoreDone¦恢复完成
+EditTarget¦更改…
+TargetsHint¦双击某一行可进行更改。
+NoTargets¦还没有目标。请点击“添加目标”，选择此任务复制到哪里、如何复制以及何时复制。
+StepWhere¦1. 位置
+StepHow¦2. 方式
+StepWhen¦3. 时间
+Back¦‹ 上一步
+Next¦下一步 ›
+OkTarget¦确定
+Cancel¦取消
+WhereTitle¦副本存放在哪里？
+KindLocalHint¦此电脑的其他磁盘或分区，例如 D:\Backup。
+KindExternalHint¦USB 磁盘；通过序列号而不是盘符识别。两次备份之间可以拔下。
+KindNasHint¦使用专用用户的网络文件夹 \\服务器\文件夹；不会映射为盘符。
+KindGoogleHint¦Google 云端硬盘桌面版的文件夹，例如 G:\我的云端硬盘\Backup。
+HowTitle¦如何复制？
+MirrorHint¦文件保持原样，可用资源管理器打开。更改和删除的文件会作为旧版本保留。
+FullHint¦每次都创建一个全新的完整压缩包。简单，但占用空间最多。
+IncrHint¦先创建一个完整压缩包，之后只保存自上次备份以来的更改。占用最小；恢复时需要完整压缩包及其后的所有压缩包。
+DiffHint¦先创建一个完整压缩包，之后保存自上一个完整压缩包以来的更改。恢复时需要完整压缩包和最后一个。
+VersionsMirror¦每个文件保留的旧版本数
+VersionsArchive¦保留的完整压缩包系列数
+WhenTitle¦何时运行？
+DriveScheduleHint¦“连接磁盘时”适用于外置磁盘。
+TargetNameHint¦可选；留空 = 方式和文件夹。
+ErrNoFolder¦请选择存放副本的文件夹。
+ErrNasPath¦网络文件夹以 \\ 开头，例如 \\nas\backup。
+ErrFullPath¦请输入完整路径，例如 D:\Backup。
+ErrVersions¦版本：1 到 1000 之间的数字。
+ErrDays¦天数：整数。
+ErrCompression¦压缩：0 到 9 之间的数字。
+ErrInterval¦分钟：整数。
+ErrTime¦时间格式为 HH:mm，例如 02:00。
+ErrDaysOfWeek¦请至少选择一天。
+RestoreTarget¦目标
+NoPoints¦此目标还没有恢复点 – 请先进行备份。
+SaveFailed¦无法保存设置：服务未运行，且此窗口无权写入该文件（请以管理员身份启动 MaxaBackup）。
+SelectPoint¦请选择一个恢复点。
+ThisComputer¦此电脑
+AddComputer¦添加电脑…
+RemoveComputer¦移除
+RemoteManagement¦远程管理…
+ConfirmRemoveComputer¦从列表中移除这台电脑吗？要再次管理它，需要重新配对。
+RemoteDown¦无法连接到 {0}
+UpdateTo¦更新到 v{0}
+ConfirmUpdate¦将 {0} 上的 MaxaBackup 从 v{1} 更新到 v{2} 吗？\n\n安装程序由 Maxa Soft 签名，运行前会在那台电脑上进行验证。{0} 上的服务会重新启动（约一分钟）；设置和副本保持不变。
+UpdateSending¦正在向 {0} 发送更新…
+UpdateStarted¦{0} 正在安装 v{1}。约一分钟后恢复连接。
+UpdateDone¦{0} 已更新到 v{1}。
+RemoteOk¦已连接到 {0}
+RemoteTitle¦远程管理
+RemoteIntro¦其他装有 MaxaBackup 的电脑可以管理此电脑的备份：任务、目标、历史记录和恢复。仅限已配对的电脑，仅限本地网络或 VPN，并使用加密连接。
+RemoteEnable¦允许其他电脑进行管理
+Port¦端口
+ApplyPort¦更改端口
+RemoteListening¦正在等待连接。此电脑的地址：{0}，端口 {1}。
+RemoteOff¦已关闭 – 其他电脑无法连接。
+RemoteStarting¦正在启动…
+Fingerprint¦此电脑的指纹：{0}
+Pairing¦配对电脑
+PairingHelp¦点击“显示配对码”（同时会开启远程管理），然后在另一台电脑的“添加电脑…”中输入配对码。配对码只能使用一次，3 天内有效，重启后仍可用；“结束配对”会使其失效。
+ShowCode¦显示配对码
+CloseCode¦结束配对
+CodeValidUntil¦有效期至 {0}
+PairedWith¦已与 {0} 配对。
+PairedComputers¦可以管理此电脑的电脑
+ColPaired¦配对时间
+ColLastSeen¦上次连接
+Close¦关闭
+ErrPort¦端口：1024 到 65535 之间的数字。
+AddComputerTitle¦添加要管理的电脑
+AddComputerHelp¦在另一台电脑上打开 MaxaBackup →“远程管理…”，将其开启并点击“显示配对码”。然后在这里输入它的地址和配对码。
+Address¦地址（IP 或电脑名称）
+PairingCode¦配对码
+ComputerName¦列表中的名称（可选）
+Pair¦配对
+Pairing…¦正在连接…
+ErrAddress¦请输入电脑的地址。
+ErrCode¦配对码由 12 个字母和数字组成，例如 ABCD-EFGH-JKLM。
+ChooseFolderOn¦选择 {0} 上的文件夹
+Up¦向上
+Go¦转到
+Choose¦选择
+NewFolder¦新建文件夹…
+NewFolderTitle¦新建文件夹
+NewFolderIn¦文件夹将创建在 {0} 中
+NewFolderDefault¦备份
+Create¦创建
+ErrFolderName¦此名称不能用于文件夹（不允许：\ / : * ? " < > |,末尾也不能是空格或句点）。
+Op.Backup¦备份
+Op.Verify¦检查副本
+Op.RestoreTest¦恢复测试
+Phase.Starting¦正在启动…
+Phase.Scanning¦正在文件夹中查找文件
+Phase.Copying¦正在复制新增和更改的文件（每个副本都会重新读取并比较）
+Phase.Cleaning¦正在移动已删除的文件并清理旧版本
+Phase.Reading¦正在读取要压缩的文件
+Phase.Archiving¦7-Zip 正在创建压缩包
+Phase.Testing¦7-Zip 正在测试新的压缩包
+Phase.Checking¦正在将压缩包与文件进行比较
+Phase.Verifying¦正在检查现有副本
+Phase.RestoreTest¦正在将几个文件恢复到临时文件夹并进行比较
+ProgressFound¦找到 {0} 个文件，{1}
+ProgressFiles¦文件 {0} / {1}
+ProgressBytes¦{0} / {1}
+ProgressElapsed¦已运行 {0}
+ProgressNothing¦没有需要复制的内容
+RemoteDesktop¦远程桌面
+DesktopTitle¦远程桌面 – {0}
+DesktopConnecting¦正在连接到 {0}…
+DesktopEnded¦远程桌面会话已结束。
+DesktopTooOld¦{0} 上的 MaxaBackup 版本较旧，没有远程桌面。请先更新它（开始界面上的“更新到 v…”）。
+Disconnect¦断开连接
+Connecting¦正在连接…
+WaitingCount¦{0} 个等待中
+TaskOff¦（已停用）
+NoFolders¦还没有文件夹
+NoTargetsShort¦还没有目标
+Never¦从未
+Today¦今天 {0}
+Tomorrow¦明天 {0}
+Yesterday¦昨天 {0}
+Sched.Manual¦手动
+Sched.Interval¦每 {0} 分钟
+Sched.Daily¦每天 {0}
+Sched.Weekly¦{0} {1}
+Sched.OnDriveConnected¦连接磁盘时
+Method.Mirror¦副本
+Method.FullArchive¦7z 完整
+Method.IncrementalArchive¦7z 增量
+Method.DifferentialArchive¦7z 差异
+ColWhat¦内容
+ColWhere¦位置
+ColWhen¦时间
+ColLast¦上次备份
+ColNext¦下次
+ColNow¦当前
+Run¦运行
+NoTasksHere¦此电脑上还没有任务。请点击“新建任务”。
+TasksHint¦点击任务可查看其磁盘。“编辑”可打开任务。
+GeneralSettings¦常规设置…
+GeneralTitle¦常规设置 – {0}
+GeneralIntro¦适用于此电脑的所有任务。任务也可以有自己的检查设置（任务的“检查”选项卡）。
+SaveTask¦保存
+RunTaskNow¦立即运行任务
+DeleteTaskBtn¦删除任务
+RunTargetNow¦立即运行此目标
+TabTargetsSchedule¦目标和计划
+TabChecks¦检查
+ChecksIntro¦服务检查此任务副本的频率：读取旧副本并进行比较，并将几个文件恢复到临时文件夹。
+ChecksZero¦0 = 从不。
+UseComputerDefault¦与常规设置相同（{0} 天）
+ConfirmSaveChanges¦任务有未保存的更改。要保存吗？
+ErrTaskName¦请为任务命名。
+ErrChecksDays¦天数必须是 0 到 3650 之间的整数。
+TaskOn¦位于 {0}
+QueuedTask¦任务已加入队列。进度显示在开始界面。
+NeedSaveTask¦点击“保存”以保留更改。
+Restoring¦正在恢复… 可能需要一些时间。
+DestinationKind.LocalFolder¦此电脑的磁盘
+DestinationKind.ExternalDrive¦外置磁盘
+DestinationKind.NetworkShare¦网络文件夹（NAS）
+DestinationKind.GoogleDrive¦Google 云端硬盘
+BackupMethod.Mirror¦文件副本（带旧版本）
+BackupMethod.FullArchive¦7-Zip:每次完整压缩
+BackupMethod.IncrementalArchive¦7-Zip:增量
+BackupMethod.DifferentialArchive¦7-Zip:差异
+ScheduleKind.Manual¦仅手动
+ScheduleKind.Interval¦每 N 分钟
+ScheduleKind.Daily¦每天
+ScheduleKind.Weekly¦选定的星期
+ScheduleKind.OnDriveConnected¦连接磁盘时
+RunStatus.Success¦✔ 成功
+RunStatus.Warning¦⚠ 警告
+RunStatus.Error¦✖ 错误
+RunStatus.Skipped¦– 已跳过
+DiskLine¦{0}：{1}，可用 {2}（已用 {3:0} %）
+DiskFits¦任务的文件夹约为 {0}：可用空间约可存放 {1} 个完整副本。
+DiskUnknown¦目前无法得知此磁盘的大小（无法访问）。
+DiskType.Fixed¦磁盘
+DiskType.Removable¦可移动磁盘
+DiskType.Network¦网络
+DiskType.CDRom¦CD/DVD
+DiskType.Ram¦内存盘
+FolderOnThisDisk¦此文件夹位于 {0}
+WizardTitle¦在 {0} 上新建任务
+WizStepName¦1. 名称
+WizStepFolders¦2. 文件夹
+WizStepTargets¦3. 目标
+WizStepChecks¦4. 检查
+WizStepSummary¦5. 摘要
+WizNameTitle¦此任务要保存什么？
+WizNameHint¦简短的名称，例如“财务”。副本存放在同名的文件夹中。
+WizFoldersTitle¦要备份哪些文件夹？
+WizFoldersHint¦添加 {0} 上的一个或多个文件夹。其中的所有内容都会保存，临时文件和垃圾文件除外。
+RemoveFolder¦移除
+Measuring¦正在测量文件夹大小…
+Measured¦{0} 个文件，{1}
+MeasuredIncomplete¦至少 {0} 个文件，{1} – 还有更多，全部统计耗时过长
+MeasureOld¦当 {0} 装有 MaxaBackup 0.4 或更高版本时才显示大小。
+WizTargetsTitle¦副本存放在哪里、如何创建、何时创建？
+WizTargetsHint¦请至少添加一个目标：位置、方式和计划。以后可以在任务窗口中添加更多目标。
+WizChecksTitle¦检查副本
+WizChecksHint¦每个新副本在备份后都会立即检查。这里设置的是：多久重新读取一次旧副本，并试着恢复几个文件。
+WizSummaryTitle¦核对并保存
+SumName¦任务
+SumFolders¦文件夹
+SumTargets¦目标
+SumChecks¦检查
+SumChecksValue¦旧副本每 {0} 天一次，恢复测试每 {1} 天一次
+SaveAndRun¦保存并立即运行
+ErrNoSources¦请至少添加一个文件夹。
+ErrNoTargets¦请至少添加一个目标。
+EditTargetShort¦更改…
+RemoveTargetShort¦移除
+Statistics¦统计
+StatsTitle¦统计 – {0}
+StOld¦此次运行由较旧的 MaxaBackup（0.4 之前）完成：只有基本数据。
+StWhen¦时间
+StDuration¦用时
+StTrigger¦启动方式
+StResult¦结果
+StSource¦任务的文件夹
+StSourceValue¦{0} 个文件，{1}
+StFiles¦本次运行的文件
+StFilesValue¦已复制 {0} · 未更改 {1} · 已移除 {2} · 已跳过 {3}
+StArchive¦压缩包文件
+StCompressionValue¦{0} → {1}（原大小的 {2:0} %）
+StSpeed¦速度
+StSpeedValue¦每秒 {0} · 每秒 {1} 个文件
+StPhases¦步骤
+StCpu¦处理器
+StCpuValue¦MaxaBackup + 7-Zip:平均 {0:0.#} %，最高 {1:0.#} %（{2} 个核心，处理器时间 {3:0.#} 秒）\n整台电脑：平均 {4:0.#} %，最高 {5:0.#} %
+StMemory¦内存
+StMemoryValue¦MaxaBackup + 7-Zip:最多 {0}\n整台电脑：最多使用 {1} %（共 {2}）
+StIo¦读取 / 写入
+StDest¦目标磁盘
+StDestValue¦可用空间：之前 {0}，之后 {1}（共 {2}）
+StDestFits¦约可再存放 {0} 个同样大小的压缩包
+StLargestFiles¦最大的文件
+StLargestFolders¦最大的文件夹
+StHistory¦此目标以前的运行
+StHistoryHint¦用时或大小突然增加可能表示有问题 – 或者有病毒正在加密文件。
+StColWhen¦时间
+StColTime¦用时
+StColSize¦大小
+StColFiles¦文件
+StSchedule¦按计划
+StDiskConnected¦连接磁盘时
+StByHand¦手动
+StByHandFrom¦从 {0} 手动启动
+StPeriodic¦定期检查
+StNoRun¦请先从列表中选择一次运行。
+PhaseShort.Starting¦启动
+PhaseShort.Scanning¦查找文件
+PhaseShort.Copying¦复制
+PhaseShort.Cleaning¦清理
+PhaseShort.Reading¦读取文件
+PhaseShort.Archiving¦7-Zip 压缩
+PhaseShort.Testing¦7-Zip 测试
+PhaseShort.Checking¦比较
+PhaseShort.Verifying¦检查副本
+PhaseShort.RestoreTest¦恢复测试
+Edit¦编辑
+Pause¦暂停
+Resume¦继续
+Paused¦已暂停
+PausedSince¦自 {0} 起已暂停。在您点击“继续”之前，此电脑的其他任务将等待。
+PauseDone¦{0}：已暂停
+ResumeDone¦{0}：继续运行
+NeedsUpdate¦{0} 上的 MaxaBackup 版本较旧，无法执行此操作。请先更新它。
+LeftWhole¦约剩 {0}（到 {1}）
+LeftStep¦此步骤：约剩 {0}；总时间在首次完整运行后才能得知
+LeftSoon¦即将完成…
+LeftUnknown¦剩余时间：正在计算…
+LeftShort¦剩余 {0}
+GaugeCpu¦处理器
+GaugeMemory¦内存
+MemoryOf¦{0} / {1}
+LoadOld¦在那台电脑更新后可见
+SelectTaskHint¦点击上方的任务，查看存放其副本的磁盘已用多少。
+DiskFreeOf¦可用 {0} / {1}
+DiskAsOf¦截至 {0}
+DiskUnknownShort¦目前无法访问
+DiskMeasuring¦正在测量…
+ProblemsTitle¦最近运行中的问题
+ProblemsNone¦最近的运行没有错误。
+ProblemSkipped¦已跳过的文件：{0}
+ProblemMore¦… 还有 {0} 个（任务的“历史记录”选项卡）
+NoHistoryYet¦此任务还没有进行过备份。
+# help, and the window since 0.6.0
+Help¦帮助
+Donate¦支持
+DonateText¦MaxaBackup 是免费的。如果它对您有用，您可以在它的页面上给予支持。
+About¦关于
+AboutText¦MaxaBackup {0} · Maxa Soft。包含 7-Zip(Igor Pavlov,GNU LGPL)。
+Website¦网站
+CheckUpdates¦检查更新
+UpdateChecking¦正在检查…
+UpToDate¦您使用的是最新版本（{0}）。
+UpdateInstalling¦正在安装新版本。此窗口将关闭；约一分钟后请重新打开 MaxaBackup。
+UpdateWaits¦新版本已准备就绪。没有备份或恢复在运行时会进行安装。
+UpdateFailed¦检查未成功。请稍后再试。
+H1_T¦MaxaBackup 的作用
+H1_B¦MaxaBackup 将您文件夹的副本保存在另一个磁盘、USB 磁盘、网络文件夹（NAS）或 Google 云端硬盘文件夹中。它按计划工作，即使没有人登录也能运行，因为工作由 Windows 服务完成。窗口只用于显示和设置，您可以将其关闭。\n每个新副本都会重新读取并与原文件比较。
+H2_T¦您的第一个任务
+H2_B¦点击“新建任务”，按照五个步骤操作：名称、文件夹、副本的存放位置、检查和摘要。“保存并立即运行”会马上创建第一个副本。\n以后要更改任务，请点击“编辑”或双击任务。删除任务不会删除它的副本。
+H3_T¦副本存放在哪里
+H3_B¦一个任务可以有多个目标，例如第二个磁盘和 NAS。\n此电脑的磁盘：可以防止误操作，但如果这个磁盘本身损坏就无济于事。\n外置磁盘：通过序列号识别，因此盘符可以改变。\n网络文件夹（NAS）：使用专用用户名且没有盘符，因此搜索盘符的病毒看不到它。对 NAS 来说过长的名称会在那里缩短；恢复时会还原完整名称。\nGoogle 云端硬盘：此电脑上 Google 云端硬盘程序的文件夹。\nU 盘：只能作为额外的副本，绝不能作为唯一的副本；它可能毫无预兆地损坏。\n复制到外置磁盘后，请将其拔下并存放在别处：这样病毒和火灾都无法波及它。
+H4_T¦如何复制
+H4_B¦文件副本：文件保持原样，可在资源管理器中打开。更改和删除的文件会作为旧版本保留。\n7-Zip 完整：每次都创建一个全新的完整压缩包。\n7-Zip 增量：先创建一个完整压缩包，之后只保存自上次备份以来的更改。占用最小。\n7-Zip 差异：先创建一个完整压缩包，之后保存自该完整压缩包以来的所有更改。恢复时只需要两个文件。\n压缩级别越高，需要的时间和内存越多。照片、视频和 PDF 用 1 就够了。压缩包可以设置密码；没有密码，包括我们在内的任何人都无法打开它。\n在其他程序中打开的文件会从 Windows 在备份期间创建的快照中读取。这适用于使用 NTFS 或 ReFS 的内置和外置磁盘；其他情况下直接读取文件。该复选框位于目标的设置中。
+H5_T¦计划和排除项
+H5_B¦每个目标都有自己的计划：手动、每 N 分钟、每天、选定的星期，或连接外置磁盘时。因电脑关机而错过的运行会在下次开机后开始。\n任务依次运行。临时文件会被跳过；在“文件夹”选项卡中，您可以添加自定义规则和大小限制。
+H6_T¦开始界面
+H6_B¦每台电脑都与其任务一起显示。“运行”立即启动任务。“暂停”使其暂时停止，“继续”从同一位置接着运行；在此期间，该电脑的其他任务会等待。任务运行时，您可以看到步骤、百分比和剩余时间。\n下方的仪表显示处理器和内存。点击任务可以查看存放其副本的磁盘已用多少，以及最近运行中出了什么问题；这些文字可以复制。\n再下面是电脑的磁盘。新磁盘会自动出现。消失的内置磁盘或网络位置会以红色显示，直到它恢复，或您用 ✕ 将其从列表中删除。外置磁盘和 U 盘仅在连接时显示。
+H7_T¦检查
+H7_B¦无法读取的副本比没有副本更糟，因为您会依赖它。因此，除了检查每个新副本之外，MaxaBackup 还会不时重新读取旧副本，并试着恢复几个文件。所有任务的检查频率在“常规设置…”中设置，单个任务则在其“检查”选项卡中设置。
+H8_T¦恢复文件
+H8_B¦打开任务，在“恢复”选项卡中选择目标和时间点，然后点击“恢复到文件夹…”。文件会放入您选择的文件夹，绝不会覆盖原文件。如果只想恢复一部分，请输入其路径的开头。\n没有 MaxaBackup 也可以：文件副本可在资源管理器中打开（“current”文件夹），压缩包可用 7-Zip 打开。
+H9_T¦历史记录和统计
+H9_B¦任务的“历史记录”选项卡列出每次运行及其消息。“统计”显示每个步骤的用时、大小和速度、所用的处理器和内存、前后的可用空间、最大的文件和文件夹，以及以前的运行。大小或用时突然增加可能表示有问题，甚至是有病毒正在加密文件。
+H10_T¦管理其他电脑
+H10_B¦您可以在一个窗口中管理其他电脑（例如服务器）上的 MaxaBackup。\n1. 在另一台电脑上：“远程管理…”和“显示配对码”。\n2. 在这里：“添加电脑…”，输入它的地址和配对码。\n之后它的任务会显示在这里，“远程桌面”会显示它的屏幕；那个屏幕上会有红色横条说明谁已连接。仅在本地网络或通过 VPN 时有效，且仅限已配对的电脑之间。
+H11_T¦更新
+H11_B¦MaxaBackup 会自动静默更新。服务每天向 maxasoft.app 询问一次是否有新版本；只发送程序的名称和版本。只有带有 Maxa Soft 签名的文件才会安装，并且绝不会在备份或恢复运行时，或您在窗口中操作时安装。如果新版本无法启动，会恢复到以前的版本。设置和副本保持不变。\n点击下方的“检查更新”可以立即检查。
+H13_T¦出现问题时
+H13_B¦“服务：未运行”：打开 Windows 的“服务”程序并启动 MaxaBackup，或重新启动电脑。\n“已跳过的文件”：文件被其他程序占用或没有权限；如果能够读取，下次运行时会复制。\n“文件在压缩过程中被更改”：有人正在使用它；下次会重新处理。最好选择没有人工作的时间。\n“磁盘已满”：在目标中保留较少的版本或压缩包。\n无法连接到另一台电脑：请检查它是否已开机、那里是否已开启远程管理，以及您是否在同一网络或 VPN 中。\n请不时亲自恢复一个文件：只有这样您才能确定备份有效。
+H12_T¦磁盘、RAID 和邮件
+H12_B¦MaxaBackup 每天查看一次电脑的磁盘以及由 Windows 创建的 RAID。“磁盘”按钮上的指示灯在未发现问题时为绿色，警告时为黄色，有问题时为红色；点击它可以查看是什么问题以及该怎么做。\n它会记住以前的状态：缺失的磁盘或已不存在的镜像也会报告。\nWindows 不显示的内容，例如 NAS 内的磁盘或由控制器创建的 RAID，会列为不可见；这并不表示它们正常。\n在“常规设置…”中可以开启“邮件通知…”：当备份失败或磁盘有问题时发送邮件。关机的电脑无法发送邮件，所以请不时查看一下窗口。\n邮件会用简单的语言说明出了什么问题以及要检查什么。在那里您还可以选择：当计划任务太久没有成功备份时发送邮件，以及在您设定的时间发送每日报告。
+Disks¦磁盘
+DisksTitle¦磁盘 – {0}
+DisksGood¦未发现问题。
+DisksNotYet¦尚未检查磁盘。
+DisksChecked¦检查时间 {0}
+DisksCheckNow¦立即检查
+DisksKnown¦我已知道
+DisksKnownMark¦（您已知道）
+DisksRaid¦Windows 的 RAID
+DisksNoRaid¦Windows 在这里没有 RAID。
+DisksNotVisible¦从这里看不到的内容
+DiskOk¦正常
+DiskAttention¦需要注意
+DiskNoData¦无法读取状态
+DiskCounters¦已替换扇区 {0}，不可读 {1}，连接错误 {2}
+ArrayState.Good¦正常
+ArrayState.Rebuilding¦正在复制
+ArrayState.Degraded¦没有备用
+ArrayState.Failed¦已损坏
+ArrayState.Unknown¦未知
+MailButton¦邮件通知…
+MailTitle¦邮件通知 – {0}
+MailIntro¦当备份失败或磁盘有问题时会收到邮件。邮件由那台电脑直接通过您自己的邮箱账户发送。Gmail 等许多邮箱要求使用在账户中创建的“应用专用密码”，而不是平常的密码。
+MailEnabled¦发送邮件通知
+MailServer¦发件服务器（例如 smtp.gmail.com）
+MailPort¦端口（通常为 587）
+MailTls¦加密连接（TLS）
+MailUser¦用户名
+MailPassword¦密码
+MailFrom¦发件人（留空 = 用户名）
+MailTo¦收件人
+MailWhen¦发送时机
+NotifyLevel.ErrorsOnly¦错误和磁盘问题
+NotifyLevel.ErrorsAndWarnings¦备份带有警告完成时也发送
+NotifyLevel.Always¦每次备份后
+MailTest¦发送测试邮件
+MailTestOk¦已发送。请查看收件箱，也请查看垃圾邮件。
+MailTesting¦正在发送…
+MailLastError¦上一封邮件未能发送：{0}
+MailNoServer¦请输入发件服务器。
+MailBadPort¦端口是 1 到 65535 之间的数字。
+MailNoTo¦请在“收件人”中输入有效地址。
+MailNoFrom¦请在“发件人”中输入有效地址。
+MailPasswordAgain¦服务器已更改：请重新输入密码。
+MailDaily¦每天发送简短报告，即使一切正常
+MailDailyTime¦时间（hh:mm）
+MailLate¦当计划任务在这么多小时内没有成功备份时发出警告（0 = 从不）
+MailBadHours¦小时数是 0 到 8760 之间的数字。
+DiskGone¦缺失
+DiskNobody¦无人登录
+DiskReachable¦可访问
+DiskSeen¦上次出现：{0}
+DiskForget¦从列表中删除
+DiskForgetAsk¦从列表中删除 {0} 吗？磁盘上的内容不会改变。如果再次连接，它会重新出现。
+Storage.Unknown¦磁盘
+Storage.Internal¦内置磁盘
+Storage.External¦外置磁盘
+Storage.Flash¦U 盘
+Storage.Network¦网络位置
+Storage.Other¦云端或虚拟磁盘
+FlashTitle¦U 盘
+FlashWarning¦U 盘不是存放备份的安全位置。它可能毫无预兆地损坏，也容易丢失。请只将它用作额外的副本，并把主要副本存放在其他磁盘或网络上。
+FlashOther¦选择其他位置
+FlashGo¦继续使用 U 盘
+OnlyFlash¦⚠ 仅在 U 盘上
+ExternalAdvice¦复制完成后，请拔下磁盘并存放在别处。
+# service: findings, mails, messages
+disk.failing¦磁盘 {0} 报告它即将损坏。
+disk.failing.do¦请立即在另一个磁盘上创建新的备份，并更换此磁盘。
+disk.bad¦磁盘 {0} 有 {1} 个无法读取的扇区。
+disk.bad.do¦部分文件可能已经损坏。请检查您的副本，并计划更换磁盘。
+disk.warning¦Windows 对磁盘 {0} 发出了警告。
+disk.warning.do¦请确保其文件在另一个磁盘上有副本，并留意它的状态。
+disk.realloc¦磁盘 {0} 已用备用扇区替换了 {1} 个老化扇区。
+disk.realloc.do¦它仍可使用。如果数字继续增加，请更换磁盘。
+disk.cable¦磁盘 {0} 的连接出现了 {1} 个新错误。
+disk.cable.do¦通常是线缆的问题：请关闭电脑，将线缆插紧或更换。
+disk.missing¦磁盘 {0} 已不存在。
+disk.missing.do¦如果是您自己取下的，请点击“我已知道”。否则请检查线缆：它可能已损坏。
+raid.degraded¦RAID {0} 正在没有备用的情况下工作：其中一个磁盘已脱离。
+raid.degraded.do¦您的文件还在，但再次发生故障时就会丢失。请立即备份并更换损坏的磁盘。
+raid.failed¦RAID {0} 已损坏。
+raid.failed.do¦请不要向其写入任何内容。请从其他磁盘上的副本恢复文件，或咨询专业人员。
+raid.rebuilding¦RAID {0} 正在复制到一个磁盘。
+raid.rebuilding.do¦完成之前没有备用。请不要关闭电脑；这可能需要好几个小时。
+raid.gone¦RAID {0} 已不存在。
+raid.gone.do¦文件只在一个磁盘上。如果是您自己取消了 RAID，请点击“我已知道”；否则请让人重新设置。
+raid.split¦{0} 是一个已拆分镜像的两半。
+raid.split.do¦只有其中一半有最新的文件，而且已不再镜像。请重新设置镜像（这会清除旧的一半），或点击“我已知道”。
+disk.unused¦{0} 上有一个没有盘符且无人使用的卷。
+disk.unused.do¦它可以用来存放您的副本。请先查看上面是否有旧文件。
+copy.samedisk¦{0} 仅有的副本（任务“{1}”）在同一个磁盘上。
+copy.samedisk.do¦磁盘损坏时两者都会丢失。请在其他磁盘或 NAS 上添加目标。
+note.disks¦无法读取此电脑的磁盘。
+note.arrays¦无法读取 Windows 在这里是否有 RAID。
+note.smart¦无法读取磁盘 {0} 的状态。
+note.controller¦有一个 RAID 控制器。由它创建的 RAID 只能在其制造商的程序中看到。
+note.nas¦从这里看不到 NAS({0})内的磁盘。请在它自己的页面上查看，并在那里开启邮件通知。
+mail.disk¦{0}：请检查磁盘
+mail.disk.intro¦MaxaBackup 在电脑 {0} 上发现了以下情况：
+mail.failed¦{0}：备份“{1}”失败
+mail.warned¦{0}：备份“{1}”完成，但有警告
+mail.ok¦{0}：备份“{1}”成功
+mail.run¦目标：{0}\n开始时间：{1}\n已复制文件：{2}，已跳过：{3}
+mail.more¦… 还有 {0} 个。全部内容都在任务的历史记录中。
+mail.quiet¦如果情况持续，您每天会收到一封相关邮件。
+mail.test¦{0}：测试邮件
+mail.test.body¦{0} 上的 MaxaBackup 邮件通知工作正常。
+Msg.Cancelled¦在完成前已停止（服务停止、更新或重新启动）。
+Msg.Denied¦{f}：访问被拒绝
+Msg.NoFolder¦{f}：无法创建存放副本的文件夹
+Msg.NotFound¦{f}：找不到文件
+Msg.InUse¦{f}：已在其他程序中打开
+Msg.BadName¦{f}：那里不接受此名称（通常是因为太长）
+Msg.Full¦{f}：磁盘已满
+Msg.Changed¦{f}：复制过程中被更改；下次会重新处理
+Msg.NoMatch¦{f}：与 {a} 中的记录不符
+Msg.Differs¦{f}：压缩包中的内容与原文件不同
+Msg.Missing¦{f}：副本中缺失
+Msg.Damaged¦{f}：副本已损坏
+Msg.NoDisk¦外置磁盘未连接。
+Msg.NoServer¦无法连接到 {p}:{m}
+Msg.NoPlace¦无法访问存放副本的位置：{p}
+Msg.NoPlace.do¦请检查此磁盘或网络文件夹是否存在并已开启，以及任务中的路径是否正确。
+Msg.PlaceDenied¦对存放副本位置的访问被拒绝：{p}
+Msg.PlaceDenied.do¦请检查目标的用户名和密码，以及其对此文件夹的权限。
+Msg.PlaceFull¦存放副本的磁盘已满。
+Msg.PlaceFull.do¦请释放空间、在任务中保留较少的版本，或选择更大的磁盘。
+Msg.NoDisk.do¦请连接磁盘并重新开始备份。
+Msg.NoServer.do¦请检查网络设备是否已开启并连接到网络，以及目标的用户名和密码。
+Msg.NoGoogle¦Google 云端硬盘的文件夹不存在：{p}
+Msg.NoGoogle.do¦请检查 Google 云端硬盘桌面版是否正在运行并已登录。
+Msg.NoSource¦要备份的文件夹不存在：{p}
+Msg.NoSource.do¦请检查它是否被移动或重命名，或其磁盘是否缺失，然后更正任务。
+Msg.FolderUnread¦{f}：无法读取文件夹
+Msg.NothingToArchive¦没有可压缩的内容：文件夹中没有任何文件可以读取。
+Msg.NoSources¦任务没有要备份的文件夹。
+Msg.BadArchive¦新的压缩包未通过检查，因此没有保留。
+Msg.BadArchive.do¦请重新开始备份。如果再次发生，请检查存放副本的磁盘。
+Msg.Damaged.do¦请重新开始备份，并检查存放副本的磁盘。
+mail.check¦需要检查的内容：
+mail.late¦{0}：很久没有成功的备份
+mail.late.intro¦电脑 {0} 上的以下备份本应完成，但没有完成：
+mail.late.last¦上次成功：{0}。
+mail.late.never¦从未成功过。
+mail.late.do¦请打开 MaxaBackup，选择该任务，并查看窗口底部的问题。
+mail.day.good¦{0}：一切正常
+mail.day.bad¦{0}：问题 – {1}
+mail.day.intro¦电脑 {0} 的每日报告，{1}
+mail.day.none¦还没有备份
+mail.day.run.Success¦上次备份：{0}，成功。
+mail.day.run.Warning¦上次备份：{0}，有警告。
+mail.day.run.Error¦上次备份：{0}，失败。
+mail.day.run.Skipped¦上次备份：{0}，未执行 – 磁盘未连接。
+mail.day.check¦{0} 对副本的检查发现了错误。
+mail.day.free¦那里的可用空间：{0} / {1}
+mail.day.disks.good¦✔ 电脑的磁盘：未发现问题。
+mail.day.disks.unknown¦– 尚未检查电脑的磁盘。
+mail.day.end¦此报告每天发送。如果某天没有收到，请检查 {0} 是否已开机并连接到互联网。
+# the bar of the remote desktop
+Red.From¦远程连接来自
+Red.Stop¦断开连接

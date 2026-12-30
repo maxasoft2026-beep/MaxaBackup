@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="256" height="256">
+  <!-- MaxaBackup icon: "M in a round arrow" (Maxa Soft). make-icon.ps1 draws the same for the .ico -->
+  <rect x="4" y="4" width="92" height="92" rx="20" fill="#1F6FB2"/>
+  <path d="M73 31 A30 30 0 1 1 50 20" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M47 9 L62 20 L47 31 Z" fill="#fff"/>
+  <path d="M36 63 V39 L50 53 L64 39 V63" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

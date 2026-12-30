@@ -1,0 +1,557 @@
+# key¦text. \n is a new line (not after another \, as in \\nas), {0} is a value. The same keys in the same order in every language.
+# window
+NewTask¦Új feladat
+TaskName¦A feladat neve
+Enabled¦Bekapcsolva
+Save¦Beállítások mentése
+TabFolders¦Mappák
+TabRestore¦Visszaállítás
+TabHistory¦Előzmények
+Sources¦Mentendő mappák
+AddFolder¦Mappa hozzáadása…
+Remove¦Eltávolítás
+Exclusions¦Kizárások
+UseDefaults¦Ideiglenes fájlok kihagyása (Office ideiglenes fájljai, Thumbs.db, Temp, node_modules, bin, obj …)
+Patterns¦Saját szabályok, soronként egy (pl. *.iso, Archívum 2015/, Projektek/*/bin/)
+MaxSize¦Ennél nagyobb fájlok kihagyása (MB, üres = nincs korlát)
+Targets¦Célok: hová és hogyan másolódik ez a feladat. Egy feladatnak több célja is lehet, különböző módszerekkel.
+AddTarget¦Cél hozzáadása
+VerifyNow¦Másolatok ellenőrzése most
+ColName¦Név
+ColPlace¦Hely
+ColPath¦Mappa
+ColMethod¦Módszer
+ColVersions¦Verziók
+ColSchedule¦Ütemezés
+TargetName¦A cél neve
+Folder¦A másolatok mappája
+Browse¦Tallózás…
+Method¦Módszer
+DeletedDays¦Törölt fájlok megőrzése (nap)
+FullEvery¦Új teljes archívum ennyi naponta
+Compression¦Tömörítés 0–9
+ArchivePassword¦Az archívum jelszava (nem kötelező)
+NasUser¦NAS-felhasználó
+NasPassword¦NAS-jelszó
+PasswordSaved¦(mentve – módosításhoz írjon be újat)
+Serial¦A lemez sorozatszáma
+DetectSerial¦Beolvasás a mappa lemezéről
+Every¦Gyakoriság (perc)
+At¦Időpont (HH:mm)
+Days¦Napok
+Snapshot¦Megnyitott fájlok másolása (Windows-pillanatkép)
+RestorePoints¦Visszaállítási pontok
+RestoreTo¦Visszaállítás mappába…
+RestoreFilter¦Csak az így kezdődő útvonalak (nem kötelező, pl. Könyvelés/2026/)
+RestoreHelp¦A fájlok a kiválasztott mappába kerülnek vissza, soha nem az eredetiek helyére.
+Refresh¦Frissítés
+ColTime¦Idő
+ColTask¦Feladat
+ColTarget¦Cél
+ColOperation¦Művelet
+ColResult¦Eredmény
+ColCopied¦Másolva
+Language¦Nyelv
+VerifyEvery¦Régi másolatok ellenőrzése ennyi naponta
+RestoreTestEvery¦Visszaállítási próba ennyi naponta
+SevenZip¦7-Zip (üres = mellékelt)
+ServiceOk¦Szolgáltatás: fut
+ServiceDown¦Szolgáltatás: nem fut – az ütemezett mentések nem készülnek el
+Saved¦A beállítások mentve.
+SavedNoService¦A beállítások a fájlba mentve; a szolgáltatás nem fut.
+Queued¦Elindítva. Az eredményt az Előzményekben találja.
+SelectTarget¦Először válasszon célt.
+ConfirmDelete¦Törli ezt a feladatot? A már elkészült másolatok nem törlődnek.
+NewTaskName¦Új feladat
+RestoreDone¦A visszaállítás befejeződött
+EditTarget¦Módosítás…
+TargetsHint¦A módosításhoz kattintson duplán egy sorra.
+NoTargets¦Még nincs cél. Nyomja meg a „Cél hozzáadása” gombot, és válassza ki, hová, hogyan és mikor másolódjon ez a feladat.
+StepWhere¦1. Hová
+StepHow¦2. Hogyan
+StepWhen¦3. Mikor
+Back¦‹ Vissza
+Next¦Tovább ›
+OkTarget¦OK
+Cancel¦Mégse
+WhereTitle¦Hová kerüljenek a másolatok?
+KindLocalHint¦A számítógép másik lemeze vagy partíciója, pl. D:\Backup.
+KindExternalHint¦USB-lemez; a sorozatszáma alapján ismeri fel, nem a betűjele alapján. A mentések között leválasztható.
+KindNasHint¦Hálózati mappa \\kiszolgáló\mappa saját felhasználóval; nem kap meghajtóbetűjelet.
+KindGoogleHint¦Az asztali Google Drive mappája, pl. G:\Saját meghajtó\Backup.
+HowTitle¦Hogyan másolódjon?
+MirrorHint¦A fájlok eredeti formájukban; a Fájlkezelővel megnyithatók. A módosított és törölt fájlok verzióként megmaradnak.
+FullHint¦Minden alkalommal egy teljesen új archívum. Egyszerű, de ez foglalja a legtöbb helyet.
+IncrHint¦Egy teljes archívum, majd csak az utolsó mentés óta történt változások. A legkisebb; a visszaállításhoz a teljes és az összes utána következő kell.
+DiffHint¦Egy teljes archívum, majd az utolsó teljes óta történt változások. A visszaállításhoz a teljes és az utolsó kell.
+VersionsMirror¦Fájlonként megőrzött régi verziók
+VersionsArchive¦Megőrzött teljes archívumsorozatok
+WhenTitle¦Mikor fusson?
+DriveScheduleHint¦„A lemez csatlakoztatásakor” külső lemezhez való.
+TargetNameHint¦Nem kötelező; üres = módszer és mappa.
+ErrNoFolder¦Válassza ki a másolatok mappáját.
+ErrNasPath¦A hálózati mappa így kezdődik: \\, pl. \\nas\backup.
+ErrFullPath¦Adja meg a teljes útvonalat, pl. D:\Backup.
+ErrVersions¦Verziók: szám 1 és 1000 között.
+ErrDays¦Napok: egész szám.
+ErrCompression¦Tömörítés: szám 0 és 9 között.
+ErrInterval¦Perc: egész szám.
+ErrTime¦Időpont HH:mm alakban, pl. 02:00.
+ErrDaysOfWeek¦Válasszon legalább egy napot.
+RestoreTarget¦Cél
+NoPoints¦Ehhez a célhoz még nincs visszaállítási pont – először készítsen mentést.
+SaveFailed¦A beállításokat nem sikerült menteni: a szolgáltatás nem fut, és az ablaknak nincs joga írni a fájlt (indítsa a MaxaBackup programot rendszergazdaként).
+SelectPoint¦Válasszon visszaállítási pontot.
+ThisComputer¦Ez a számítógép
+AddComputer¦Számítógép hozzáadása…
+RemoveComputer¦Eltávolítás
+RemoteManagement¦Távoli kezelés…
+ConfirmRemoveComputer¦Eltávolítja ezt a számítógépet a listából? Ha újra kezelni szeretné, ismét párosítani kell.
+RemoteDown¦Nincs kapcsolat: {0}
+UpdateTo¦Frissítés erre: v{0}
+ConfirmUpdate¦Frissíti a MaxaBackup programot itt: {0}, v{1} verzióról v{2} verzióra?\n\nA telepítőt a Maxa Soft írta alá, és indítás előtt ott is ellenőrzi a program. A szolgáltatás itt: {0} újraindul (körülbelül egy perc); a beállítások és a másolatok megmaradnak.
+UpdateSending¦A frissítés küldése ide: {0}…
+UpdateStarted¦{0} telepíti a v{1} verziót. A kapcsolat körülbelül egy perc múlva helyreáll.
+UpdateDone¦{0} frissítve a v{1} verzióra.
+RemoteOk¦Kapcsolódva: {0}
+RemoteTitle¦Távoli kezelés
+RemoteIntro¦A MaxaBackup programot használó más számítógépek kezelhetik ennek a számítógépnek a mentéseit: feladatok, célok, előzmények és visszaállítás. Csak párosított számítógépek, csak a helyi hálózatból vagy VPN-ről, titkosított kapcsolaton.
+RemoteEnable¦Kezelés engedélyezése más számítógépekről
+Port¦Port
+ApplyPort¦Port módosítása
+RemoteListening¦Várakozás kapcsolatokra. A számítógép címe: {0}, port: {1}.
+RemoteOff¦Kikapcsolva – más számítógép nem tud kapcsolódni.
+RemoteStarting¦Indítás…
+Fingerprint¦A számítógép ujjlenyomata: {0}
+Pairing¦Számítógép párosítása
+PairingHelp¦Nyomja meg a „Párosítási kód megjelenítése” gombot (ez a távoli kezelést is bekapcsolja), és írja be a kódot a másik számítógépen itt: „Számítógép hozzáadása…”. A kód egyszer használható, 3 napig, újraindítás után is; a „Párosítás lezárása” érvényteleníti.
+ShowCode¦Párosítási kód megjelenítése
+CloseCode¦Párosítás lezárása
+CodeValidUntil¦Érvényes eddig: {0}
+PairedWith¦Párosítva ezzel: {0}.
+PairedComputers¦Számítógépek, amelyek ezt kezelhetik
+ColPaired¦Párosítva
+ColLastSeen¦Utolsó kapcsolat
+Close¦Bezárás
+ErrPort¦Port: szám 1024 és 65535 között.
+AddComputerTitle¦Kezelendő számítógép hozzáadása
+AddComputerHelp¦A másik számítógépen nyissa meg: MaxaBackup → „Távoli kezelés…”, kapcsolja be, és nyomja meg a „Párosítási kód megjelenítése” gombot. Ezután írja be ide a címét és a kódot.
+Address¦Cím (IP vagy számítógépnév)
+PairingCode¦Párosítási kód
+ComputerName¦Név a listában (nem kötelező)
+Pair¦Párosítás
+Pairing…¦Kapcsolódás…
+ErrAddress¦Írja be a számítógép címét.
+ErrCode¦A kód 12 betűből és számjegyből áll, pl. ABCD-EFGH-JKLM.
+ChooseFolderOn¦Válasszon mappát itt: {0}
+Up¦Fel
+Go¦Ugrás
+Choose¦Kiválasztás
+NewFolder¦Új mappa…
+NewFolderTitle¦Új mappa
+NewFolderIn¦A mappa itt jön létre: {0}
+NewFolderDefault¦Mentés
+Create¦Létrehozás
+ErrFolderName¦Ez a név nem használható mappához (nem megengedett: \ / : * ? " < > |, szóköz vagy pont a végén).
+Op.Backup¦Mentés
+Op.Verify¦A másolatok ellenőrzése
+Op.RestoreTest¦Visszaállítási próba
+Phase.Starting¦Indítás…
+Phase.Scanning¦Fájlok keresése a mappákban
+Phase.Copying¦Új és módosított fájlok másolása (minden másolatot visszaolvas és összehasonlít)
+Phase.Cleaning¦Törölt fájlok áthelyezése és régi verziók eltávolítása
+Phase.Reading¦Az archívumba kerülő fájlok olvasása
+Phase.Archiving¦A 7-Zip elkészíti az archívumot
+Phase.Testing¦A 7-Zip ellenőrzi az új archívumot
+Phase.Checking¦Az archívum összehasonlítása a fájlokkal
+Phase.Verifying¦A meglévő másolatok ellenőrzése
+Phase.RestoreTest¦Néhány fájl visszaállítása ideiglenes mappába és összehasonlítása
+ProgressFound¦{0} fájl található, {1}
+ProgressFiles¦fájl: {0} / {1}
+ProgressBytes¦{0} / {1}
+ProgressElapsed¦eltelt idő: {0}
+ProgressNothing¦nincs mit másolni
+RemoteDesktop¦Távoli asztal
+DesktopTitle¦Távoli asztal – {0}
+DesktopConnecting¦Kapcsolódás: {0}…
+DesktopEnded¦A távoli asztali munkamenet véget ért.
+DesktopTooOld¦Ezen a gépen régebbi MaxaBackup van, távoli asztal nélkül: {0}. Először frissítse („Frissítés erre: v…” a kezdőképernyőn).
+Disconnect¦Kapcsolat bontása
+Connecting¦Kapcsolódás…
+WaitingCount¦{0} várakozik
+TaskOff¦(kikapcsolva)
+NoFolders¦még nincs mappa
+NoTargetsShort¦még nincs cél
+Never¦soha
+Today¦ma {0}
+Tomorrow¦holnap {0}
+Yesterday¦tegnap {0}
+Sched.Manual¦kézzel
+Sched.Interval¦{0} percenként
+Sched.Daily¦naponta {0}
+Sched.Weekly¦{0} {1}
+Sched.OnDriveConnected¦a lemez csatlakoztatásakor
+Method.Mirror¦Másolat
+Method.FullArchive¦7z teljes
+Method.IncrementalArchive¦7z növekményes
+Method.DifferentialArchive¦7z különbségi
+ColWhat¦Mit
+ColWhere¦Hová
+ColWhen¦Mikor
+ColLast¦Utolsó mentés
+ColNext¦Következő
+ColNow¦Most
+Run¦Futtatás
+NoTasksHere¦Ezen a számítógépen még nincs feladat. Nyomja meg az „Új feladat” gombot.
+TasksHint¦Kattintson egy feladatra a lemeze megtekintéséhez. A „Szerkesztés” megnyitja.
+GeneralSettings¦Általános beállítások…
+GeneralTitle¦Általános beállítások – {0}
+GeneralIntro¦Ezek a számítógép összes feladatára érvényesek. Egy feladatnak saját ellenőrzései is lehetnek (a feladat „Ellenőrzések” lapja).
+SaveTask¦Mentés
+RunTaskNow¦A feladat futtatása most
+DeleteTaskBtn¦A feladat törlése
+RunTargetNow¦Ennek a célnak a futtatása most
+TabTargetsSchedule¦Célok és ütemezés
+TabChecks¦Ellenőrzések
+ChecksIntro¦Milyen gyakran ellenőrizze a szolgáltatás a feladat másolatait: beolvassa és összehasonlítja a régi másolatokat, és néhány fájlt visszaállít egy ideiglenes mappába.
+ChecksZero¦0 = soha.
+UseComputerDefault¦Az általános beállítások szerint ({0} nap)
+ConfirmSaveChanges¦A feladatnak nem mentett módosításai vannak. Menti őket?
+ErrTaskName¦Adjon nevet a feladatnak.
+ErrChecksDays¦A napok száma 0 és 3650 közötti egész szám legyen.
+TaskOn¦itt: {0}
+QueuedTask¦A feladat a várólistán van. Az állapota a kezdőképernyőn látható.
+NeedSaveTask¦A módosítás megőrzéséhez nyomja meg a „Mentés” gombot.
+Restoring¦Visszaállítás… ez eltarthat egy ideig.
+DestinationKind.LocalFolder¦Ennek a számítógépnek a lemeze
+DestinationKind.ExternalDrive¦Külső lemez
+DestinationKind.NetworkShare¦Hálózati mappa (NAS)
+DestinationKind.GoogleDrive¦Google Drive
+BackupMethod.Mirror¦A fájlok másolata (verziókkal)
+BackupMethod.FullArchive¦7-Zip: minden alkalommal teljes archívum
+BackupMethod.IncrementalArchive¦7-Zip: növekményes
+BackupMethod.DifferentialArchive¦7-Zip: különbségi
+ScheduleKind.Manual¦Csak kézzel
+ScheduleKind.Interval¦N percenként
+ScheduleKind.Daily¦Minden nap
+ScheduleKind.Weekly¦A hét kiválasztott napjain
+ScheduleKind.OnDriveConnected¦A lemez csatlakoztatásakor
+RunStatus.Success¦✔ Sikeres
+RunStatus.Warning¦⚠ Figyelmeztetés
+RunStatus.Error¦✖ Hiba
+RunStatus.Skipped¦– Kihagyva
+DiskLine¦{0}: {1}, szabad {2} (foglalt: {3:0} %)
+DiskFits¦A feladat mappái körülbelül {0} méretűek: a szabad hely körülbelül {1} teljes másolatra elég.
+DiskUnknown¦A lemez mérete most nem ismert (nem érhető el).
+DiskType.Fixed¦lemez
+DiskType.Removable¦cserélhető lemez
+DiskType.Network¦hálózat
+DiskType.CDRom¦CD/DVD
+DiskType.Ram¦RAM-lemez
+FolderOnThisDisk¦A mappa helye: {0}
+WizardTitle¦Új feladat itt: {0}
+WizStepName¦1. Név
+WizStepFolders¦2. Mappák
+WizStepTargets¦3. Hová
+WizStepChecks¦4. Ellenőrzések
+WizStepSummary¦5. Összegzés
+WizNameTitle¦Mit őrizzen meg ez a feladat?
+WizNameHint¦Rövid név, pl. „Könyvelés”. A másolatok egy ugyanilyen nevű mappába kerülnek.
+WizFoldersTitle¦Mely mappákról készüljön mentés?
+WizFoldersHint¦Adjon hozzá egy vagy több mappát erről a gépről: {0}. Minden tartalmuk megmarad, az ideiglenes és felesleges fájlok kivételével.
+RemoveFolder¦Eltávolítás
+Measuring¦A mappák mérése…
+Measured¦{0} fájl, {1}
+MeasuredIncomplete¦legalább {0} fájl, {1} – ennél több van, az összes megszámlálása túl sokáig tartott
+MeasureOld¦A méret akkor látható, ha ezen a gépen MaxaBackup 0.4 vagy újabb van: {0}.
+WizTargetsTitle¦Hová, hogyan és mikor készüljenek a másolatok?
+WizTargetsHint¦Adjon hozzá legalább egy célt: helyet, módszert és ütemezést. Később a feladat ablakában továbbiakat is hozzáadhat.
+WizChecksTitle¦A másolatok ellenőrzése
+WizChecksHint¦Minden új másolatot mindig ellenőriz a program közvetlenül a mentés után. Itt azt állíthatja be, milyen gyakran olvassa újra a régebbi másolatokat, és állítson vissza próbaképpen néhány fájlt.
+WizSummaryTitle¦Áttekintés és mentés
+SumName¦Feladat
+SumFolders¦Mappák
+SumTargets¦Célok
+SumChecks¦Ellenőrzések
+SumChecksValue¦régebbi másolatok {0} naponta, visszaállítási próba {1} naponta
+SaveAndRun¦Mentés és futtatás most
+ErrNoSources¦Adjon hozzá legalább egy mappát.
+ErrNoTargets¦Adjon hozzá legalább egy célt.
+EditTargetShort¦Módosítás…
+RemoveTargetShort¦Eltávolítás
+Statistics¦Statisztika
+StatsTitle¦Statisztika – {0}
+StOld¦Ezt a futtatást egy régebbi MaxaBackup végezte (0.4 előtti): csak az alapadatok ismertek.
+StWhen¦Mikor
+StDuration¦Időtartam
+StTrigger¦Indítás
+StResult¦Eredmény
+StSource¦A feladat mappái
+StSourceValue¦{0} fájl, {1}
+StFiles¦Fájlok ebben a futtatásban
+StFilesValue¦{0} másolva · {1} változatlan · {2} eltávolítva · {3} kihagyva
+StArchive¦Archívumfájl
+StCompressionValue¦{0} → {1} (az eredeti {2:0} %-a)
+StSpeed¦Sebesség
+StSpeedValue¦{0} másodpercenként · {1} fájl másodpercenként
+StPhases¦Lépések
+StCpu¦Processzor
+StCpuValue¦MaxaBackup + 7-Zip: átlag {0:0.#} %, legfeljebb {1:0.#} % a számítógépből ({2} mag, {3:0.#} s processzoridő)\nAz egész számítógép: átlag {4:0.#} %, legfeljebb {5:0.#} %
+StMemory¦Memória
+StMemoryValue¦MaxaBackup + 7-Zip: legfeljebb {0}\nAz egész számítógép: legfeljebb {1} % foglalt, összesen {2}
+StIo¦Olvasva / írva
+StDest¦Céllemez
+StDestValue¦szabad előtte {0}, utána {1} (összesen {2})
+StDestFits¦még körülbelül {0} ekkora archívumra elég
+StLargestFiles¦Legnagyobb fájlok
+StLargestFolders¦Legnagyobb mappák
+StHistory¦A cél korábbi futtatásai
+StHistoryHint¦Az idő vagy a méret hirtelen megugrása hibát jelezhet – vagy fájlokat titkosító vírust.
+StColWhen¦Mikor
+StColTime¦Idő
+StColSize¦Méret
+StColFiles¦Fájlok
+StSchedule¦ütemezés szerint
+StDiskConnected¦a lemez csatlakoztatásakor
+StByHand¦kézzel
+StByHandFrom¦kézzel innen: {0}
+StPeriodic¦időszakos ellenőrzés
+StNoRun¦Először válasszon egy futtatást a listából.
+PhaseShort.Starting¦Indítás
+PhaseShort.Scanning¦Fájlkeresés
+PhaseShort.Copying¦Másolás
+PhaseShort.Cleaning¦Takarítás
+PhaseShort.Reading¦Fájlok olvasása
+PhaseShort.Archiving¦7-Zip csomagolás
+PhaseShort.Testing¦7-Zip próba
+PhaseShort.Checking¦Összehasonlítás
+PhaseShort.Verifying¦Másolatok ellenőrzése
+PhaseShort.RestoreTest¦Visszaállítási próba
+Edit¦Szerkesztés
+Pause¦Szünet
+Resume¦Folytatás
+Paused¦szünetel
+PausedSince¦Szünetel ekkortól: {0}. A számítógép többi feladata vár, amíg meg nem nyomja a „Folytatás” gombot.
+PauseDone¦{0}: szünetel
+ResumeDone¦{0}: folytatódik
+NeedsUpdate¦Ezen a gépen régebbi MaxaBackup van, amely ezt nem tudja: {0}. Először frissítse.
+LeftWhole¦még körülbelül {0} (eddig: {1})
+LeftStep¦ez a lépés: még körülbelül {0}; a teljes idő az első teljes futtatás után lesz ismert
+LeftSoon¦befejezés…
+LeftUnknown¦hátralévő idő: számítás…
+LeftShort¦még {0}
+GaugeCpu¦Processzor
+GaugeMemory¦Memória
+MemoryOf¦{0} / {1}
+LoadOld¦az ottani frissítés után lesz ismert
+SelectTaskHint¦Kattintson fent egy feladatra, hogy lássa, mennyire van tele a másolatait tároló lemez.
+DiskFreeOf¦szabad {0} / {1}
+DiskAsOf¦állapot: {0}
+DiskUnknownShort¦most nem érhető el
+DiskMeasuring¦mérés…
+ProblemsTitle¦Problémák az utolsó futtatásokban
+ProblemsNone¦Az utolsó futtatásokban nem volt hiba.
+ProblemSkipped¦Kihagyott fájlok: {0}
+ProblemMore¦… és még {0} (a feladat „Előzmények” lapja)
+NoHistoryYet¦Ez a feladat még nem készített mentést.
+# help, and the window since 0.6.0
+Help¦Súgó
+Donate¦Támogatás
+DonateText¦A MaxaBackup ingyenes. Ha hasznosnak találja, az oldalán támogathatja.
+About¦Névjegy
+AboutText¦MaxaBackup {0} · Maxa Soft. Tartalmazza a 7-Zip programot (Igor Pavlov, GNU LGPL).
+Website¦Webhely
+CheckUpdates¦Frissítések keresése
+UpdateChecking¦Keresés…
+UpToDate¦A legújabb verziót használja ({0}).
+UpdateInstalling¦Új verzió telepítése folyik. Ez az ablak bezárul; körülbelül egy perc múlva nyissa meg újra a MaxaBackup programot.
+UpdateWaits¦Az új verzió készen áll. Akkor települ, amikor nem fut mentés vagy visszaállítás.
+UpdateFailed¦A keresés nem sikerült. Próbálja meg később.
+H1_T¦Mit csinál a MaxaBackup
+H1_B¦A MaxaBackup másolatokat őriz a mappáiról egy másik lemezen, USB-lemezen, hálózati mappában (NAS) vagy a Google Drive mappájában. Ütemezés szerint dolgozik, akkor is, ha senki sincs bejelentkezve, mert a munkát egy Windows-szolgáltatás végzi. Az ablak csak megjeleníti és beállítja; bezárhatja.\nMinden új másolatot visszaolvas és összehasonlít az eredetivel.
+H2_T¦Az első feladat
+H2_B¦Nyomja meg az „Új feladat” gombot, és menjen végig az öt lépésen: név, mappák, a másolatok helye, ellenőrzések és összegzés. A „Mentés és futtatás most” azonnal elkészíti az első másolatot.\nHa később módosítaná a feladatot, nyomja meg a „Szerkesztés” gombot, vagy kattintson rá duplán. A feladat törlése nem törli a másolatait.
+H3_T¦Hová kerülnek a másolatok
+H3_B¦Egy feladatnak több célja is lehet, például egy második lemez és egy NAS.\nEnnek a számítógépnek a lemeze: a tévedésektől véd, de nem akkor, ha ugyanaz a lemez hibásodik meg.\nKülső lemez: a sorozatszáma alapján ismeri fel, így a betűjele változhat.\nHálózati mappa (NAS): saját felhasználónévvel és meghajtóbetűjel nélkül, így a meghajtókat kereső vírus nem látja. A NAS számára túl hosszú neveket ott lerövidíti; a visszaállítás a teljes neveket adja vissza.\nGoogle Drive: a Google Drive program mappája ezen a számítógépen.\nPendrive: csak kiegészítő másolatnak, soha nem az egyetlennek; figyelmeztetés nélkül meghibásodhat.\nA külső lemezre másolás után válassza le a lemezt, és tartsa más helyen: így sem vírus, sem tűz nem éri el.
+H4_T¦Hogyan másol
+H4_B¦A fájlok másolata: a fájlok eredeti formájukban, a Fájlkezelőben megnyithatók. A módosított és törölt fájlok régebbi verzióként megmaradnak.\n7-Zip teljes: minden alkalommal egy teljesen új archívum.\n7-Zip növekményes: egy teljes archívum, majd csak az, ami az utolsó mentés óta változott. A legkisebb.\n7-Zip különbségi: egy teljes archívum, majd minden, ami azóta a teljes óta változott. A visszaállításhoz csak két fájl kell.\nA nagyobb tömörítés több időt és memóriát igényel. Fényképekhez, videókhoz és PDF-fájlokhoz elég az 1. Az archívumnak lehet jelszava; enélkül senki, mi sem tudjuk megnyitni.\nA más programban megnyitott fájlokat abból a pillanatképből olvassa, amelyet a Windows a mentés idejére készít. Ez NTFS vagy ReFS rendszerű belső és külső lemezeken működik; máshol közvetlenül olvassa a fájlokat. A jelölőnégyzet a cél beállításaiban van.
+H5_T¦Ütemezés és kizárások
+H5_B¦Minden célnak saját ütemezése van: kézzel, N percenként, minden nap, kiválasztott napokon vagy a külső lemez csatlakoztatásakor. A kikapcsolt számítógép miatt elmaradt futtatás a bekapcsolás után indul el.\nA feladatok egymás után futnak. Az ideiglenes fájlokat kihagyja; a „Mappák” lapon saját szabályokat és méretkorlátot adhat meg.
+H6_T¦A kezdőképernyő
+H6_B¦Minden számítógép a feladataival együtt látható. A „Futtatás” azonnal elindít egy feladatot. A „Szünet” egy időre megállítja, a „Folytatás” ugyanonnan viszi tovább; közben a számítógép többi feladata vár. Futás közben látja a lépést, a százalékot és a hátralévő időt.\nAz alsó mutatók a processzort és a memóriát jelzik. Kattintson egy feladatra, hogy lássa, mennyire van tele a másolatait tároló lemez, és mi nem sikerült az utolsó futtatásokban; ezt a szöveget ki is másolhatja.\nAlattuk a számítógép lemezei vannak. Az új magától megjelenik. Az eltűnt belső lemez vagy hálózati hely pirosan látható marad, amíg vissza nem tér, vagy amíg a ✕ gombbal nem törli a listából. A külső lemezek és pendrive-ok csak csatlakoztatva láthatók.
+H7_T¦Ellenőrzések
+H7_B¦Az olvashatatlan másolat rosszabb, mint ha nem lenne, mert Ön számít rá. Ezért a MaxaBackup minden új másolat ellenőrzése mellett időnként újraolvassa a régi másolatokat, és próbaképpen visszaállít néhány fájlt. Ennek gyakorisága az összes feladatra itt állítható be: „Általános beállítások…”, vagy egyetlen feladatra annak „Ellenőrzések” lapján.
+H8_T¦Fájlok visszaállítása
+H8_B¦Nyissa meg a feladat „Visszaállítás” lapját, válassza ki a célt és az időpontot, majd nyomja meg a „Visszaállítás mappába…” gombot. A fájlok a kiválasztott mappába kerülnek, soha nem az eredetiek helyére. Ha csak egy részt szeretne visszaállítani, írja be az útvonala elejét.\nMaxaBackup nélkül: a fájlok másolata a Fájlkezelőben nyitható meg („current” mappa), az archívum a 7-Zip programmal.
+H9_T¦Előzmények és statisztika
+H9_B¦A feladat „Előzmények” lapja minden futtatást felsorol az üzeneteivel. A „Statisztika” megmutatja az egyes lépések idejét, a méretet és a sebességet, a processzor- és memóriahasználatot, a szabad helyet előtte és utána, a legnagyobb fájlokat és mappákat, valamint a korábbi futtatásokat. A méret vagy az idő hirtelen megugrása hibát jelezhet, akár fájlokat titkosító vírust is.
+H10_T¦Más számítógépek kezelése
+H10_B¦Egyetlen ablakból más számítógépek MaxaBackup programját is kezelheti, például egy kiszolgálóét.\n1. A másik számítógépen: „Távoli kezelés…” és „Párosítási kód megjelenítése”.\n2. Itt: „Számítógép hozzáadása…”, a címe és a kód.\nEzután a feladatai itt is megjelennek, a „Távoli asztal” pedig megmutatja a képernyőjét; azon egy piros sáv jelzi, ki kapcsolódik. Csak a helyi hálózaton vagy VPN-en keresztül, és csak párosított számítógépek között működik.
+H11_T¦Frissítések
+H11_B¦A MaxaBackup csendben frissíti magát. A szolgáltatás naponta egyszer megkérdezi a maxasoft.app oldalt, van-e újabb verzió; csak a program nevét és verzióját küldi el. Egy fájl csak akkor települ, ha a Maxa Soft aláírását viseli, és soha nem mentés, visszaállítás közben, vagy amíg Ön az ablakban dolgozik. Ha az új verzió nem indul el, az előző tér vissza. A beállítások és a másolatok megmaradnak.\nAz alábbi „Frissítések keresése” gombbal azonnal ellenőrizheti.
+H13_T¦Ha valami nincs rendben
+H13_B¦„Szolgáltatás: nem fut”: nyissa meg a Windows „Szolgáltatások” programját, és indítsa el a MaxaBackup szolgáltatást, vagy indítsa újra a számítógépet.\n„Kihagyott fájlok”: egy másik program használta őket, vagy nem volt jogosultság; a következő futtatáskor átmásolódnak, ha olvashatók.\n„A fájl az archiválás közben megváltozott”: valaki dolgozott rajta; legközelebb újra bekerül. A legjobb olyan időpont, amikor senki sem dolgozik.\n„A lemez megtelt”: őrizzen kevesebb verziót vagy archívumot a célban.\nNincs kapcsolat egy másik számítógéppel: ellenőrizze, hogy be van-e kapcsolva, engedélyezett-e rajta a távoli kezelés, és ugyanabban a hálózatban vagy VPN-ben vannak-e.\nIdőnként állítson vissza saját kezűleg egy fájlt: csak így tudhatja, hogy a mentése működik.
+H12_T¦Lemezek, RAID és e-mail
+H12_B¦A MaxaBackup naponta egyszer megnézi a számítógép lemezeit és a Windows által létrehozott RAID-et. A „Lemezek” gombon lévő jelzés zöld, ha nem talált semmit, sárga figyelmeztetéskor és piros hiba esetén; nyomja meg, hogy lássa, mi az, és mit tegyen.\nEmlékszik a korábbi állapotra: a hiányzó lemezt vagy a már nem létező tükrözést is jelzi.\nAmit a Windows nem mutat, például a NAS-ban lévő lemezeket vagy a vezérlővel készített RAID-et, nem láthatóként sorolja fel; ez nem jelenti azt, hogy rendben van.\nItt: „Általános beállítások…” bekapcsolhatja ezt: „E-mail-értesítések…”: levél érkezik, ha egy mentés nem sikerül, vagy egy lemezzel baj van. Kikapcsolt számítógépről senki sem tud levelet küldeni, ezért időnként nézzen rá az ablakra.\nA levél egyszerű szavakkal leírja, mi nem sikerült, és mit kell ellenőrizni. Ott azt is kérheti, hogy levél jöjjön, ha egy ütemezett feladatnak túl régóta nincs sikeres mentése, valamint napi jelentést egy megadott időpontban.
+Disks¦Lemezek
+DisksTitle¦Lemezek – {0}
+DisksGood¦Nem található hiba.
+DisksNotYet¦A lemezek ellenőrzése még nem történt meg.
+DisksChecked¦Ellenőrizve: {0}
+DisksCheckNow¦Ellenőrzés most
+DisksKnown¦Tudok róla
+DisksKnownMark¦(tud róla)
+DisksRaid¦A Windows RAID-je
+DisksNoRaid¦A Windowsnak itt nincs RAID-je.
+DisksNotVisible¦Ami innen nem látható
+DiskOk¦rendben
+DiskAttention¦figyelmet igényel
+DiskNoData¦az állapot nem olvasható
+DiskCounters¦cserélt szektorok: {0}, olvashatatlan: {1}, kapcsolati hibák: {2}
+ArrayState.Good¦rendben
+ArrayState.Rebuilding¦másolás alatt
+ArrayState.Degraded¦tartalék nélkül
+ArrayState.Failed¦meghibásodott
+ArrayState.Unknown¦ismeretlen
+MailButton¦E-mail-értesítések…
+MailTitle¦E-mail-értesítések – {0}
+MailIntro¦Levél érkezik, ha egy mentés nem sikerül, vagy egy lemezzel baj van. A saját levelezőfiókján keresztül, közvetlenül arról a számítógépről indul. A Gmail és sok más szolgáltató a fiókban létrehozott „alkalmazásjelszót” kér, nem a szokásosat.
+MailEnabled¦E-mail-értesítések küldése
+MailServer¦Kimenő levelek kiszolgálója (pl. smtp.gmail.com)
+MailPort¦Port (általában 587)
+MailTls¦Titkosított kapcsolat (TLS)
+MailUser¦Felhasználónév
+MailPassword¦Jelszó
+MailFrom¦Feladó (üres = a felhasználónév)
+MailTo¦Címzett
+MailWhen¦Mikor
+NotifyLevel.ErrorsOnly¦Hibák és lemezproblémák
+NotifyLevel.ErrorsAndWarnings¦Akkor is, ha egy mentés figyelmeztetésekkel fejeződik be
+NotifyLevel.Always¦Minden mentés után
+MailTest¦Próbalevél küldése
+MailTestOk¦Elküldve. Nézze meg a postafiókját, a levélszemetet is.
+MailTesting¦Küldés…
+MailLastError¦Az utolsó levelet nem sikerült elküldeni: {0}
+MailNoServer¦Írja be a kimenő levelek kiszolgálóját.
+MailBadPort¦A port 1 és 65535 közötti szám.
+MailNoTo¦Írjon be érvényes címet ide: „Címzett”.
+MailNoFrom¦Írjon be érvényes címet ide: „Feladó”.
+MailPasswordAgain¦Ez másik kiszolgáló: írja be újra a jelszót.
+MailDaily¦Rövid jelentés minden nap, akkor is, ha minden rendben
+MailDailyTime¦Időpont (hh:mm)
+MailLate¦Figyelmeztetés, ha egy ütemezett feladatnak ennyi órája nincs sikeres mentése (0 = soha)
+MailBadHours¦Az órák száma 0 és 8760 közötti.
+DiskGone¦hiányzik
+DiskNobody¦senki sincs bejelentkezve
+DiskReachable¦elérhető
+DiskSeen¦Utoljára észlelve: {0}
+DiskForget¦Törlés a listából
+DiskForgetAsk¦Törli a listából: {0}? A lemezen semmi sem változik. Ha újra csatlakoztatja, ismét megjelenik.
+Storage.Unknown¦lemez
+Storage.Internal¦belső lemez
+Storage.External¦külső lemez
+Storage.Flash¦pendrive
+Storage.Network¦hálózati hely
+Storage.Other¦felhő- vagy virtuális lemez
+FlashTitle¦Pendrive
+FlashWarning¦A pendrive nem biztonságos hely egy mentésnek. Figyelmeztetés nélkül meghibásodhat, és könnyen elvész. Csak kiegészítő másolathoz használja, a fő másolatot pedig tartsa másik lemezen vagy a hálózaton.
+FlashOther¦Másik hely választása
+FlashGo¦Folytatás a pendrive-val
+OnlyFlash¦⚠ csak pendrive-on
+ExternalAdvice¦A másolás után válassza le a lemezt, és tartsa más helyen.
+# service: findings, mails, messages
+disk.failing¦A(z) {0} lemez azt jelzi, hogy hamarosan meghibásodik.
+disk.failing.do¦Készítsen most friss mentést egy másik lemezre, és cserélje ki ezt.
+disk.bad¦A(z) {0} lemezen {1} olvashatatlan szektor van.
+disk.bad.do¦Néhány fájl már sérült lehet. Ellenőrizze a másolatait, és tervezze be a lemez cseréjét.
+disk.warning¦A Windows figyelmeztetést ad erre a lemezre: {0}.
+disk.warning.do¦Gondoskodjon róla, hogy a fájljainak legyen másolata egy másik lemezen, és figyelje.
+disk.realloc¦A(z) {0} lemez {1} elhasználódott szektort cserélt tartalékra.
+disk.realloc.do¦Még működik. Ha a szám nő, cserélje ki a lemezt.
+disk.cable¦A(z) {0} lemez kapcsolatában {1} új hiba történt.
+disk.cable.do¦Általában a kábel az oka: kapcsolja ki a számítógépet, nyomja be szorosan, vagy cserélje ki.
+disk.missing¦A(z) {0} lemez már nincs meg.
+disk.missing.do¦Ha Ön távolította el, nyomja meg a „Tudok róla” gombot. Egyébként ellenőrizze a kábeleit: lehet, hogy meghibásodott.
+raid.degraded¦A(z) {0} RAID tartalék nélkül működik: az egyik lemeze kiesett.
+raid.degraded.do¦A fájljai még megvannak, de a következő hibánál elvesznek. Készítsen most mentést, és cserélje ki a hibás lemezt.
+raid.failed¦A(z) {0} RAID meghibásodott.
+raid.failed.do¦Ne írjon rá. Állítsa vissza a fájlokat egy másik lemezen lévő másolatból, vagy kérdezzen meg szakembert.
+raid.rebuilding¦A(z) {0} RAID éppen egy lemezre másolja magát.
+raid.rebuilding.do¦Amíg be nem fejeződik, nincs tartalék. Ne kapcsolja ki a számítógépet; ez sok óráig is tarthat.
+raid.gone¦A(z) {0} RAID már nem létezik.
+raid.gone.do¦A fájlok csak egy lemezen vannak. Ha Ön szüntette meg a RAID-et, nyomja meg a „Tudok róla” gombot; egyébként állíttassa be újra.
+raid.split¦{0}: egy szétválasztott tükrözés két fele.
+raid.split.do¦Csak az egyiken vannak a legújabb fájlok, és már semmi sem tükröződik. Állítsa be újra a tükrözést (ez törli a régi felét), vagy nyomja meg a „Tudok róla” gombot.
+disk.unused¦A(z) {0} lemezen van egy betűjel nélküli kötet, amelyet senki sem használ.
+disk.unused.do¦Alkalmas lehet a másolatai tárolására. Előbb nézze meg, vannak-e rajta régi fájlok.
+copy.samedisk¦{0} egyetlen másolatai („{1}” feladat) ugyanazon a lemezen vannak.
+copy.samedisk.do¦Ha meghibásodik, mindkettő elvész. Adjon hozzá célt egy másik lemezen vagy NAS-on.
+note.disks¦Ennek a számítógépnek a lemezeit nem sikerült beolvasni.
+note.arrays¦Nem sikerült megállapítani, van-e itt a Windowsnak RAID-je.
+note.smart¦A(z) {0} lemez állapota nem olvasható.
+note.controller¦Van egy RAID-vezérlő. Az általa készített RAID csak a gyártó programjában látható.
+note.nas¦A NAS-ban lévő lemezek ({0}) innen nem láthatók. Nézze meg a NAS saját oldalán, és kapcsolja be ott az e-mail-értesítéseket.
+mail.disk¦{0}: ellenőrizze a lemezeket
+mail.disk.intro¦A MaxaBackup ezt találta a következő számítógépen: {0}
+mail.failed¦{0}: a(z) „{1}” mentés nem sikerült
+mail.warned¦{0}: a(z) „{1}” mentés figyelmeztetésekkel fejeződött be
+mail.ok¦{0}: a(z) „{1}” mentés sikerült
+mail.run¦Cél: {0}\nKezdés: {1}\nMásolt fájlok: {2}, kihagyva: {3}
+mail.more¦… és még {0}. Minden megtalálható a feladat előzményeiben.
+mail.quiet¦Ha ez így folytatódik, naponta egy levelet kap róla.
+mail.test¦{0}: próbalevél
+mail.test.body¦A MaxaBackup e-mail-értesítései működnek itt: {0}.
+Msg.Cancelled¦Befejezés előtt leállt (a szolgáltatás leállása, frissítés vagy újraindítás).
+Msg.Denied¦{f}: hozzáférés megtagadva
+Msg.NoFolder¦{f}: a másolat mappáját nem sikerült létrehozni
+Msg.NotFound¦{f}: a fájl nem található
+Msg.InUse¦{f}: egy másik programban van megnyitva
+Msg.BadName¦{f}: a név ott nem fogadható el (általában túl hosszú)
+Msg.Full¦{f}: a lemez megtelt
+Msg.Changed¦{f}: másolás közben megváltozott; legközelebb újra bekerül
+Msg.NoMatch¦{f}: nem egyezik az itt rögzítettel: {a}
+Msg.Differs¦{f}: az archívumban eltér az eredetitől
+Msg.Missing¦{f}: hiányzik a másolatból
+Msg.Damaged¦{f}: a másolat sérült
+Msg.NoDisk¦A külső lemez nincs csatlakoztatva.
+Msg.NoServer¦Nincs kapcsolat: {p}: {m}
+Msg.NoPlace¦A másolatok helye nem érhető el: {p}
+Msg.NoPlace.do¦Ellenőrizze, hogy ez a lemez vagy hálózati mappa megvan-e és be van-e kapcsolva, és helyes-e az útvonal a feladatban.
+Msg.PlaceDenied¦A másolatok helyéhez a hozzáférés megtagadva: {p}
+Msg.PlaceDenied.do¦Ellenőrizze a cél felhasználónevét és jelszavát, valamint a mappához tartozó jogait.
+Msg.PlaceFull¦A másolatok lemeze megtelt.
+Msg.PlaceFull.do¦Szabadítson fel rajta helyet, őrizzen kevesebb verziót a feladatban, vagy válasszon nagyobb lemezt.
+Msg.NoDisk.do¦Csatlakoztassa a lemezt, és indítsa újra a mentést.
+Msg.NoServer.do¦Ellenőrizze, hogy a hálózati eszköz be van-e kapcsolva és a hálózaton van-e, valamint a cél felhasználónevét és jelszavát.
+Msg.NoGoogle¦A Google Drive mappája nincs meg: {p}
+Msg.NoGoogle.do¦Ellenőrizze, hogy az asztali Google Drive fut-e, és be van-e jelentkezve.
+Msg.NoSource¦A mentendő mappa nincs meg: {p}
+Msg.NoSource.do¦Ellenőrizze, nem helyezték-e át vagy nevezték-e át, illetve nem hiányzik-e a lemeze, és javítsa a feladatot.
+Msg.FolderUnread¦{f}: a mappa nem olvasható
+Msg.NothingToArchive¦Nincs mit archiválni: a mappák egyetlen fájlja sem olvasható.
+Msg.NoSources¦A feladatnak nincs mentendő mappája.
+Msg.BadArchive¦Az új archívum nem felelt meg az ellenőrzésen, ezért nem maradt meg.
+Msg.BadArchive.do¦Indítsa újra a mentést. Ha ismét előfordul, ellenőrizze a másolatok lemezét.
+Msg.Damaged.do¦Indítsa újra a mentést, és ellenőrizze a másolatok lemezét.
+mail.check¦Mit érdemes ellenőrizni:
+mail.late¦{0}: régóta nincs sikeres mentés
+mail.late.intro¦Ezeknek a mentéseknek el kellett volna készülniük, de nem készültek el a következő számítógépen: {0}
+mail.late.last¦Utolsó sikeres: {0}.
+mail.late.never¦Még soha nem sikerült.
+mail.late.do¦Nyissa meg a MaxaBackup programot, válassza ki a feladatot, és nézze meg a problémákat az ablak alján.
+mail.day.good¦{0}: minden rendben
+mail.day.bad¦{0}: problémák – {1}
+mail.day.intro¦Napi jelentés, számítógép: {0}, {1}
+mail.day.none¦még nincs mentés
+mail.day.run.Success¦Utolsó mentés: {0}, sikeres.
+mail.day.run.Warning¦Utolsó mentés: {0}, figyelmeztetésekkel.
+mail.day.run.Error¦Utolsó mentés: {0}, SIKERTELEN.
+mail.day.run.Skipped¦Utolsó mentés: {0}, nem készült el – a lemez nem volt csatlakoztatva.
+mail.day.check¦A másolatok ellenőrzése hibákat talált, időpont: {0}.
+mail.day.free¦Szabad hely ott: {0} / {1}
+mail.day.disks.good¦✔ A számítógép lemezei: nem található hiba.
+mail.day.disks.unknown¦– A számítógép lemezeinek ellenőrzése még nem történt meg.
+mail.day.end¦Ez a jelentés minden nap megérkezik. Ha egy nap elmarad, ellenőrizze, hogy ez a gép be van-e kapcsolva, és van-e internete: {0}.
+# the bar of the remote desktop
+Red.From¦Távoli kapcsolat innen:
+Red.Stop¦Kapcsolat bontása

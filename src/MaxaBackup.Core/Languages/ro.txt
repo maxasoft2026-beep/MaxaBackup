@@ -1,0 +1,557 @@
+# key¦text. \n is a new line (not after another \, as in \\nas), {0} is a value. The same keys in the same order in every language.
+# window
+NewTask¦Sarcină nouă
+TaskName¦Numele sarcinii
+Enabled¦Activată
+Save¦Salvează setările
+TabFolders¦Foldere
+TabRestore¦Restaurare
+TabHistory¦Istoric
+Sources¦Foldere de copiat
+AddFolder¦Adaugă folder…
+Remove¦Elimină
+Exclusions¦Excluderi
+UseDefaults¦Omite fișierele temporare (fișiere temporare Office, Thumbs.db, Temp, node_modules, bin, obj …)
+Patterns¦Reguli proprii, câte una pe rând (de ex. *.iso, Arhiva 2015/, Proiecte/*/bin/)
+MaxSize¦Omite fișierele mai mari de (MB, gol = fără limită)
+Targets¦Destinații: unde și cum este copiată această sarcină. O sarcină poate avea mai multe destinații cu metode diferite.
+AddTarget¦Adaugă destinație
+VerifyNow¦Verifică acum copiile
+ColName¦Nume
+ColPlace¦Loc
+ColPath¦Folder
+ColMethod¦Metodă
+ColVersions¦Versiuni
+ColSchedule¦Program
+TargetName¦Numele destinației
+Folder¦Folderul pentru copii
+Browse¦Răsfoiește…
+Method¦Metodă
+DeletedDays¦Păstrează fișierele șterse (zile)
+FullEvery¦Arhivă completă nouă la fiecare (zile)
+Compression¦Compresie 0–9
+ArchivePassword¦Parola arhivei (opțional)
+NasUser¦Utilizator NAS
+NasPassword¦Parolă NAS
+PasswordSaved¦(salvată – scrieți pentru a o schimba)
+Serial¦Numărul de serie al discului
+DetectSerial¦Citește de pe discul folderului
+Every¦La fiecare (minute)
+At¦La ora (HH:mm)
+Days¦Zile
+Snapshot¦Copiază fișierele deschise (instantaneu Windows)
+RestorePoints¦Puncte de restaurare
+RestoreTo¦Restaurează în folder…
+RestoreFilter¦Doar căile care încep cu (opțional, de ex. Contabilitate/2026/)
+RestoreHelp¦Fișierele sunt restaurate în folderul ales, niciodată peste originale.
+Refresh¦Reîmprospătează
+ColTime¦Ora
+ColTask¦Sarcină
+ColTarget¦Destinație
+ColOperation¦Operație
+ColResult¦Rezultat
+ColCopied¦Copiat
+Language¦Limbă
+VerifyEvery¦Verifică vechile copii la fiecare (zile)
+RestoreTestEvery¦Test de restaurare la fiecare (zile)
+SevenZip¦7-Zip (gol = cel inclus)
+ServiceOk¦Serviciu: rulează
+ServiceDown¦Serviciu: oprit – copiile programate nu se fac
+Saved¦Setările au fost salvate.
+SavedNoService¦Setările au fost salvate în fișier; serviciul nu rulează.
+Queued¦Pornit. Vedeți rezultatul în Istoric.
+SelectTarget¦Selectați mai întâi o destinație.
+ConfirmDelete¦Ștergeți această sarcină? Copiile deja făcute nu se șterg.
+NewTaskName¦Sarcină nouă
+RestoreDone¦Restaurare încheiată
+EditTarget¦Modifică…
+TargetsHint¦Faceți dublu clic pe un rând pentru a-l modifica.
+NoTargets¦Încă nu există destinații. Apăsați „Adaugă destinație” și alegeți unde, cum și când este copiată această sarcină.
+StepWhere¦1. Unde
+StepHow¦2. Cum
+StepWhen¦3. Când
+Back¦‹ Înapoi
+Next¦Înainte ›
+OkTarget¦OK
+Cancel¦Anulează
+WhereTitle¦Unde să ajungă copiile?
+KindLocalHint¦Alt disc sau altă partiție a acestui computer, de ex. D:\Backup.
+KindExternalHint¦Disc USB; recunoscut după numărul de serie, nu după literă. Poate fi deconectat între copieri.
+KindNasHint¦Folder de rețea \\server\folder cu utilizator propriu; nu este mapat ca literă de unitate.
+KindGoogleHint¦Folderul Google Drive pentru computer, de ex. G:\Contul meu Drive\Backup.
+HowTitle¦Cum să se copieze?
+MirrorHint¦Fișierele așa cum sunt; se deschid cu Explorer. Fișierele modificate și șterse sunt păstrate ca versiuni.
+FullHint¦De fiecare dată o arhivă nouă întreagă. Simplu, dar ocupă cel mai mult spațiu.
+IncrHint¦O arhivă completă, apoi doar modificările de la ultima copie. Cea mai mică; restaurarea are nevoie de cea completă și de toate cele de după ea.
+DiffHint¦O arhivă completă, apoi modificările de la ultima completă. Restaurarea are nevoie de cea completă și de ultima.
+VersionsMirror¦Versiuni vechi păstrate pentru fiecare fișier
+VersionsArchive¦Serii complete de arhive păstrate
+WhenTitle¦Când să ruleze?
+DriveScheduleHint¦„Când se conectează discul” este pentru un disc extern.
+TargetNameHint¦Opțional; gol = metoda și folderul.
+ErrNoFolder¦Alegeți folderul pentru copii.
+ErrNasPath¦Un folder de rețea începe cu \\, de ex. \\nas\backup.
+ErrFullPath¦Indicați calea completă, de ex. D:\Backup.
+ErrVersions¦Versiuni: un număr de la 1 la 1000.
+ErrDays¦Zile: un număr întreg.
+ErrCompression¦Compresie: un număr de la 0 la 9.
+ErrInterval¦Minute: un număr întreg.
+ErrTime¦Ora în format HH:mm, de ex. 02:00.
+ErrDaysOfWeek¦Alegeți cel puțin o zi.
+RestoreTarget¦Destinație
+NoPoints¦Încă nu există puncte de restaurare pentru această destinație – faceți mai întâi o copie.
+SaveFailed¦Setările nu au putut fi salvate: serviciul nu rulează, iar fereastra nu are dreptul să scrie fișierul (porniți MaxaBackup ca administrator).
+SelectPoint¦Selectați un punct de restaurare.
+ThisComputer¦Acest computer
+AddComputer¦Adaugă computer…
+RemoveComputer¦Elimină
+RemoteManagement¦Administrare la distanță…
+ConfirmRemoveComputer¦Eliminați acest computer din listă? Pentru a-l administra din nou, trebuie asociat din nou.
+RemoteDown¦Fără conexiune la {0}
+UpdateTo¦Actualizează la v{0}
+ConfirmUpdate¦Actualizați MaxaBackup pe {0} de la v{1} la v{2}?\n\nProgramul de instalare este semnat de Maxa Soft și este verificat acolo înainte de a rula. Serviciul de pe {0} repornește (aproximativ un minut); setările și copiile rămân.
+UpdateSending¦Se trimite actualizarea către {0}…
+UpdateStarted¦{0} instalează v{1}. Conexiunea revine în aproximativ un minut.
+UpdateDone¦{0} este actualizat la v{1}.
+RemoteOk¦Conectat la {0}
+RemoteTitle¦Administrare la distanță
+RemoteIntro¦Alte computere cu MaxaBackup pot administra copiile acestui computer: sarcini, destinații, istoric și restaurare. Doar computere asociate, doar din rețeaua locală sau dintr-un VPN, printr-o conexiune criptată.
+RemoteEnable¦Permite administrarea de pe alte computere
+Port¦Port
+ApplyPort¦Schimbă portul
+RemoteListening¦Se așteaptă conexiuni. Adresa acestui computer: {0}, portul {1}.
+RemoteOff¦Oprită – niciun alt computer nu se poate conecta.
+RemoteStarting¦Se pornește…
+Fingerprint¦Amprenta acestui computer: {0}
+Pairing¦Asociază un computer
+PairingHelp¦Apăsați „Arată codul de asociere” (pornește și administrarea la distanță) și scrieți codul pe celălalt computer la „Adaugă computer…”. Codul funcționează o singură dată, timp de 3 zile, și după o repornire; „Încheie asocierea” îl anulează.
+ShowCode¦Arată codul de asociere
+CloseCode¦Încheie asocierea
+CodeValidUntil¦Valabil până la {0}
+PairedWith¦Asociat cu {0}.
+PairedComputers¦Computere care îl pot administra pe acesta
+ColPaired¦Asociat
+ColLastSeen¦Ultima conexiune
+Close¦Închide
+ErrPort¦Port: un număr de la 1024 la 65535.
+AddComputerTitle¦Adaugă un computer de administrat
+AddComputerHelp¦Pe celălalt computer deschideți MaxaBackup → „Administrare la distanță…”, porniți-o și apăsați „Arată codul de asociere”. Apoi scrieți aici adresa lui și codul.
+Address¦Adresă (IP sau numele computerului)
+PairingCode¦Cod de asociere
+ComputerName¦Numele din listă (opțional)
+Pair¦Asociază
+Pairing…¦Se conectează…
+ErrAddress¦Scrieți adresa computerului.
+ErrCode¦Codul are 12 litere și cifre, de ex. ABCD-EFGH-JKLM.
+ChooseFolderOn¦Alegeți un folder pe {0}
+Up¦Sus
+Go¦Mergi
+Choose¦Alege
+NewFolder¦Folder nou…
+NewFolderTitle¦Folder nou
+NewFolderIn¦Folderul se creează în {0}
+NewFolderDefault¦Backup
+Create¦Creează
+ErrFolderName¦Acest nume nu poate fi folosit pentru un folder (nepermis: \ / : * ? " < > |, un spațiu sau un punct la sfârșit).
+Op.Backup¦Copie de rezervă
+Op.Verify¦Verificarea copiilor
+Op.RestoreTest¦Test de restaurare
+Phase.Starting¦Se pornește…
+Phase.Scanning¦Se caută fișiere în foldere
+Phase.Copying¦Se copiază fișierele noi și modificate (fiecare copie este recitită și comparată)
+Phase.Cleaning¦Se mută fișierele șterse și se elimină versiunile vechi
+Phase.Reading¦Se citesc fișierele pentru arhivă
+Phase.Archiving¦7-Zip creează arhiva
+Phase.Testing¦7-Zip testează arhiva nouă
+Phase.Checking¦Se compară arhiva cu fișierele
+Phase.Verifying¦Se verifică copiile existente
+Phase.RestoreTest¦Se restaurează câteva fișiere într-un folder temporar și se compară
+ProgressFound¦fișiere găsite: {0}, {1}
+ProgressFiles¦fișierul {0} din {1}
+ProgressBytes¦{0} din {1}
+ProgressElapsed¦rulează de {0}
+ProgressNothing¦nimic de copiat
+RemoteDesktop¦Desktop la distanță
+DesktopTitle¦Desktop la distanță – {0}
+DesktopConnecting¦Se conectează la {0}…
+DesktopEnded¦Sesiunea de desktop la distanță s-a încheiat.
+DesktopTooOld¦{0} are un MaxaBackup mai vechi, fără desktop la distanță. Actualizați-l mai întâi („Actualizează la v…” pe ecranul de pornire).
+Disconnect¦Deconectează
+Connecting¦Se conectează…
+WaitingCount¦în așteptare: {0}
+TaskOff¦(oprită)
+NoFolders¦încă fără foldere
+NoTargetsShort¦încă fără destinație
+Never¦niciodată
+Today¦azi {0}
+Tomorrow¦mâine {0}
+Yesterday¦ieri {0}
+Sched.Manual¦manual
+Sched.Interval¦la fiecare {0} min
+Sched.Daily¦zilnic {0}
+Sched.Weekly¦{0} {1}
+Sched.OnDriveConnected¦când se conectează discul
+Method.Mirror¦Copie
+Method.FullArchive¦7z complet
+Method.IncrementalArchive¦7z incremental
+Method.DifferentialArchive¦7z diferențial
+ColWhat¦Ce
+ColWhere¦Unde
+ColWhen¦Când
+ColLast¦Ultima copie
+ColNext¦Următoarea
+ColNow¦Acum
+Run¦Pornește
+NoTasksHere¦Pe acest computer nu există încă sarcini. Apăsați „Sarcină nouă”.
+TasksHint¦Faceți clic pe o sarcină pentru a-i vedea discul. „Editează” o deschide.
+GeneralSettings¦Setări generale…
+GeneralTitle¦Setări generale – {0}
+GeneralIntro¦Se aplică tuturor sarcinilor acestui computer. O sarcină poate avea propriile verificări (fila „Verificări” a sarcinii).
+SaveTask¦Salvează
+RunTaskNow¦Pornește sarcina acum
+DeleteTaskBtn¦Șterge sarcina
+RunTargetNow¦Pornește această destinație acum
+TabTargetsSchedule¦Destinații și program
+TabChecks¦Verificări
+ChecksIntro¦Cât de des verifică serviciul copiile acestei sarcini: citește copiile vechi și le compară și restaurează câteva fișiere într-un folder temporar.
+ChecksZero¦0 = niciodată.
+UseComputerDefault¦Ca în setările generale (zile: {0})
+ConfirmSaveChanges¦Sarcina are modificări nesalvate. Le salvați?
+ErrTaskName¦Dați un nume sarcinii.
+ErrChecksDays¦Zilele trebuie să fie un număr întreg de la 0 la 3650.
+TaskOn¦pe {0}
+QueuedTask¦Sarcina este în coadă. Progresul se vede pe ecranul de pornire.
+NeedSaveTask¦Apăsați „Salvează” pentru a păstra modificarea.
+Restoring¦Se restaurează… poate dura ceva timp.
+DestinationKind.LocalFolder¦Disc al acestui computer
+DestinationKind.ExternalDrive¦Disc extern
+DestinationKind.NetworkShare¦Folder de rețea (NAS)
+DestinationKind.GoogleDrive¦Google Drive
+BackupMethod.Mirror¦Copie a fișierelor (cu versiuni)
+BackupMethod.FullArchive¦7-Zip: arhivă completă de fiecare dată
+BackupMethod.IncrementalArchive¦7-Zip: incremental
+BackupMethod.DifferentialArchive¦7-Zip: diferențial
+ScheduleKind.Manual¦Doar manual
+ScheduleKind.Interval¦La fiecare N minute
+ScheduleKind.Daily¦În fiecare zi
+ScheduleKind.Weekly¦În zilele alese ale săptămânii
+ScheduleKind.OnDriveConnected¦Când se conectează discul
+RunStatus.Success¦✔ Reușit
+RunStatus.Warning¦⚠ Avertisment
+RunStatus.Error¦✖ Eroare
+RunStatus.Skipped¦– Omis
+DiskLine¦{0}: {1}, liber {2} ({3:0} % ocupat)
+DiskFits¦Folderele sarcinii au aproximativ {0}: spațiul liber ajunge pentru aproximativ {1} copii complete.
+DiskUnknown¦Dimensiunea acestui disc nu este cunoscută acum (inaccesibil).
+DiskType.Fixed¦disc
+DiskType.Removable¦disc amovibil
+DiskType.Network¦rețea
+DiskType.CDRom¦CD/DVD
+DiskType.Ram¦disc RAM
+FolderOnThisDisk¦Acest folder este pe {0}
+WizardTitle¦Sarcină nouă pe {0}
+WizStepName¦1. Nume
+WizStepFolders¦2. Foldere
+WizStepTargets¦3. Încotro
+WizStepChecks¦4. Verificări
+WizStepSummary¦5. Rezumat
+WizNameTitle¦Ce va păstra această sarcină?
+WizNameHint¦Un nume scurt, de ex. „Contabilitate”. Copiile sunt păstrate într-un folder cu același nume.
+WizFoldersTitle¦Ce foldere se copiază?
+WizFoldersHint¦Adăugați unul sau mai multe foldere de pe {0}. Se păstrează tot ce conțin, în afară de fișierele temporare și inutile.
+RemoveFolder¦Elimină
+Measuring¦Se măsoară folderele…
+Measured¦fișiere: {0}, {1}
+MeasuredIncomplete¦cel puțin {0} fișiere, {1} – sunt mai multe, numărarea tuturor a durat prea mult
+MeasureOld¦Dimensiunea apare când {0} are MaxaBackup 0.4 sau mai nou.
+WizTargetsTitle¦Unde, cum și când se fac copiile?
+WizTargetsHint¦Adăugați cel puțin o destinație: un loc, o metodă și un program. Mai târziu puteți adăuga altele în fereastra sarcinii.
+WizChecksTitle¦Verificările copiilor
+WizChecksHint¦Fiecare copie nouă este verificată întotdeauna imediat după copiere. Aici: cât de des se recitesc copiile mai vechi și se restaurează de probă câteva fișiere.
+WizSummaryTitle¦Verificați și salvați
+SumName¦Sarcină
+SumFolders¦Foldere
+SumTargets¦Destinații
+SumChecks¦Verificări
+SumChecksValue¦copii mai vechi la fiecare {0} zile, test de restaurare la fiecare {1} zile
+SaveAndRun¦Salvează și pornește acum
+ErrNoSources¦Adăugați cel puțin un folder.
+ErrNoTargets¦Adăugați cel puțin o destinație.
+EditTargetShort¦Modifică…
+RemoveTargetShort¦Elimină
+Statistics¦Statistici
+StatsTitle¦Statistici – {0}
+StOld¦Această rulare a fost făcută de un MaxaBackup mai vechi (înainte de 0.4): se cunosc doar cifrele de bază.
+StWhen¦Când
+StDuration¦Durată
+StTrigger¦Pornit
+StResult¦Rezultat
+StSource¦Folderele sarcinii
+StSourceValue¦fișiere: {0}, {1}
+StFiles¦Fișiere în această rulare
+StFilesValue¦copiate: {0} · nemodificate: {1} · eliminate: {2} · omise: {3}
+StArchive¦Fișier arhivă
+StCompressionValue¦{0} → {1} ({2:0} % din original)
+StSpeed¦Viteză
+StSpeedValue¦{0} pe secundă · fișiere pe secundă: {1}
+StPhases¦Pași
+StCpu¦Procesor
+StCpuValue¦MaxaBackup + 7-Zip: medie {0:0.#} %, maxim {1:0.#} % din computer (nuclee: {2}, {3:0.#} s de timp de procesor)\nTot computerul: medie {4:0.#} %, maxim {5:0.#} %
+StMemory¦Memorie
+StMemoryValue¦MaxaBackup + 7-Zip: până la {0}\nTot computerul: ocupată până la {1} % din {2}
+StIo¦Citit / scris
+StDest¦Discul de destinație
+StDestValue¦liber înainte {0}, după {1} (din {2})
+StDestFits¦ajunge pentru încă aproximativ {0} arhive de această mărime
+StLargestFiles¦Cele mai mari fișiere
+StLargestFolders¦Cele mai mari foldere
+StHistory¦Rulări anterioare ale acestei destinații
+StHistoryHint¦Un salt brusc al duratei sau al dimensiunii poate însemna o problemă – sau un virus care criptează fișiere.
+StColWhen¦Când
+StColTime¦Timp
+StColSize¦Dimensiune
+StColFiles¦Fișiere
+StSchedule¦conform programului
+StDiskConnected¦la conectarea discului
+StByHand¦manual
+StByHandFrom¦manual de pe {0}
+StPeriodic¦verificare periodică
+StNoRun¦Selectați mai întâi o rulare din listă.
+PhaseShort.Starting¦Pornire
+PhaseShort.Scanning¦Căutare fișiere
+PhaseShort.Copying¦Copiere
+PhaseShort.Cleaning¦Curățare
+PhaseShort.Reading¦Citire fișiere
+PhaseShort.Archiving¦Arhivare 7-Zip
+PhaseShort.Testing¦Test 7-Zip
+PhaseShort.Checking¦Comparare
+PhaseShort.Verifying¦Verificare copii
+PhaseShort.RestoreTest¦Test de restaurare
+Edit¦Editează
+Pause¦Pauză
+Resume¦Continuă
+Paused¦în pauză
+PausedSince¦În pauză din {0}. Celelalte sarcini ale acestui computer așteaptă până apăsați „Continuă”.
+PauseDone¦{0}: în pauză
+ResumeDone¦{0}: continuă
+NeedsUpdate¦{0} are un MaxaBackup mai vechi care nu poate face asta. Actualizați-l mai întâi.
+LeftWhole¦au mai rămas aproximativ {0} (până la {1})
+LeftStep¦acest pas: au mai rămas aproximativ {0}; timpul total va fi cunoscut după prima rulare completă
+LeftSoon¦se încheie…
+LeftUnknown¦timp rămas: se calculează…
+LeftShort¦au mai rămas {0}
+GaugeCpu¦Procesor
+GaugeMemory¦Memorie
+MemoryOf¦{0} din {1}
+LoadOld¦cunoscut după actualizarea de acolo
+SelectTaskHint¦Faceți clic pe o sarcină de mai sus pentru a vedea cât de plin este discul cu copiile ei.
+DiskFreeOf¦liber {0} din {1}
+DiskAsOf¦la {0}
+DiskUnknownShort¦inaccesibil acum
+DiskMeasuring¦se măsoară…
+ProblemsTitle¦Probleme la ultimele rulări
+ProblemsNone¦Nicio eroare la ultimele rulări.
+ProblemSkipped¦Fișiere omise: {0}
+ProblemMore¦… și încă {0} (fila „Istoric” a sarcinii)
+NoHistoryYet¦Această sarcină nu a făcut încă nicio copie.
+# help, and the window since 0.6.0
+Help¦Ajutor
+Donate¦Susține
+DonateText¦MaxaBackup este gratuit. Dacă vă este util, îl puteți susține pe pagina lui.
+About¦Despre
+AboutText¦MaxaBackup {0} · Maxa Soft. Conține 7-Zip (Igor Pavlov, GNU LGPL).
+Website¦Site web
+CheckUpdates¦Caută actualizări
+UpdateChecking¦Se caută…
+UpToDate¦Aveți cea mai nouă versiune ({0}).
+UpdateInstalling¦Se instalează o versiune nouă. Această fereastră se închide; deschideți din nou MaxaBackup peste aproximativ un minut.
+UpdateWaits¦O versiune nouă este pregătită. Se instalează când nu rulează nicio copiere sau restaurare.
+UpdateFailed¦Căutarea nu a reușit. Încercați mai târziu.
+H1_T¦Ce face MaxaBackup
+H1_B¦MaxaBackup păstrează copii ale folderelor dumneavoastră pe alt disc, pe un disc USB, într-un folder de rețea (NAS) sau în folderul Google Drive. Lucrează după un program, chiar și când nu este nimeni conectat, pentru că munca o face un serviciu Windows. Fereastra doar arată și configurează; o puteți închide.\nFiecare copie nouă este recitită și comparată cu originalul.
+H2_T¦Prima dumneavoastră sarcină
+H2_B¦Apăsați „Sarcină nouă” și urmați cei cinci pași: un nume, folderele, unde ajung copiile, verificările și un rezumat. „Salvează și pornește acum” face imediat prima copie.\nPentru a modifica mai târziu o sarcină, apăsați „Editează” sau faceți dublu clic pe ea. Ștergerea unei sarcini nu îi șterge copiile.
+H3_T¦Unde ajung copiile
+H3_B¦O sarcină poate avea mai multe destinații, de exemplu un al doilea disc și un NAS.\nDisc al acestui computer: protejează împotriva greșelilor, dar nu și când se defectează chiar acel disc.\nDisc extern: recunoscut după numărul de serie, deci litera se poate schimba.\nFolder de rețea (NAS): cu utilizator propriu și fără literă de unitate, astfel încât un virus care caută unități nu îl vede. Numele prea lungi pentru NAS sunt scurtate acolo; restaurarea redă numele complete.\nGoogle Drive: folderul programului Google Drive de pe acest computer.\nStick USB: doar ca o copie suplimentară, niciodată ca singura; se poate defecta fără avertisment.\nDupă copierea pe un disc extern, deconectați-l și păstrați-l în alt loc: astfel nu ajunge la el un virus sau un incendiu.
+H4_T¦Cum copiază
+H4_B¦Copie a fișierelor: fișierele așa cum sunt, le puteți deschide în Explorer. Fișierele modificate și șterse sunt păstrate ca versiuni mai vechi.\n7-Zip complet: de fiecare dată o arhivă nouă întreagă.\n7-Zip incremental: o arhivă completă, apoi doar ce s-a schimbat de la ultima copie. Cea mai mică.\n7-Zip diferențial: o arhivă completă, apoi tot ce s-a schimbat de la acea arhivă completă. Restaurarea are nevoie de numai două fișiere.\nO compresie mai mare cere mai mult timp și mai multă memorie. Pentru fotografii, videoclipuri și fișiere PDF ajunge 1. O arhivă poate avea parolă; fără ea nimeni, nici noi, nu o poate deschide.\nFișierele deschise în alt program sunt citite dintr-un instantaneu pe care Windows îl face pe durata copierii. Funcționează pentru discuri interne și externe cu NTFS sau ReFS; în rest fișierele sunt citite direct. Bifa se află în setările destinației.
+H5_T¦Program și excluderi
+H5_B¦Fiecare destinație are propriul program: manual, la fiecare N minute, în fiecare zi, în zilele alese sau când se conectează discul extern. O rulare ratată pentru că era oprit computerul începe când acesta este pornit din nou.\nSarcinile rulează una după alta. Fișierele temporare sunt omise; în fila „Foldere” puteți adăuga reguli proprii și o limită de dimensiune.
+H6_T¦Ecranul de pornire
+H6_B¦Fiecare computer este afișat cu sarcinile lui. „Pornește” începe o sarcină acum. „Pauză” o oprește pentru un timp, iar „Continuă” o reia din același loc; între timp celelalte sarcini ale acelui computer așteaptă. Cât timp rulează o sarcină, vedeți pasul, procentul și timpul rămas.\nCadranele de jos arată procesorul și memoria. Faceți clic pe o sarcină pentru a vedea cât de plin este discul cu copiile ei și ce nu a mers la ultimele rulări; puteți copia acel text.\nSub ele sunt discurile computerului. Unul nou apare singur. Un disc intern sau un loc de rețea care a dispărut rămâne cu roșu până revine sau până îl ștergeți din listă cu ✕. Discurile externe și stickurile USB apar doar cât sunt conectate.
+H7_T¦Verificări
+H7_B¦O copie care nu poate fi citită este mai rea decât niciuna, pentru că vă bazați pe ea. De aceea, pe lângă verificarea fiecărei copii noi, MaxaBackup recitește din când în când copiile vechi și restaurează de probă câteva fișiere. Cât de des se stabilește pentru toate sarcinile în „Setări generale…” sau pentru o singură sarcină în fila ei „Verificări”.
+H8_T¦Restaurarea fișierelor
+H8_B¦Deschideți sarcina, fila „Restaurare”, alegeți destinația și momentul și apăsați „Restaurează în folder…”. Fișierele ajung în folderul ales, niciodată peste originale. Pentru a restaura doar o parte, scrieți începutul căii ei.\nFără MaxaBackup: o copie a fișierelor se deschide în Explorer (folderul „current”), o arhivă se deschide cu 7-Zip.
+H9_T¦Istoric și statistici
+H9_B¦Fila „Istoric” a unei sarcini cuprinde fiecare rulare cu mesajele ei. „Statistici” arată timpul fiecărui pas, dimensiunea și viteza, procesorul și memoria folosite, spațiul liber înainte și după, cele mai mari fișiere și foldere și rulările anterioare. Un salt brusc al dimensiunii sau al timpului poate însemna o problemă, chiar un virus care criptează fișiere.
+H10_T¦Administrarea altor computere
+H10_B¦Dintr-o singură fereastră puteți administra MaxaBackup pe alte computere, de exemplu pe un server.\n1. Pe celălalt computer: „Administrare la distanță…” și „Arată codul de asociere”.\n2. Aici: „Adaugă computer…”, adresa lui și codul.\nApoi sarcinile lui apar aici, iar „Desktop la distanță” îi arată ecranul; pe acel ecran o bară roșie spune cine este conectat. Funcționează doar în rețeaua locală sau printr-un VPN și doar între computere asociate.
+H11_T¦Actualizări
+H11_B¦MaxaBackup se actualizează singur, în liniște. O dată pe zi serviciul întreabă maxasoft.app dacă există o versiune mai nouă; se trimit doar numele și versiunea programului. Un fișier se instalează numai dacă poartă semnătura Maxa Soft și niciodată în timpul unei copieri, al unei restaurări sau cât lucrați în fereastră. Dacă versiunea nouă nu pornește, revine cea anterioară. Setările și copiile rămân.\nCu „Caută actualizări” de mai jos puteți verifica imediat.
+H13_T¦Dacă ceva nu este în regulă
+H13_B¦„Serviciu: oprit”: deschideți programul Windows „Servicii” și porniți MaxaBackup sau reporniți computerul.\n„Fișiere omise”: le ținea alt program sau nu exista permisiune; se copiază la următoarea rulare, dacă pot fi citite.\n„Fișierul s-a modificat în timpul arhivării”: cineva lucra la el; data viitoare este preluat din nou. Cel mai bun este un moment când nu lucrează nimeni.\n„Discul este plin”: păstrați mai puține versiuni sau arhive în destinație.\nFără conexiune la alt computer: verificați dacă este pornit, dacă administrarea la distanță este activată acolo și dacă sunteți în aceeași rețea sau același VPN.\nDin când în când restaurați chiar dumneavoastră un fișier: abia atunci știți că aveți o copie care funcționează.
+H12_T¦Discuri, RAID și e-mail
+H12_B¦O dată pe zi MaxaBackup se uită la discurile computerului și la un RAID făcut de Windows. Lumina de pe butonul „Discuri” este verde când nu s-a găsit nimic, galbenă pentru un avertisment și roșie pentru o problemă; apăsați-l pentru a vedea ce este și ce aveți de făcut.\nȚine minte cum erau lucrurile: este semnalat și un disc care lipsește sau o oglindă care nu mai există.\nCe nu arată Windows, cum ar fi discurile dintr-un NAS sau un RAID făcut de un controler, este trecut ca invizibil; asta nu înseamnă că este în regulă.\nÎn „Setări generale…” puteți activa „Notificări prin e-mail…”: un mesaj când o copiere eșuează sau un disc are o problemă. Nimeni nu poate trimite un mesaj de pe un computer oprit, așa că uitați-vă din când în când la fereastră.\nMesajul spune în cuvinte simple ce nu a mers și ce trebuie verificat. Tot acolo puteți alege un mesaj când o sarcină programată nu a avut de prea mult timp o copie reușită și un raport zilnic la ora stabilită de dumneavoastră.
+Disks¦Discuri
+DisksTitle¦Discuri – {0}
+DisksGood¦Nu s-a găsit nimic în neregulă.
+DisksNotYet¦Discurile nu au fost încă verificate.
+DisksChecked¦Verificat {0}
+DisksCheckNow¦Verifică acum
+DisksKnown¦Știu despre asta
+DisksKnownMark¦(știți despre asta)
+DisksRaid¦RAID din Windows
+DisksNoRaid¦Windows nu are aici niciun RAID.
+DisksNotVisible¦Ce nu se vede de aici
+DiskOk¦în regulă
+DiskAttention¦necesită atenție
+DiskNoData¦starea nu poate fi citită
+DiskCounters¦sectoare înlocuite {0}, ilizibile {1}, erori de conexiune {2}
+ArrayState.Good¦în regulă
+ArrayState.Rebuilding¦se copiază
+ArrayState.Degraded¦fără rezervă
+ArrayState.Failed¦defect
+ArrayState.Unknown¦necunoscut
+MailButton¦Notificări prin e-mail…
+MailTitle¦Notificări prin e-mail – {0}
+MailIntro¦Primiți un mesaj când o copiere eșuează sau un disc are o problemă. Este trimis prin propriul cont de e-mail, direct de pe acel computer. Gmail și multe altele cer o „parolă pentru aplicații” creată în cont, nu parola obișnuită.
+MailEnabled¦Trimite notificări prin e-mail
+MailServer¦Server de trimitere a e-mailurilor (de ex. smtp.gmail.com)
+MailPort¦Port (de obicei 587)
+MailTls¦Conexiune criptată (TLS)
+MailUser¦Nume de utilizator
+MailPassword¦Parolă
+MailFrom¦De la (gol = numele de utilizator)
+MailTo¦Către
+MailWhen¦Când
+NotifyLevel.ErrorsOnly¦Erori și probleme cu discurile
+NotifyLevel.ErrorsAndWarnings¦Și când o copiere se încheie cu avertismente
+NotifyLevel.Always¦După fiecare copiere
+MailTest¦Trimite un mesaj de test
+MailTestOk¦Trimis. Verificați căsuța de e-mail, inclusiv spamul.
+MailTesting¦Se trimite…
+MailLastError¦Ultimul mesaj nu a putut fi trimis: {0}
+MailNoServer¦Scrieți serverul de trimitere a e-mailurilor.
+MailBadPort¦Portul este un număr de la 1 la 65535.
+MailNoTo¦Scrieți o adresă validă la „Către”.
+MailNoFrom¦Scrieți o adresă validă la „De la”.
+MailPasswordAgain¦Este alt server: scrieți din nou parola.
+MailDaily¦Un raport scurt în fiecare zi, chiar și când totul este bine
+MailDailyTime¦La ora (hh:mm)
+MailLate¦Avertizează când o sarcină programată nu are o copie reușită de atâtea ore (0 = niciodată)
+MailBadHours¦Orele sunt un număr de la 0 la 8760.
+DiskGone¦lipsește
+DiskNobody¦nu este nimeni conectat
+DiskReachable¦accesibil
+DiskSeen¦Văzut ultima dată: {0}
+DiskForget¦Șterge din listă
+DiskForgetAsk¦Ștergeți {0} din listă? Nimic de pe disc nu este modificat. Dacă este conectat din nou, reapare.
+Storage.Unknown¦disc
+Storage.Internal¦disc intern
+Storage.External¦disc extern
+Storage.Flash¦stick USB
+Storage.Network¦loc de rețea
+Storage.Other¦disc virtual sau în cloud
+FlashTitle¦Stick USB
+FlashWarning¦Un stick USB nu este un loc sigur pentru o copie de rezervă. Se poate defecta fără avertisment și se pierde ușor. Folosiți-l doar ca o copie suplimentară și păstrați-o pe cea principală pe alt disc sau în rețea.
+FlashOther¦Alege alt loc
+FlashGo¦Continuă cu stickul USB
+OnlyFlash¦⚠ doar pe un stick USB
+ExternalAdvice¦După copiere, deconectați discul și păstrați-l în alt loc.
+# service: findings, mails, messages
+disk.failing¦Discul {0} anunță că se va defecta în curând.
+disk.failing.do¦Faceți acum o copie nouă pe alt disc și înlocuiți-l pe acesta.
+disk.bad¦Discul {0} are sectoare pe care nu le poate citi: {1}.
+disk.bad.do¦Unele fișiere pot fi deja deteriorate. Verificați copiile și planificați înlocuirea discului.
+disk.warning¦Windows are un avertisment pentru discul {0}.
+disk.warning.do¦Asigurați-vă că fișierele lui au o copie pe alt disc și supravegheați-l.
+disk.realloc¦Discul {0} a înlocuit sectoare uzate cu unele de rezervă: {1}.
+disk.realloc.do¦Încă funcționează. Dacă numărul crește, înlocuiți discul.
+disk.cable¦Conexiunea discului {0} a produs erori noi: {1}.
+disk.cable.do¦De obicei este cablul: opriți computerul, apăsați-l bine sau înlocuiți-l.
+disk.missing¦Discul {0} nu mai este prezent.
+disk.missing.do¦Dacă l-ați scos chiar dumneavoastră, apăsați „Știu despre asta”. Altfel verificați cablurile: este posibil să se fi defectat.
+raid.degraded¦RAID-ul {0} lucrează fără rezervă: unul dintre discuri a ieșit din el.
+raid.degraded.do¦Fișierele sunt încă acolo, dar la următoarea defecțiune se pierd. Faceți acum o copie și înlocuiți discul defect.
+raid.failed¦RAID-ul {0} s-a defectat.
+raid.failed.do¦Nu scrieți pe el. Restaurați fișierele dintr-o copie de pe alt disc sau întrebați un specialist.
+raid.rebuilding¦RAID-ul {0} se copiază pe un disc.
+raid.rebuilding.do¦Până la final nu există rezervă. Nu opriți computerul; poate dura multe ore.
+raid.gone¦RAID-ul {0} nu mai există.
+raid.gone.do¦Fișierele sunt pe un singur disc. Dacă ați eliminat chiar dumneavoastră RAID-ul, apăsați „Știu despre asta”; altfel cereți să fie configurat din nou.
+raid.split¦{0} sunt cele două jumătăți ale unei oglinzi care a fost despărțită.
+raid.split.do¦Doar una dintre ele are cele mai noi fișiere și nimic nu mai este oglindit. Configurați din nou oglinda (aceasta șterge jumătatea veche) sau apăsați „Știu despre asta”.
+disk.unused¦Există un volum al {0} fără literă, pe care nu îl folosește nimeni.
+disk.unused.do¦Ar putea păstra copiile dumneavoastră. Vedeți mai întâi dacă are fișiere vechi.
+copy.samedisk¦Singurele copii ale {0} (sarcina „{1}”) sunt pe același disc.
+copy.samedisk.do¦Când se defectează, se pierd amândouă. Adăugați o destinație pe alt disc sau pe un NAS.
+note.disks¦Discurile acestui computer nu au putut fi citite.
+note.arrays¦Nu s-a putut citi dacă Windows are aici un RAID.
+note.smart¦Starea discului {0} nu poate fi citită.
+note.controller¦Există un controler RAID. Un RAID făcut de el se vede doar în programul producătorului.
+note.nas¦Discurile din NAS ({0}) nu se văd de aici. Uitați-vă în pagina lui și activați-i notificările prin e-mail.
+mail.disk¦{0}: verificați discurile
+mail.disk.intro¦MaxaBackup a găsit următoarele pe computerul {0}:
+mail.failed¦{0}: copierea „{1}” a eșuat
+mail.warned¦{0}: copierea „{1}” s-a încheiat cu avertismente
+mail.ok¦{0}: copierea „{1}” a reușit
+mail.run¦Destinație: {0}\nPornit: {1}\nFișiere copiate: {2}, omise: {3}
+mail.more¦… și încă {0}. Totul se află în istoricul sarcinii.
+mail.quiet¦Dacă situația continuă, primiți un mesaj pe zi despre ea.
+mail.test¦{0}: mesaj de test
+mail.test.body¦Notificările prin e-mail ale MaxaBackup de pe {0} funcționează.
+Msg.Cancelled¦Oprit înainte de final (serviciu oprit, actualizare sau repornire).
+Msg.Denied¦{f}: acces refuzat
+Msg.NoFolder¦{f}: folderul pentru copie nu a putut fi creat
+Msg.NotFound¦{f}: fișierul nu a fost găsit
+Msg.InUse¦{f}: deschis în alt program
+Msg.BadName¦{f}: numele nu este acceptat acolo (de obicei este prea lung)
+Msg.Full¦{f}: discul este plin
+Msg.Changed¦{f}: s-a modificat în timpul copierii; este preluat din nou data viitoare
+Msg.NoMatch¦{f}: nu corespunde cu ce este înregistrat în {a}
+Msg.Differs¦{f}: diferit de original în arhivă
+Msg.Missing¦{f}: lipsește din copie
+Msg.Damaged¦{f}: copia este deteriorată
+Msg.NoDisk¦Discul extern nu este conectat.
+Msg.NoServer¦Fără conexiune la {p}: {m}
+Msg.NoPlace¦Locul pentru copii nu este accesibil: {p}
+Msg.NoPlace.do¦Verificați dacă acest disc sau folder de rețea există și este pornit și dacă este corectă calea din sarcină.
+Msg.PlaceDenied¦Acces refuzat la locul pentru copii: {p}
+Msg.PlaceDenied.do¦Verificați numele de utilizator și parola destinației și drepturile pentru acest folder.
+Msg.PlaceFull¦Discul pentru copii este plin.
+Msg.PlaceFull.do¦Eliberați spațiu pe el, păstrați mai puține versiuni în sarcină sau alegeți un disc mai mare.
+Msg.NoDisk.do¦Conectați discul și porniți din nou copierea.
+Msg.NoServer.do¦Verificați dacă dispozitivul de rețea este pornit și în rețea, precum și numele de utilizator și parola destinației.
+Msg.NoGoogle¦Folderul Google Drive nu este prezent: {p}
+Msg.NoGoogle.do¦Verificați dacă Google Drive pentru computer rulează și este conectat la cont.
+Msg.NoSource¦Folderul de copiat nu este prezent: {p}
+Msg.NoSource.do¦Verificați dacă a fost mutat sau redenumit ori dacă îi lipsește discul și corectați sarcina.
+Msg.FolderUnread¦{f}: folderul nu poate fi citit
+Msg.NothingToArchive¦Nu este nimic de arhivat: niciun fișier din foldere nu poate fi citit.
+Msg.NoSources¦Sarcina nu are foldere de copiat.
+Msg.BadArchive¦Arhiva nouă nu a trecut verificarea și nu a fost păstrată.
+Msg.BadArchive.do¦Porniți din nou copierea. Dacă se repetă, verificați discul pentru copii.
+Msg.Damaged.do¦Porniți din nou copierea și verificați discul pentru copii.
+mail.check¦Ce trebuie verificat:
+mail.late¦{0}: nicio copie reușită de mult timp
+mail.late.intro¦Aceste copii de pe computerul {0} trebuiau făcute și nu au fost:
+mail.late.last¦Ultima reușită: {0}.
+mail.late.never¦Nu a reușit niciodată.
+mail.late.do¦Deschideți MaxaBackup, selectați sarcina și uitați-vă la problemele din partea de jos a ferestrei.
+mail.day.good¦{0}: totul este bine
+mail.day.bad¦{0}: probleme – {1}
+mail.day.intro¦Raport zilnic al computerului {0}, {1}
+mail.day.none¦încă nicio copie
+mail.day.run.Success¦Ultima copie: {0}, reușită.
+mail.day.run.Warning¦Ultima copie: {0}, cu avertismente.
+mail.day.run.Error¦Ultima copie: {0}, EȘUATĂ.
+mail.day.run.Skipped¦Ultima copie: {0}, nefăcută – discul nu era conectat.
+mail.day.check¦Verificarea copiilor din {0} a găsit erori.
+mail.day.free¦Liber acolo: {0} din {1}
+mail.day.disks.good¦✔ Discurile computerului: nicio problemă găsită.
+mail.day.disks.unknown¦– Discurile computerului nu au fost încă verificate.
+mail.day.end¦Acest raport vine în fiecare zi. Dacă într-o zi nu vine, verificați dacă {0} este pornit și are internet.
+# the bar of the remote desktop
+Red.From¦Conexiune la distanță de la
+Red.Stop¦Deconectează
