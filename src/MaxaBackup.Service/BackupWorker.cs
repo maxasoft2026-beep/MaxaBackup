@@ -179,6 +179,7 @@ public sealed class BackupWorker : BackgroundService
                 _queue.Progress = null;
                 _queue.Finished();
             }
+            MemoryRelease.AfterRun();
         }
     }
 }

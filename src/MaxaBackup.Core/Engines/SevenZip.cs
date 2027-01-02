@@ -47,6 +47,29 @@ public sealed class SevenZip
     /// <summary>Progress from 7-Zip: percent, files finished (when it says) and the file it works on.</summary>
     public delegate void ProgressHandler(int percent, int? filesDone, string? current);
 
+    /// <summary>
+    /// As many threads as the memory allows (0.9.0): up to 80 % of the memory of the computer, but not more than is free
+    /// now, because an archive that pushes other programs out to the disk makes everything slower. 7-Zip has a switch for
+    /// this (-mmemuse), but it does not hold when it packs. 0.8.2 took at most 8 threads everywhere, which was slow.
+    /// </summary>
+    internal static int Threads(int processors, int level, long totalBytes, long freeBytes)
+    {
+        processors = Math.Max(1, processors);
+        if (totalBytes <= 0) return Math.Min(processors, 8); // not known
+        const long mb = 1024 * 1024;
+        // Measured at level 5: 1122 MB with 4 threads, 3350 MB with 12. The higher levels have bigger dictionaries.
+        var perThread = level switch { <= 5 => 290 * mb, 6 => 580 * mb, 7 => 900 * mb, _ => 1600 * mb };
+        var allowed = Math.Min(totalBytes / 100 * 80, freeBytes - totalBytes / 100 * 3);
+        return (int)Math.Clamp(allowed / perThread, 1, processors);
+    }
+
+    private static int ThreadsNow(int level)
+    {
+        var memory = new Running.Native.MEMORYSTATUSEX { dwLength = (uint)System.Runtime.InteropServices.Marshal.SizeOf<Running.Native.MEMORYSTATUSEX>() };
+        var known = OperatingSystem.IsWindows() && Running.Native.GlobalMemoryStatusEx(ref memory);
+        return Threads(Environment.ProcessorCount, level, known ? (long)memory.ullTotalPhys : 0, known ? (long)memory.ullAvailPhys : 0);
+    }
+
     public Result Add(string archivePath, AddGroup group, int level, string? password, CancellationToken ct, ProgressHandler? onProgress = null)
     {
         var listFile = Path.Combine(Path.GetTempPath(), $"maxabackup-{Guid.NewGuid():N}.lst");
@@ -57,6 +80,7 @@ public sealed class SevenZip
             {
                 "a", "-t7z", archivePath,
                 $"-mx={Math.Clamp(level, 0, 9)}",
+                $"-mmt={ThreadsNow(Math.Clamp(level, 0, 9))}",
                 "-ssw",            // also read files that other programs have open for writing
                 "-spd",            // file names are literal, no wildcards
                 "-scsUTF-8",       // the list file is UTF-8

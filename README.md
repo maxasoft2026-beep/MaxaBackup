@@ -13,6 +13,8 @@ Free, open-source backup for Windows. It keeps copies of your folders on another
 - **Copy of the files** with older versions, or **7-Zip archives**: full, incremental or differential, with a password if you want one.
 - **Open files** are read from a Windows snapshot (VSS) on NTFS and ReFS disks.
 - **Every new copy is checked**: read back and compared. From time to time the old copies are read again and a few files are restored as a test.
+- **Whole folders or single files**; folders and files that are not needed are excluded with the mouse.
+- **Duplicate files**: a list of the files with the same content and the space they take, made from the last backup. Nothing is deleted.
 - **Restore** into a folder you choose, never over the originals. The copies also open without MaxaBackup: in Explorer or with 7-Zip.
 - **Disks and RAID:** a warning about a failing disk, a missing disk or a broken Windows mirror.
 - **Mail alerts** through your own mail account: a failed backup, no successful backup for too long, a short daily report.

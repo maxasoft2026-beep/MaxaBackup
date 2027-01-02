@@ -7,12 +7,16 @@ Save¦Salva le impostazioni
 TabFolders¦Cartelle
 TabRestore¦Ripristino
 TabHistory¦Cronologia
-Sources¦Cartelle di cui fare il backup
+Sources¦Cartelle e file di cui fare il backup
 AddFolder¦Aggiungi cartella…
+AddFile¦Aggiungi file…
 Remove¦Rimuovi
 Exclusions¦Esclusioni
 UseDefaults¦Salta i file temporanei (temporanei di Office, Thumbs.db, Temp, node_modules, bin, obj …)
 Patterns¦Regole proprie, una per riga (es. *.iso, Archivio 2015/, Projects/*/bin/)
+ExcludeFolder¦Escludi una cartella…
+ExcludeFile¦Escludi un file…
+ErrExcludeOutside¦Scegli qualcosa all’interno delle cartelle di questa attività.
 MaxSize¦Salta i file più grandi di (MB, vuoto = nessun limite)
 Targets¦Destinazioni: dove e come viene copiata questa attività. Un’attività può avere più destinazioni con metodi diversi.
 AddTarget¦Aggiungi destinazione
@@ -275,7 +279,7 @@ SumTargets¦Destinazioni
 SumChecks¦Controlli
 SumChecksValue¦copie più vecchie ogni {0} giorni, prova di ripristino ogni {1} giorni
 SaveAndRun¦Salva e avvia ora
-ErrNoSources¦Aggiungi almeno una cartella.
+ErrNoSources¦Aggiungi almeno una cartella o un file.
 ErrNoTargets¦Aggiungi almeno una destinazione.
 EditTargetShort¦Modifica…
 RemoveTargetShort¦Rimuovi
@@ -307,6 +311,21 @@ StLargestFiles¦File più grandi
 StLargestFolders¦Cartelle più grandi
 StHistory¦Esecuzioni precedenti di questa destinazione
 StHistoryHint¦Un salto improvviso di tempo o dimensione può indicare un problema – o un virus che cifra i file.
+# duplicate files
+Duplicates¦File duplicati
+DupTitle¦File duplicati – {0}
+DupHint¦File con lo stesso contenuto, secondo il backup del {0} ({1}). MaxaBackup li mostra soltanto e non elimina nulla. Prima di eliminare un file, verifica che nessuno ne abbia bisogno in quel posto.
+DupSum¦{0} gruppi · {1} file · si potrebbero liberare {2}
+DupFirst¦Sono mostrati solo i {0} gruppi che occupano più spazio.
+DupNone¦Nessun file duplicato trovato.
+DupNoBackup¦Non c’è ancora un backup con cui confrontare, oppure il suo disco non è collegato. Avvia prima l’attività.
+DupSmall¦Mostra anche i file sotto 1 MB
+DupGroup¦{0} file da {1} · si potrebbero liberare {2}
+DupOpen¦Apri la cartella
+DupSave¦Salva per Excel…
+DupSaved¦Salvato: {0}
+DupGone¦Questo file non c’è più.
+DupFile¦File
 StColWhen¦Quando
 StColTime¦Durata
 StColSize¦Dimensione
@@ -370,13 +389,13 @@ UpdateFailed¦Il controllo non è riuscito. Riprova più tardi.
 H1_T¦Cosa fa MaxaBackup
 H1_B¦MaxaBackup conserva copie delle tue cartelle su un altro disco, un disco USB, una cartella di rete (NAS) o nella cartella di Google Drive. Funziona secondo una pianificazione, anche quando nessuno ha effettuato l’accesso, perché il lavoro lo fa un servizio di Windows. La finestra serve solo per vedere e impostare; puoi chiuderla.\nOgni nuova copia viene riletta e confrontata con l’originale.
 H2_T¦La tua prima attività
-H2_B¦Premi «Nuova attività» e segui i cinque passaggi: nome, cartelle, dove vanno le copie, controlli e riepilogo. «Salva e avvia ora» fa subito la prima copia.\nPer modificare un’attività in seguito, premi «Modifica» o fai doppio clic su di essa. Eliminando un’attività le sue copie restano.
+H2_B¦Premi «Nuova attività» e segui i cinque passaggi: nome, cartelle, dove vanno le copie, controlli e riepilogo. «Salva e avvia ora» fa subito la prima copia.\nPer modificare un’attività in seguito, premi «Modifica» o fai doppio clic su di essa. Eliminando un’attività le sue copie restano. Con «Aggiungi file…» scegli un singolo file invece di un’intera cartella.
 H3_T¦Dove vanno le copie
 H3_B¦Un’attività può avere più destinazioni, per esempio un secondo disco e un NAS.\nDisco di questo computer: protegge dagli errori, ma non se si guasta quello stesso disco.\nDisco esterno: riconosciuto dal numero di serie, quindi la lettera può cambiare.\nCartella di rete (NAS): con un proprio utente e senza lettera di unità, così un virus che cerca le unità non la vede. I nomi troppo lunghi per il NAS vengono accorciati lì; con il ripristino tornano i nomi completi.\nGoogle Drive: la cartella del programma Google Drive di questo computer.\nChiavetta USB: solo come copia aggiuntiva, mai come unica; può guastarsi senza preavviso.\nDopo la copia su un disco esterno, scollegalo e conservalo in un altro posto: così né un virus né un incendio lo raggiungono.
 H4_T¦Come copia
 H4_B¦Copia dei file: i file così come sono, si aprono con Esplora file. Quelli modificati ed eliminati restano come versioni precedenti.\n7-Zip completo: ogni volta un archivio tutto nuovo.\n7-Zip incrementale: un archivio completo, poi solo ciò che è cambiato dall’ultimo backup. Il più piccolo.\n7-Zip differenziale: un archivio completo, poi tutto ciò che è cambiato da quello. Per ripristinare bastano due file.\nUna compressione più alta richiede più tempo e memoria. Per foto, video e PDF basta 1. Un archivio può avere una password; senza di essa nessuno, noi compresi, può aprirlo.\nI file aperti in un altro programma vengono letti da un’istantanea che Windows crea per la durata del backup. Funziona con dischi interni ed esterni NTFS o ReFS; altrove i file vengono letti direttamente. La casella è nelle impostazioni della destinazione.
 H5_T¦Pianificazione ed esclusioni
-H5_B¦Ogni destinazione ha la sua pianificazione: a mano, ogni N minuti, ogni giorno, giorni scelti o quando si collega il disco esterno. Un’esecuzione saltata perché il computer era spento parte alla riaccensione.\nLe attività vengono eseguite una dopo l’altra. I file temporanei vengono saltati; nella scheda «Cartelle» puoi aggiungere regole tue e un limite di dimensione.
+H5_B¦Ogni destinazione ha la sua pianificazione: a mano, ogni N minuti, ogni giorno, giorni scelti o quando si collega il disco esterno. Un’esecuzione saltata perché il computer era spento parte alla riaccensione.\nLe attività vengono eseguite una dopo l’altra. I file temporanei vengono saltati; nella scheda «Cartelle» puoi aggiungere regole tue e un limite di dimensione. Con «Escludi una cartella…» e «Escludi un file…» si scelgono con il mouse.
 H6_T¦La schermata iniziale
 H6_B¦Ogni computer è mostrato con le sue attività. «Avvia» fa partire subito un’attività. «Pausa» la ferma per un po’ e «Riprendi» continua dallo stesso punto; intanto le altre attività di quel computer aspettano. Mentre un’attività è in corso vedi la fase, la percentuale e il tempo rimanente.\nGli indicatori in basso mostrano processore e memoria. Fai clic su un’attività per vedere quanto è pieno il disco con le sue copie e che cosa non è andato nelle ultime esecuzioni; il testo si può copiare.\nSotto ci sono i dischi del computer. Un disco nuovo appare da solo. Un disco interno o una posizione di rete che manca resta in rosso finché non torna o finché non lo elimini dall’elenco con ✕. I dischi esterni e le chiavette USB si vedono solo mentre sono collegati.
 H7_T¦Controlli
@@ -384,7 +403,7 @@ H7_B¦Una copia che non si può leggere è peggio di nessuna, perché ci fai aff
 H8_T¦Ripristinare i file
 H8_B¦Apri l’attività, scheda «Ripristino», scegli la destinazione e il momento e premi «Ripristina in una cartella…». I file vanno nella cartella scelta, mai sopra gli originali. Per ripristinarne solo una parte, digita l’inizio del percorso.\nSenza MaxaBackup: una copia dei file si apre con Esplora file (cartella «current»), un archivio con 7-Zip.
 H9_T¦Cronologia e statistiche
-H9_B¦La scheda «Cronologia» di un’attività elenca ogni esecuzione con i suoi messaggi. «Statistiche» mostra il tempo di ogni fase, dimensione e velocità, processore e memoria usati, lo spazio libero prima e dopo, i file e le cartelle più grandi e le esecuzioni precedenti. Un salto improvviso di dimensione o tempo può indicare un problema, perfino un virus che cifra i file.
+H9_B¦La scheda «Cronologia» di un’attività elenca ogni esecuzione con i suoi messaggi. «Statistiche» mostra il tempo di ogni fase, dimensione e velocità, processore e memoria usati, lo spazio libero prima e dopo, i file e le cartelle più grandi e le esecuzioni precedenti. Un salto improvviso di dimensione o tempo può indicare un problema, perfino un virus che cifra i file.\n«File duplicati», accanto al nome dell’attività scelta, elenca i file con lo stesso contenuto secondo il suo ultimo backup e quanto spazio occupano. Li mostra soltanto; non viene eliminato nulla.
 H10_T¦Gestire altri computer
 H10_B¦Da una sola finestra puoi gestire MaxaBackup su altri computer, per esempio un server.\n1. Sull’altro computer: «Gestione remota…» e «Mostra codice di abbinamento».\n2. Qui: «Aggiungi computer…», il suo indirizzo e il codice.\nPoi le sue attività appaiono qui, e «Desktop remoto» mostra il suo schermo; su quello schermo una barra rossa dice chi è connesso. Funziona solo nella rete locale o via VPN e solo tra computer abbinati.
 H11_T¦Aggiornamenti
@@ -525,7 +544,7 @@ Msg.NoDisk.do¦Colleghi il disco e avvii di nuovo il backup.
 Msg.NoServer.do¦Controlli che il dispositivo di rete sia acceso e in rete, e nome utente e password della destinazione.
 Msg.NoGoogle¦La cartella di Google Drive non c’è: {p}
 Msg.NoGoogle.do¦Controlli che Google Drive per computer sia avviato e con l’accesso effettuato.
-Msg.NoSource¦La cartella di cui fare il backup non c’è: {p}
+Msg.NoSource¦La cartella o il file di cui fare il backup non c’è: {p}
 Msg.NoSource.do¦Controlli se è stata spostata o rinominata, o se manca il suo disco, e corregga l’attività.
 Msg.FolderUnread¦{f}: la cartella non è leggibile
 Msg.NothingToArchive¦Non c’è nulla da archiviare: nessun file leggibile nelle cartelle.

@@ -7,12 +7,16 @@ Save¦Einstellungen speichern
 TabFolders¦Ordner
 TabRestore¦Wiederherstellen
 TabHistory¦Verlauf
-Sources¦Zu sichernde Ordner
+Sources¦Zu sichernde Ordner und Dateien
 AddFolder¦Ordner hinzufügen…
+AddFile¦Datei hinzufügen…
 Remove¦Entfernen
 Exclusions¦Ausnahmen
 UseDefaults¦Temporäre Dateien überspringen (Office-Temporärdateien, Thumbs.db, Temp, node_modules, bin, obj …)
 Patterns¦Eigene Regeln, eine pro Zeile (z. B. *.iso, Archiv 2015/, Projects/*/bin/)
+ExcludeFolder¦Ordner ausschließen…
+ExcludeFile¦Datei ausschließen…
+ErrExcludeOutside¦Wählen Sie etwas innerhalb der Ordner dieser Aufgabe.
 MaxSize¦Dateien überspringen, die größer sind als (MB, leer = keine Grenze)
 Targets¦Ziele: wohin und wie diese Aufgabe kopiert wird. Eine Aufgabe kann mehrere Ziele mit verschiedenen Methoden haben.
 AddTarget¦Ziel hinzufügen
@@ -275,7 +279,7 @@ SumTargets¦Ziele
 SumChecks¦Prüfungen
 SumChecksValue¦ältere Kopien alle {0} Tage, Probewiederherstellung alle {1} Tage
 SaveAndRun¦Speichern und jetzt starten
-ErrNoSources¦Fügen Sie mindestens einen Ordner hinzu.
+ErrNoSources¦Fügen Sie mindestens einen Ordner oder eine Datei hinzu.
 ErrNoTargets¦Fügen Sie mindestens ein Ziel hinzu.
 EditTargetShort¦Ändern…
 RemoveTargetShort¦Entfernen
@@ -307,6 +311,21 @@ StLargestFiles¦Größte Dateien
 StLargestFolders¦Größte Ordner
 StHistory¦Frühere Läufe dieses Ziels
 StHistoryHint¦Ein plötzlicher Sprung bei Zeit oder Größe kann ein Problem bedeuten – oder einen Virus, der Dateien verschlüsselt.
+# duplicate files
+Duplicates¦Doppelte Dateien
+DupTitle¦Doppelte Dateien – {0}
+DupHint¦Dateien mit gleichem Inhalt laut der Sicherung vom {0} ({1}). MaxaBackup zeigt sie nur an und löscht nichts. Prüfen Sie vor dem Löschen, ob jemand die Datei genau dort braucht.
+DupSum¦{0} Gruppen · {1} Dateien · {2} könnten frei werden
+DupFirst¦Nur die {0} Gruppen mit dem größten Platzbedarf werden angezeigt.
+DupNone¦Keine doppelten Dateien gefunden.
+DupNoBackup¦Es gibt noch keine Sicherung zum Vergleichen, oder ihr Laufwerk ist nicht angeschlossen. Starten Sie zuerst die Aufgabe.
+DupSmall¦Auch Dateien unter 1 MB anzeigen
+DupGroup¦{0} Dateien zu je {1} · {2} könnten frei werden
+DupOpen¦Ordner öffnen
+DupSave¦Für Excel speichern…
+DupSaved¦Gespeichert: {0}
+DupGone¦Diese Datei ist nicht mehr vorhanden.
+DupFile¦Datei
 StColWhen¦Wann
 StColTime¦Dauer
 StColSize¦Größe
@@ -370,13 +389,13 @@ UpdateFailed¦Die Prüfung ist fehlgeschlagen. Versuchen Sie es später erneut.
 H1_T¦Was MaxaBackup macht
 H1_B¦MaxaBackup bewahrt Kopien Ihrer Ordner auf einem anderen Datenträger, einem USB-Datenträger, in einem Netzwerkordner (NAS) oder im Google-Drive-Ordner auf. Es arbeitet nach Zeitplan, auch wenn niemand angemeldet ist, denn die Arbeit macht ein Windows-Dienst. Das Fenster zeigt nur an und stellt ein; Sie können es schließen.\nJede neue Kopie wird zurückgelesen und mit dem Original verglichen.
 H2_T¦Ihre erste Aufgabe
-H2_B¦Klicken Sie auf „Neue Aufgabe“ und folgen Sie den fünf Schritten: Name, Ordner, Ziel der Kopien, Prüfungen und Übersicht. „Speichern und jetzt starten“ macht sofort die erste Kopie.\nUm eine Aufgabe später zu ändern, klicken Sie auf „Bearbeiten“ oder doppelt auf die Aufgabe. Beim Löschen einer Aufgabe bleiben ihre Kopien erhalten.
+H2_B¦Klicken Sie auf „Neue Aufgabe“ und folgen Sie den fünf Schritten: Name, Ordner, Ziel der Kopien, Prüfungen und Übersicht. „Speichern und jetzt starten“ macht sofort die erste Kopie.\nUm eine Aufgabe später zu ändern, klicken Sie auf „Bearbeiten“ oder doppelt auf die Aufgabe. Beim Löschen einer Aufgabe bleiben ihre Kopien erhalten. Mit „Datei hinzufügen…“ wählen Sie eine einzelne Datei statt eines ganzen Ordners.
 H3_T¦Wohin die Kopien kommen
 H3_B¦Eine Aufgabe kann mehrere Ziele haben, zum Beispiel einen zweiten Datenträger und ein NAS.\nDatenträger dieses Computers: schützt vor Fehlern, aber nicht, wenn derselbe Datenträger ausfällt.\nExterner Datenträger: wird an der Seriennummer erkannt, der Buchstabe darf sich ändern.\nNetzwerkordner (NAS): mit eigenem Benutzer und ohne Laufwerksbuchstaben, damit ein Virus, der Laufwerke sucht, ihn nicht sieht. Für das NAS zu lange Namen werden dort gekürzt; beim Wiederherstellen kommen die vollen Namen zurück.\nGoogle Drive: der Ordner des Programms Google Drive auf diesem Computer.\nUSB-Stick: nur als zusätzliche Kopie, nie als einzige; er kann ohne Vorwarnung ausfallen.\nTrennen Sie einen externen Datenträger nach dem Kopieren und bewahren Sie ihn an einem anderen Ort auf: So erreichen ihn weder ein Virus noch ein Brand.
 H4_T¦Wie kopiert wird
 H4_B¦Kopie der Dateien: die Dateien, wie sie sind, im Explorer zu öffnen. Geänderte und gelöschte Dateien bleiben als ältere Versionen erhalten.\n7-Zip vollständig: jedes Mal ein ganz neues Archiv.\n7-Zip inkrementell: ein vollständiges Archiv, danach nur das seit der letzten Sicherung Geänderte. Am kleinsten.\n7-Zip differenziell: ein vollständiges Archiv, danach alles seither Geänderte. Zum Wiederherstellen genügen zwei Dateien.\nEine höhere Komprimierung braucht mehr Zeit und Arbeitsspeicher. Für Fotos, Videos und PDF genügt 1. Ein Archiv kann ein Kennwort haben; ohne es kann niemand, auch wir nicht, das Archiv öffnen.\nDateien, die in einem anderen Programm geöffnet sind, werden aus einer Momentaufnahme gelesen, die Windows für die Dauer der Sicherung erstellt. Das geht bei internen und externen Datenträgern mit NTFS oder ReFS; sonst werden die Dateien direkt gelesen. Das Häkchen ist in den Einstellungen des Ziels.
 H5_T¦Zeitplan und Ausnahmen
-H5_B¦Jedes Ziel hat seinen eigenen Zeitplan: von Hand, alle N Minuten, täglich, an bestimmten Tagen oder beim Anschließen des externen Datenträgers. Ein Lauf, der ausfiel, weil der Computer aus war, startet nach dem Einschalten.\nDie Aufgaben laufen nacheinander. Temporäre Dateien werden übersprungen; auf der Registerkarte „Ordner“ können Sie eigene Regeln und eine Größengrenze angeben.
+H5_B¦Jedes Ziel hat seinen eigenen Zeitplan: von Hand, alle N Minuten, täglich, an bestimmten Tagen oder beim Anschließen des externen Datenträgers. Ein Lauf, der ausfiel, weil der Computer aus war, startet nach dem Einschalten.\nDie Aufgaben laufen nacheinander. Temporäre Dateien werden übersprungen; auf der Registerkarte „Ordner“ können Sie eigene Regeln und eine Größengrenze angeben. Mit „Ordner ausschließen…“ und „Datei ausschließen…“ wählen Sie sie mit der Maus aus.
 H6_T¦Der Startbildschirm
 H6_B¦Jeder Computer wird mit seinen Aufgaben gezeigt. „Starten“ startet eine Aufgabe sofort. „Pause“ hält sie an, „Fortsetzen“ macht an derselben Stelle weiter; inzwischen warten die anderen Aufgaben dieses Computers. Während eine Aufgabe läuft, sehen Sie Schritt, Prozent und Restzeit.\nDie Anzeigen unten zeigen Prozessor und Arbeitsspeicher. Klicken Sie auf eine Aufgabe, um zu sehen, wie voll der Datenträger mit ihren Kopien ist und was bei den letzten Läufen schiefging; der Text lässt sich kopieren.\nDarunter stehen die Datenträger des Computers. Ein neuer erscheint von selbst. Ein interner Datenträger oder Netzwerkort, der fehlt, bleibt rot, bis er wieder da ist oder Sie ihn mit ✕ aus der Liste löschen. Externe Datenträger und USB-Sticks sind nur zu sehen, solange sie angeschlossen sind.
 H7_T¦Prüfungen
@@ -384,7 +403,7 @@ H7_B¦Eine Kopie, die sich nicht lesen lässt, ist schlimmer als keine, denn Sie
 H8_T¦Dateien wiederherstellen
 H8_B¦Öffnen Sie die Aufgabe, Registerkarte „Wiederherstellen“, wählen Sie Ziel und Zeitpunkt und klicken Sie auf „In Ordner wiederherstellen…“. Die Dateien kommen in den gewählten Ordner, nie über die Originale. Für nur einen Teil geben Sie den Anfang seines Pfads ein.\nOhne MaxaBackup: Eine Kopie der Dateien öffnen Sie im Explorer (Ordner „current“), ein Archiv mit 7-Zip.
 H9_T¦Verlauf und Statistik
-H9_B¦Die Registerkarte „Verlauf“ einer Aufgabe zeigt jeden Lauf mit seinen Meldungen. „Statistik“ zeigt die Dauer jedes Schritts, Größe und Geschwindigkeit, Prozessor und Arbeitsspeicher, den freien Platz vorher und nachher, die größten Dateien und Ordner und frühere Läufe. Ein plötzlicher Sprung bei Größe oder Zeit kann ein Problem bedeuten, sogar einen Virus, der Dateien verschlüsselt.
+H9_B¦Die Registerkarte „Verlauf“ einer Aufgabe zeigt jeden Lauf mit seinen Meldungen. „Statistik“ zeigt die Dauer jedes Schritts, Größe und Geschwindigkeit, Prozessor und Arbeitsspeicher, den freien Platz vorher und nachher, die größten Dateien und Ordner und frühere Läufe. Ein plötzlicher Sprung bei Größe oder Zeit kann ein Problem bedeuten, sogar einen Virus, der Dateien verschlüsselt.\n„Doppelte Dateien“ neben dem Namen der gewählten Aufgabe zeigt die Dateien mit gleichem Inhalt laut der letzten Sicherung und ihren Platzbedarf. Sie werden nur angezeigt; nichts wird gelöscht.
 H10_T¦Andere Computer verwalten
 H10_B¦Aus einem Fenster können Sie MaxaBackup auf anderen Computern verwalten, zum Beispiel auf einem Server.\n1. Auf dem anderen Computer: „Fernverwaltung…“ und „Kopplungscode anzeigen“.\n2. Hier: „Computer hinzufügen…“, seine Adresse und der Code.\nDanach erscheinen seine Aufgaben hier, und „Remotedesktop“ zeigt seinen Bildschirm; dort nennt eine rote Leiste, wer verbunden ist. Es funktioniert nur im lokalen Netzwerk oder über VPN und nur zwischen gekoppelten Computern.
 H11_T¦Updates
@@ -525,7 +544,7 @@ Msg.NoDisk.do¦Schließen Sie den Datenträger an und starten Sie die Sicherung 
 Msg.NoServer.do¦Prüfen Sie, ob das Netzwerkgerät eingeschaltet und im Netz ist, sowie Benutzername und Kennwort des Ziels.
 Msg.NoGoogle¦Der Google-Drive-Ordner ist nicht da: {p}
 Msg.NoGoogle.do¦Prüfen Sie, ob Google Drive for Desktop läuft und angemeldet ist.
-Msg.NoSource¦Der zu sichernde Ordner fehlt: {p}
+Msg.NoSource¦Der zu sichernde Ordner oder die Datei wurde nicht gefunden: {p}
 Msg.NoSource.do¦Prüfen Sie, ob er verschoben oder umbenannt wurde oder sein Datenträger fehlt, und korrigieren Sie die Aufgabe.
 Msg.FolderUnread¦{f}: Der Ordner ist nicht lesbar
 Msg.NothingToArchive¦Es gibt nichts zu archivieren: Keine Datei in den Ordnern ist lesbar.

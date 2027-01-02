@@ -66,8 +66,8 @@ public class LanguageTests
     {
         var named = new[]
         {
-            ("H2_B", "NewTask"), ("H2_B", "SaveAndRun"), ("H2_B", "Edit"), ("H5_B", "TabFolders"), ("H6_B", "Run"), ("H6_B", "Pause"), ("H6_B", "Resume"),
-            ("H7_B", "GeneralSettings"), ("H7_B", "TabChecks"), ("H8_B", "TabRestore"), ("H8_B", "RestoreTo"), ("H9_B", "TabHistory"), ("H9_B", "Statistics"),
+            ("H2_B", "NewTask"), ("H2_B", "AddFile"), ("H2_B", "SaveAndRun"), ("H2_B", "Edit"), ("H5_B", "TabFolders"), ("H5_B", "ExcludeFolder"), ("H5_B", "ExcludeFile"), ("H6_B", "Run"), ("H6_B", "Pause"), ("H6_B", "Resume"),
+            ("H7_B", "GeneralSettings"), ("H7_B", "TabChecks"), ("H8_B", "TabRestore"), ("H8_B", "RestoreTo"), ("H9_B", "TabHistory"), ("H9_B", "Statistics"), ("H9_B", "Duplicates"),
             ("H10_B", "RemoteManagement"), ("H10_B", "ShowCode"), ("H10_B", "AddComputer"), ("H10_B", "RemoteDesktop"), ("H11_B", "CheckUpdates"),
         };
         foreach (var (section, key) in named)

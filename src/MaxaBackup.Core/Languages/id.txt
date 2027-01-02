@@ -7,12 +7,16 @@ Save¦Simpan pengaturan
 TabFolders¦Folder
 TabRestore¦Pulihkan
 TabHistory¦Riwayat
-Sources¦Folder yang dicadangkan
+Sources¦Folder dan file yang dicadangkan
 AddFolder¦Tambah folder…
+AddFile¦Tambah file…
 Remove¦Hapus
 Exclusions¦Pengecualian
 UseDefaults¦Lewati file sementara (file sementara Office, Thumbs.db, Temp, node_modules, bin, obj …)
 Patterns¦Aturan sendiri, satu per baris (mis. *.iso, Arsip 2015/, Proyek/*/bin/)
+ExcludeFolder¦Kecualikan folder…
+ExcludeFile¦Kecualikan file…
+ErrExcludeOutside¦Pilih sesuatu di dalam folder tugas ini.
 MaxSize¦Lewati file yang lebih besar dari (MB, kosong = tanpa batas)
 Targets¦Tujuan: ke mana dan bagaimana tugas ini disalin. Satu tugas dapat memiliki beberapa tujuan dengan metode berbeda.
 AddTarget¦Tambah tujuan
@@ -275,7 +279,7 @@ SumTargets¦Tujuan
 SumChecks¦Pemeriksaan
 SumChecksValue¦salinan lama setiap {0} hari, uji pemulihan setiap {1} hari
 SaveAndRun¦Simpan dan jalankan sekarang
-ErrNoSources¦Tambahkan sedikitnya satu folder.
+ErrNoSources¦Tambahkan sedikitnya satu folder atau file.
 ErrNoTargets¦Tambahkan sedikitnya satu tujuan.
 EditTargetShort¦Ubah…
 RemoveTargetShort¦Hapus
@@ -307,6 +311,21 @@ StLargestFiles¦File terbesar
 StLargestFolders¦Folder terbesar
 StHistory¦Proses sebelumnya untuk tujuan ini
 StHistoryHint¦Lonjakan mendadak pada waktu atau ukuran bisa berarti ada masalah – atau virus yang mengenkripsi file.
+# duplicate files
+Duplicates¦File duplikat
+DupTitle¦File duplikat – {0}
+DupHint¦File dengan isi yang sama, menurut cadangan {0} ({1}). MaxaBackup hanya menampilkannya dan tidak menghapus apa pun. Sebelum menghapus file, pastikan tidak ada yang membutuhkannya di tempat itu.
+DupSum¦{0} grup · {1} file · {2} dapat dikosongkan
+DupFirst¦Hanya {0} grup yang paling banyak memakan tempat yang ditampilkan.
+DupNone¦Tidak ada file duplikat.
+DupNoBackup¦Belum ada cadangan untuk dibandingkan, atau disknya tidak terhubung. Jalankan tugas dahulu.
+DupSmall¦Tampilkan juga file di bawah 1 MB
+DupGroup¦{0} file berukuran {1} · {2} dapat dikosongkan
+DupOpen¦Buka folder
+DupSave¦Simpan untuk Excel…
+DupSaved¦Tersimpan: {0}
+DupGone¦File ini sudah tidak ada.
+DupFile¦File
 StColWhen¦Kapan
 StColTime¦Waktu
 StColSize¦Ukuran
@@ -370,13 +389,13 @@ UpdateFailed¦Pemeriksaan tidak berhasil. Coba lagi nanti.
 H1_T¦Apa yang dilakukan MaxaBackup
 H1_B¦MaxaBackup menyimpan salinan folder Anda di disk lain, disk USB, folder jaringan (NAS), atau folder Google Drive. Ia bekerja menurut jadwal, bahkan saat tidak ada yang masuk ke Windows, karena pekerjaannya dilakukan oleh layanan Windows. Jendela hanya menampilkan dan mengatur; Anda boleh menutupnya.\nSetiap salinan baru dibaca kembali dan dibandingkan dengan aslinya.
 H2_T¦Tugas pertama Anda
-H2_B¦Tekan “Tugas baru” dan ikuti lima langkahnya: nama, folder, ke mana salinan disimpan, pemeriksaan, dan ringkasan. “Simpan dan jalankan sekarang” langsung membuat salinan pertama.\nUntuk mengubah tugas nanti, tekan “Edit” atau klik dua kali tugas itu. Menghapus tugas tidak menghapus salinannya.
+H2_B¦Tekan “Tugas baru” dan ikuti lima langkahnya: nama, folder, ke mana salinan disimpan, pemeriksaan, dan ringkasan. “Simpan dan jalankan sekarang” langsung membuat salinan pertama.\nUntuk mengubah tugas nanti, tekan “Edit” atau klik dua kali tugas itu. Menghapus tugas tidak menghapus salinannya. Dengan “Tambah file…” Anda memilih satu file, bukan seluruh folder.
 H3_T¦Ke mana salinan disimpan
 H3_B¦Satu tugas dapat memiliki beberapa tujuan, misalnya disk kedua dan NAS.\nDisk komputer ini: melindungi dari kekeliruan, tetapi tidak bila disk yang sama rusak.\nDisk eksternal: dikenali dari nomor serinya, jadi hurufnya boleh berubah.\nFolder jaringan (NAS): dengan nama pengguna sendiri dan tanpa huruf drive, sehingga virus yang mencari drive tidak melihatnya. Nama yang terlalu panjang untuk NAS dipendekkan di sana; pemulihan mengembalikan nama lengkapnya.\nGoogle Drive: folder program Google Drive di komputer ini.\nFlash disk USB: hanya sebagai salinan tambahan, jangan pernah sebagai satu-satunya; bisa rusak tanpa peringatan.\nSetelah menyalin ke disk eksternal, lepaskan dan simpan di tempat lain: dengan begitu virus maupun kebakaran tidak menjangkaunya.
 H4_T¦Bagaimana cara menyalinnya
 H4_B¦Salinan file: file apa adanya, dapat Anda buka di Explorer. File yang diubah dan dihapus disimpan sebagai versi lama.\n7-Zip penuh: setiap kali satu arsip baru yang utuh.\n7-Zip inkremental: satu arsip penuh, lalu hanya yang berubah sejak cadangan terakhir. Paling kecil.\n7-Zip diferensial: satu arsip penuh, lalu semua yang berubah sejak arsip penuh itu. Pemulihan hanya memerlukan dua file.\nKompresi yang lebih tinggi memerlukan lebih banyak waktu dan memori. Untuk foto, video, dan file PDF cukup 1. Arsip dapat diberi kata sandi; tanpa kata sandi itu tidak seorang pun, termasuk kami, dapat membukanya.\nFile yang terbuka di program lain dibaca dari snapshot yang dibuat Windows selama pencadangan. Ini berfungsi untuk disk internal dan eksternal dengan NTFS atau ReFS; di tempat lain file dibaca langsung. Kotak centangnya ada di pengaturan tujuan.
 H5_T¦Jadwal dan pengecualian
-H5_B¦Setiap tujuan memiliki jadwal sendiri: manual, setiap N menit, setiap hari, pada hari tertentu, atau saat disk eksternal tersambung. Proses yang terlewat karena komputer mati dimulai saat komputer menyala lagi.\nTugas berjalan satu per satu. File sementara dilewati; di tab “Folder” Anda dapat menambah aturan sendiri dan batas ukuran.
+H5_B¦Setiap tujuan memiliki jadwal sendiri: manual, setiap N menit, setiap hari, pada hari tertentu, atau saat disk eksternal tersambung. Proses yang terlewat karena komputer mati dimulai saat komputer menyala lagi.\nTugas berjalan satu per satu. File sementara dilewati; di tab “Folder” Anda dapat menambah aturan sendiri dan batas ukuran. Dengan “Kecualikan folder…” dan “Kecualikan file…” Anda memilihnya dengan mouse.
 H6_T¦Layar awal
 H6_B¦Setiap komputer ditampilkan bersama tugas-tugasnya. “Jalankan” memulai tugas sekarang. “Jeda” menghentikannya sementara dan “Lanjutkan” meneruskannya dari tempat yang sama; sementara itu tugas lain di komputer tersebut menunggu. Selama tugas berjalan, Anda melihat langkah, persentase, dan sisa waktunya.\nPengukur di bawah menunjukkan prosesor dan memori. Klik sebuah tugas untuk melihat seberapa penuh disk yang berisi salinannya dan apa yang salah pada proses terakhir; teks itu dapat Anda salin.\nDi bawahnya ada disk komputer. Disk baru muncul dengan sendirinya. Disk internal atau lokasi jaringan yang hilang tetap berwarna merah sampai kembali atau sampai Anda menghapusnya dari daftar dengan ✕. Disk eksternal dan flash disk USB hanya ditampilkan selama tersambung.
 H7_T¦Pemeriksaan
@@ -384,7 +403,7 @@ H7_B¦Salinan yang tidak dapat dibaca lebih buruk daripada tidak ada sama sekali
 H8_T¦Memulihkan file
 H8_B¦Buka tugas, tab “Pulihkan”, pilih tujuan dan waktunya, lalu tekan “Pulihkan ke folder…”. File masuk ke folder yang Anda pilih, tidak pernah menimpa aslinya. Untuk memulihkan sebagian saja, ketik awal jalurnya.\nTanpa MaxaBackup: salinan file dibuka di Explorer (folder “current”), arsip dibuka dengan 7-Zip.
 H9_T¦Riwayat dan statistik
-H9_B¦Tab “Riwayat” pada tugas mencantumkan setiap proses beserta pesannya. “Statistik” menampilkan waktu tiap langkah, ukuran dan kecepatan, prosesor dan memori yang dipakai, ruang kosong sebelum dan sesudahnya, file dan folder terbesar, serta proses sebelumnya. Lonjakan mendadak pada ukuran atau waktu bisa berarti ada masalah, bahkan virus yang mengenkripsi file.
+H9_B¦Tab “Riwayat” pada tugas mencantumkan setiap proses beserta pesannya. “Statistik” menampilkan waktu tiap langkah, ukuran dan kecepatan, prosesor dan memori yang dipakai, ruang kosong sebelum dan sesudahnya, file dan folder terbesar, serta proses sebelumnya. Lonjakan mendadak pada ukuran atau waktu bisa berarti ada masalah, bahkan virus yang mengenkripsi file.\n“File duplikat”, di samping nama tugas yang dipilih, menampilkan file dengan isi yang sama menurut cadangan terakhirnya dan ruang yang dipakai. File hanya ditampilkan; tidak ada yang dihapus.
 H10_T¦Mengelola komputer lain
 H10_B¦Dari satu jendela Anda dapat mengelola MaxaBackup di komputer lain, misalnya di server.\n1. Di komputer lain: “Pengelolaan jarak jauh…” dan “Tampilkan kode pemasangan”.\n2. Di sini: “Tambah komputer…”, alamatnya, dan kodenya.\nSetelah itu tugas-tugasnya muncul di sini, dan “Desktop jarak jauh” menampilkan layarnya; di layar itu sebuah bilah merah memberi tahu siapa yang tersambung. Hanya berfungsi di jaringan lokal atau melalui VPN dan hanya di antara komputer yang dipasangkan.
 H11_T¦Pembaruan
@@ -525,7 +544,7 @@ Msg.NoDisk.do¦Sambungkan disk dan mulai lagi pencadangan.
 Msg.NoServer.do¦Periksa apakah perangkat jaringan menyala dan ada di jaringan, serta nama pengguna dan kata sandi tujuan.
 Msg.NoGoogle¦Folder Google Drive tidak ada: {p}
 Msg.NoGoogle.do¦Periksa apakah Google Drive untuk desktop berjalan dan sudah masuk.
-Msg.NoSource¦Folder yang dicadangkan tidak ada: {p}
+Msg.NoSource¦Folder atau file yang dicadangkan tidak ditemukan: {p}
 Msg.NoSource.do¦Periksa apakah folder dipindahkan, diganti namanya, atau disknya hilang, lalu perbaiki tugasnya.
 Msg.FolderUnread¦{f}: folder tidak dapat dibaca
 Msg.NothingToArchive¦Tidak ada yang diarsipkan: tidak satu pun file di folder dapat dibaca.

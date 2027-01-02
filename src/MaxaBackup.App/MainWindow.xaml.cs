@@ -439,6 +439,11 @@ public partial class MainWindow : Window
         if (_selected is { } row) OpenTask(row.Computer, row.Job, isNew: false);
     }
 
+    private void Duplicates_Click(object sender, RoutedEventArgs e)
+    {
+        if (_selected is { } row) new DuplicatesWindow(this, row.Computer, row.Job).ShowDialog();
+    }
+
     private async void PauseTask_Click(object sender, RoutedEventArgs e)
     {
         if ((sender as FrameworkElement)?.DataContext is not TaskRow row) return;

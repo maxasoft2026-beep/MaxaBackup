@@ -47,6 +47,8 @@
                             <TextBlock DockPanel.Dock="Top" Style="{StaticResource Header}" Text="{Binding [Sources], Source={x:Static local:Loc.I}}" />
                             <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" Margin="0,8,0,0">
                                 <Button Content="{Binding [AddFolder], Source={x:Static local:Loc.I}}" Click="AddSource_Click" />
+                                <!-- 0.9.0 -->
+                                <Button x:Name="AddFile" Content="{Binding [AddFile], Source={x:Static local:Loc.I}}" Click="AddFile_Click" />
                                 <Button Content="{Binding [Remove], Source={x:Static local:Loc.I}}" Click="RemoveSource_Click" />
                             </StackPanel>
                             <ListBox x:Name="SourcesList" ItemsSource="{Binding Sources}" />
@@ -57,7 +59,12 @@
                                 <TextBlock TextWrapping="Wrap" Text="{Binding [UseDefaults], Source={x:Static local:Loc.I}}" />
                             </CheckBox>
                             <TextBlock Style="{StaticResource Label}" TextWrapping="Wrap" Text="{Binding [Patterns], Source={x:Static local:Loc.I}}" />
-                            <TextBox x:Name="PatternsBox" AcceptsReturn="True" Height="150" VerticalScrollBarVisibility="Auto" />
+                            <TextBox x:Name="PatternsBox" AcceptsReturn="True" Height="150" VerticalScrollBarVisibility="Auto" Margin="0,0,0,6" />
+                            <!-- 0.9.0 -->
+                            <WrapPanel Margin="0,0,0,4">
+                                <Button Content="{Binding [ExcludeFolder], Source={x:Static local:Loc.I}}" Click="ExcludeFolder_Click" Margin="0,0,8,4" />
+                                <Button x:Name="ExcludeFile" Content="{Binding [ExcludeFile], Source={x:Static local:Loc.I}}" Click="ExcludeFile_Click" Margin="0,0,0,4" />
+                            </WrapPanel>
                             <TextBlock Style="{StaticResource Label}" Text="{Binding [MaxSize], Source={x:Static local:Loc.I}}" />
                             <TextBox Width="120" HorizontalAlignment="Left" Text="{Binding MaxFileSizeMb, TargetNullValue=''}" />
                         </StackPanel>

@@ -7,12 +7,16 @@ Save¦Instellingen opslaan
 TabFolders¦Mappen
 TabRestore¦Terugzetten
 TabHistory¦Geschiedenis
-Sources¦Mappen voor de back-up
+Sources¦Mappen en bestanden voor de back-up
 AddFolder¦Map toevoegen…
+AddFile¦Bestand toevoegen…
 Remove¦Verwijderen
 Exclusions¦Uitsluitingen
 UseDefaults¦Tijdelijke bestanden overslaan (tijdelijke Office-bestanden, Thumbs.db, Temp, node_modules, bin, obj …)
 Patterns¦Eigen regels, één per regel (bijv. *.iso, Archief 2015/, Projecten/*/bin/)
+ExcludeFolder¦Map uitsluiten…
+ExcludeFile¦Bestand uitsluiten…
+ErrExcludeOutside¦Kies iets binnen de mappen van deze taak.
 MaxSize¦Bestanden overslaan die groter zijn dan (MB, leeg = geen limiet)
 Targets¦Doelen: waar en hoe deze taak wordt gekopieerd. Een taak kan meerdere doelen met verschillende methoden hebben.
 AddTarget¦Doel toevoegen
@@ -275,7 +279,7 @@ SumTargets¦Doelen
 SumChecks¦Controles
 SumChecksValue¦oudere kopieën elke {0} dagen, hersteltest elke {1} dagen
 SaveAndRun¦Opslaan en nu uitvoeren
-ErrNoSources¦Voeg ten minste één map toe.
+ErrNoSources¦Voeg ten minste één map of bestand toe.
 ErrNoTargets¦Voeg ten minste één doel toe.
 EditTargetShort¦Wijzigen…
 RemoveTargetShort¦Verwijderen
@@ -307,6 +311,21 @@ StLargestFiles¦Grootste bestanden
 StLargestFolders¦Grootste mappen
 StHistory¦Eerdere uitvoeringen van dit doel
 StHistoryHint¦Een plotselinge sprong in tijd of grootte kan op een probleem wijzen – of op een virus dat bestanden versleutelt.
+# duplicate files
+Duplicates¦Dubbele bestanden
+DupTitle¦Dubbele bestanden – {0}
+DupHint¦Bestanden met dezelfde inhoud, volgens de back-up van {0} ({1}). MaxaBackup toont ze alleen en verwijdert niets. Controleer voordat u een bestand verwijdert of niemand het op die plaats nodig heeft.
+DupSum¦{0} groepen · {1} bestanden · {2} kan vrijkomen
+DupFirst¦Alleen de {0} groepen die de meeste ruimte innemen worden getoond.
+DupNone¦Geen dubbele bestanden gevonden.
+DupNoBackup¦Er is nog geen back-up om mee te vergelijken, of de schijf ervan is niet aangesloten. Voer eerst de taak uit.
+DupSmall¦Ook bestanden kleiner dan 1 MB tonen
+DupGroup¦{0} bestanden van {1} · {2} kan vrijkomen
+DupOpen¦Map openen
+DupSave¦Opslaan voor Excel…
+DupSaved¦Opgeslagen: {0}
+DupGone¦Dit bestand is er niet meer.
+DupFile¦Bestand
 StColWhen¦Wanneer
 StColTime¦Tijd
 StColSize¦Grootte
@@ -370,13 +389,13 @@ UpdateFailed¦Het zoeken is niet gelukt. Probeer het later opnieuw.
 H1_T¦Wat MaxaBackup doet
 H1_B¦MaxaBackup bewaart kopieën van uw mappen op een andere schijf, een USB-schijf, een netwerkmap (NAS) of in de map van Google Drive. Het werkt volgens een planning, ook als niemand is aangemeld, want een Windows-service doet het werk. Het venster toont het alleen en stelt het in; u kunt het sluiten.\nElke nieuwe kopie wordt teruggelezen en met het origineel vergeleken.
 H2_T¦Uw eerste taak
-H2_B¦Klik op “Nieuwe taak” en volg de vijf stappen: een naam, de mappen, waar de kopieën komen, de controles en een overzicht. “Opslaan en nu uitvoeren” maakt meteen de eerste kopie.\nOm een taak later te wijzigen klikt u op “Bewerken” of dubbelklikt u erop. Een taak verwijderen verwijdert de kopieën niet.
+H2_B¦Klik op “Nieuwe taak” en volg de vijf stappen: een naam, de mappen, waar de kopieën komen, de controles en een overzicht. “Opslaan en nu uitvoeren” maakt meteen de eerste kopie.\nOm een taak later te wijzigen klikt u op “Bewerken” of dubbelklikt u erop. Een taak verwijderen verwijdert de kopieën niet. Met “Bestand toevoegen…” kiest u één bestand in plaats van een hele map.
 H3_T¦Waar de kopieën komen
 H3_B¦Een taak kan meerdere doelen hebben, bijvoorbeeld een tweede schijf en een NAS.\nSchijf van deze computer: beschermt tegen vergissingen, maar niet als diezelfde schijf defect raakt.\nExterne schijf: herkend aan het serienummer, dus de letter mag veranderen.\nNetwerkmap (NAS): met een eigen gebruikersnaam en zonder stationsletter, zodat een virus dat naar stations zoekt hem niet ziet. Namen die te lang zijn voor de NAS worden daar ingekort; bij terugzetten krijgt u de volledige namen terug.\nGoogle Drive: de map van het programma Google Drive op deze computer.\nUSB-stick: alleen als extra kopie, nooit als enige; hij kan zonder waarschuwing defect raken.\nKoppel een externe schijf na het kopiëren los en bewaar hem ergens anders: dan bereikt een virus of brand hem niet.
 H4_T¦Hoe er gekopieerd wordt
 H4_B¦Kopie van de bestanden: de bestanden zoals ze zijn, u kunt ze in Verkenner openen. Gewijzigde en verwijderde bestanden worden als oudere versies bewaard.\n7-Zip volledig: elke keer een heel nieuw archief.\n7-Zip incrementeel: een volledig archief, daarna alleen wat sinds de laatste back-up is gewijzigd. Het kleinst.\n7-Zip differentieel: een volledig archief, daarna alles wat sinds dat volledige is gewijzigd. Voor terugzetten zijn maar twee bestanden nodig.\nEen hogere compressie kost meer tijd en geheugen. Voor foto’s, video’s en pdf’s is 1 genoeg. Een archief kan een wachtwoord hebben; zonder dat wachtwoord kan niemand, ook wij niet, het openen.\nBestanden die in een ander programma geopend zijn, worden gelezen uit een momentopname die Windows voor de duur van de back-up maakt. Dat werkt voor interne en externe schijven met NTFS of ReFS; elders worden de bestanden rechtstreeks gelezen. Het vinkje staat in de instellingen van het doel.
 H5_T¦Planning en uitsluitingen
-H5_B¦Elk doel heeft een eigen planning: handmatig, elke N minuten, elke dag, op gekozen dagen of wanneer de externe schijf wordt aangesloten. Een uitvoering die is gemist omdat de computer uit stond, start wanneer hij weer aan is.\nTaken worden na elkaar uitgevoerd. Tijdelijke bestanden worden overgeslagen; op het tabblad “Mappen” kunt u eigen regels en een maximale grootte toevoegen.
+H5_B¦Elk doel heeft een eigen planning: handmatig, elke N minuten, elke dag, op gekozen dagen of wanneer de externe schijf wordt aangesloten. Een uitvoering die is gemist omdat de computer uit stond, start wanneer hij weer aan is.\nTaken worden na elkaar uitgevoerd. Tijdelijke bestanden worden overgeslagen; op het tabblad “Mappen” kunt u eigen regels en een maximale grootte toevoegen. Met “Map uitsluiten…” en “Bestand uitsluiten…” kiest u ze met de muis.
 H6_T¦Het startscherm
 H6_B¦Elke computer wordt met zijn taken getoond. “Uitvoeren” start een taak nu. “Pauzeren” onderbreekt hem een tijdje en “Hervatten” gaat verder op dezelfde plek; intussen wachten de andere taken van die computer. Terwijl een taak draait, ziet u de stap, het percentage en de resterende tijd.\nDe meters onderaan tonen de processor en het geheugen. Klik op een taak om te zien hoe vol de schijf met de kopieën is en wat er bij de laatste uitvoeringen misging; u kunt die tekst kopiëren.\nDaaronder staan de schijven van de computer. Een nieuwe verschijnt vanzelf. Een interne schijf of netwerkplaats die weg is, blijft rood staan tot hij terug is of tot u hem met ✕ uit de lijst verwijdert. Externe schijven en USB-sticks worden alleen getoond zolang ze zijn aangesloten.
 H7_T¦Controles
@@ -384,7 +403,7 @@ H7_B¦Een kopie die niet gelezen kan worden is erger dan geen kopie, omdat u ero
 H8_T¦Bestanden terugzetten
 H8_B¦Open de taak, tabblad “Terugzetten”, kies het doel en het tijdstip en klik op “Terugzetten naar map…”. De bestanden komen in de map die u kiest, nooit over de originelen heen. Om maar een deel terug te zetten, typt u het begin van het pad.\nZonder MaxaBackup: een kopie van de bestanden opent u in Verkenner (map “current”), een archief met 7-Zip.
 H9_T¦Geschiedenis en statistieken
-H9_B¦Het tabblad “Geschiedenis” van een taak toont elke uitvoering met de meldingen. “Statistieken” toont de tijd van elke stap, de grootte en de snelheid, het gebruik van processor en geheugen, de vrije ruimte vooraf en achteraf, de grootste bestanden en mappen, en eerdere uitvoeringen. Een plotselinge sprong in grootte of tijd kan op een probleem wijzen, zelfs op een virus dat bestanden versleutelt.
+H9_B¦Het tabblad “Geschiedenis” van een taak toont elke uitvoering met de meldingen. “Statistieken” toont de tijd van elke stap, de grootte en de snelheid, het gebruik van processor en geheugen, de vrije ruimte vooraf en achteraf, de grootste bestanden en mappen, en eerdere uitvoeringen. Een plotselinge sprong in grootte of tijd kan op een probleem wijzen, zelfs op een virus dat bestanden versleutelt.\n“Dubbele bestanden”, naast de naam van de gekozen taak, toont de bestanden met dezelfde inhoud volgens de laatste back-up en hoeveel ruimte ze innemen. Ze worden alleen getoond; er wordt niets verwijderd.
 H10_T¦Andere computers beheren
 H10_B¦Vanuit één venster kunt u MaxaBackup op andere computers beheren, bijvoorbeeld op een server.\n1. Op de andere computer: “Extern beheer…” en “Koppelcode tonen”.\n2. Hier: “Computer toevoegen…”, het adres en de code.\nDaarna verschijnen de taken ervan hier, en “Extern bureaublad” toont het scherm; op dat scherm laat een rode balk zien wie verbonden is. Het werkt alleen in het lokale netwerk of via een VPN en alleen tussen gekoppelde computers.
 H11_T¦Updates
@@ -525,7 +544,7 @@ Msg.NoDisk.do¦Sluit de schijf aan en start de back-up opnieuw.
 Msg.NoServer.do¦Controleer of het netwerkapparaat aan staat en in het netwerk is, en de gebruikersnaam en het wachtwoord van het doel.
 Msg.NoGoogle¦De map van Google Drive is er niet: {p}
 Msg.NoGoogle.do¦Controleer of Google Drive voor desktop actief en aangemeld is.
-Msg.NoSource¦De map voor de back-up is er niet: {p}
+Msg.NoSource¦De map of het bestand voor de back-up is niet gevonden: {p}
 Msg.NoSource.do¦Controleer of hij is verplaatst of hernoemd, of dat de schijf ontbreekt, en corrigeer de taak.
 Msg.FolderUnread¦{f}: de map kan niet worden gelezen
 Msg.NothingToArchive¦Er is niets te archiveren: geen enkel bestand in de mappen kan worden gelezen.

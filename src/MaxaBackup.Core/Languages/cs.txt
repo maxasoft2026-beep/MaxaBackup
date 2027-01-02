@@ -7,12 +7,16 @@ Save¦Uložit nastavení
 TabFolders¦Složky
 TabRestore¦Obnovení
 TabHistory¦Historie
-Sources¦Složky k zálohování
+Sources¦Složky a soubory k zálohování
 AddFolder¦Přidat složku…
+AddFile¦Přidat soubor…
 Remove¦Odebrat
 Exclusions¦Výjimky
 UseDefaults¦Přeskakovat dočasné soubory (dočasné soubory Office, Thumbs.db, Temp, node_modules, bin, obj …)
 Patterns¦Vlastní pravidla, jedno na řádek (např. *.iso, Archiv 2015/, Projekty/*/bin/)
+ExcludeFolder¦Vyloučit složku…
+ExcludeFile¦Vyloučit soubor…
+ErrExcludeOutside¦Vyberte něco uvnitř složek této úlohy.
 MaxSize¦Přeskakovat soubory větší než (MB, prázdné = bez omezení)
 Targets¦Cíle: kam a jak se tato úloha kopíruje. Jedna úloha může mít několik cílů s různými metodami.
 AddTarget¦Přidat cíl
@@ -275,7 +279,7 @@ SumTargets¦Cíle
 SumChecks¦Kontroly
 SumChecksValue¦starší kopie každých {0} dní, test obnovení každých {1} dní
 SaveAndRun¦Uložit a hned spustit
-ErrNoSources¦Přidejte alespoň jednu složku.
+ErrNoSources¦Přidejte alespoň jednu složku nebo soubor.
 ErrNoTargets¦Přidejte alespoň jeden cíl.
 EditTargetShort¦Změnit…
 RemoveTargetShort¦Odebrat
@@ -307,6 +311,21 @@ StLargestFiles¦Největší soubory
 StLargestFolders¦Největší složky
 StHistory¦Dřívější spuštění tohoto cíle
 StHistoryHint¦Náhlý skok v čase nebo velikosti může znamenat problém – nebo virus, který šifruje soubory.
+# duplicate files
+Duplicates¦Duplicitní soubory
+DupTitle¦Duplicitní soubory – {0}
+DupHint¦Soubory se stejným obsahem podle zálohy z {0} ({1}). MaxaBackup je jen ukazuje a nic nemaže. Než soubor smažete, ověřte, že ho na tom místě nikdo nepotřebuje.
+DupSum¦Skupiny: {0} · soubory: {1} · lze uvolnit {2}
+DupFirst¦Zobrazeny jsou jen skupiny, které zabírají nejvíce místa: {0}.
+DupNone¦Nebyly nalezeny žádné duplicitní soubory.
+DupNoBackup¦Zatím není záloha, podle které by se dalo porovnávat, nebo její disk není připojen. Nejprve spusťte úlohu.
+DupSmall¦Zobrazit i soubory menší než 1 MB
+DupGroup¦Soubory: {0} po {1} · lze uvolnit {2}
+DupOpen¦Otevřít složku
+DupSave¦Uložit pro Excel…
+DupSaved¦Uloženo: {0}
+DupGone¦Tento soubor už neexistuje.
+DupFile¦Soubor
 StColWhen¦Kdy
 StColTime¦Čas
 StColSize¦Velikost
@@ -370,13 +389,13 @@ UpdateFailed¦Kontrola se nezdařila. Zkuste to později.
 H1_T¦Co MaxaBackup dělá
 H1_B¦MaxaBackup uchovává kopie vašich složek na jiném disku, disku USB, v síťové složce (NAS) nebo ve složce Google Disku. Pracuje podle plánu, i když není nikdo přihlášen, protože práci vykonává služba Windows. Okno ji jen zobrazuje a nastavuje; můžete ho zavřít.\nKaždá nová kopie se znovu přečte a porovná s originálem.
 H2_T¦Vaše první úloha
-H2_B¦Stiskněte „Nová úloha“ a projděte pět kroků: název, složky, kam se kopie ukládají, kontroly a souhrn. „Uložit a hned spustit“ okamžitě vytvoří první kopii.\nChcete-li úlohu později změnit, stiskněte „Upravit“ nebo na ni dvakrát klikněte. Smazáním úlohy se její kopie nesmažou.
+H2_B¦Stiskněte „Nová úloha“ a projděte pět kroků: název, složky, kam se kopie ukládají, kontroly a souhrn. „Uložit a hned spustit“ okamžitě vytvoří první kopii.\nChcete-li úlohu později změnit, stiskněte „Upravit“ nebo na ni dvakrát klikněte. Smazáním úlohy se její kopie nesmažou. Pomocí „Přidat soubor…“ vyberete jeden soubor místo celé složky.
 H3_T¦Kam se kopie ukládají
 H3_B¦Jedna úloha může mít několik cílů, například druhý disk a NAS.\nDisk tohoto počítače: chrání před omyly, ale ne při poruše téhož disku.\nExterní disk: rozpozná se podle sériového čísla, takže se jeho písmeno může měnit.\nSíťová složka (NAS): s vlastním uživatelským jménem a bez písmene jednotky, takže ji virus hledající jednotky nevidí. Názvy, které jsou pro NAS příliš dlouhé, se tam zkracují; obnovení vrátí celé názvy.\nGoogle Disk: složka programu Google Disk v tomto počítači.\nUSB flash disk: jen jako další kopie, nikdy jako jediná; může selhat bez varování.\nPo zkopírování na externí disk ho odpojte a uložte jinam: virus ani požár se k němu pak nedostanou.
 H4_T¦Jak kopíruje
 H4_B¦Kopie souborů: soubory tak, jak jsou, můžete je otevřít v Průzkumníku. Změněné a smazané soubory se uchovávají jako starší verze.\n7-Zip úplný: pokaždé celý nový archiv.\n7-Zip přírůstkový: úplný archiv a pak jen to, co se změnilo od poslední zálohy. Nejmenší.\n7-Zip rozdílový: úplný archiv a pak vše, co se od něj změnilo. K obnovení stačí dva soubory.\nVyšší komprese potřebuje více času a paměti. Pro fotografie, videa a soubory PDF stačí 1. Archiv může mít heslo; bez něj ho nikdo, ani my, neotevře.\nSoubory otevřené v jiném programu se čtou ze snímku, který Windows vytvoří na dobu zálohy. Funguje to u interních a externích disků s NTFS nebo ReFS; jinde se soubory čtou přímo. Volba je v nastavení cíle.
 H5_T¦Plán a výjimky
-H5_B¦Každý cíl má vlastní plán: ručně, každých N minut, každý den, ve zvolené dny nebo po připojení externího disku. Spuštění zmeškané kvůli vypnutému počítači začne, až bude znovu zapnutý.\nÚlohy běží jedna po druhé. Dočasné soubory se přeskakují; na kartě „Složky“ můžete přidat vlastní pravidla a omezení velikosti.
+H5_B¦Každý cíl má vlastní plán: ručně, každých N minut, každý den, ve zvolené dny nebo po připojení externího disku. Spuštění zmeškané kvůli vypnutému počítači začne, až bude znovu zapnutý.\nÚlohy běží jedna po druhé. Dočasné soubory se přeskakují; na kartě „Složky“ můžete přidat vlastní pravidla a omezení velikosti. Pomocí „Vyloučit složku…“ a „Vyloučit soubor…“ je vyberete myší.
 H6_T¦Úvodní obrazovka
 H6_B¦Každý počítač je zobrazen se svými úlohami. „Spustit“ zahájí úlohu hned. „Pozastavit“ ji na čas zastaví a „Pokračovat“ naváže na stejném místě; ostatní úlohy toho počítače zatím čekají. Během úlohy vidíte krok, procenta a zbývající čas.\nUkazatele dole zobrazují procesor a paměť. Kliknutím na úlohu zjistíte, jak plný je disk s jejími kopiemi a co se při posledních spuštěních nepovedlo; tento text můžete zkopírovat.\nPod nimi jsou disky počítače. Nový se objeví sám. Interní disk nebo síťové místo, které zmizelo, zůstane červené, dokud se nevrátí nebo ho neodstraníte ze seznamu tlačítkem ✕. Externí disky a USB flash disky se zobrazují jen po dobu připojení.
 H7_T¦Kontroly
@@ -384,7 +403,7 @@ H7_B¦Kopie, kterou nelze přečíst, je horší než žádná, protože na ni s
 H8_T¦Obnovení souborů
 H8_B¦Otevřete úlohu, kartu „Obnovení“, zvolte cíl a okamžik a stiskněte „Obnovit do složky…“. Soubory se uloží do složky, kterou zvolíte, nikdy přes originály. Chcete-li obnovit jen část, zadejte začátek její cesty.\nBez MaxaBackup: kopie souborů se otevře v Průzkumníku (složka „current“), archiv v programu 7-Zip.
 H9_T¦Historie a statistika
-H9_B¦Karta „Historie“ úlohy uvádí každé spuštění s jeho zprávami. „Statistika“ ukazuje dobu každého kroku, velikost a rychlost, využití procesoru a paměti, volné místo před a po, největší soubory a složky a dřívější spuštění. Náhlý skok ve velikosti nebo čase může znamenat problém, dokonce i virus, který šifruje soubory.
+H9_B¦Karta „Historie“ úlohy uvádí každé spuštění s jeho zprávami. „Statistika“ ukazuje dobu každého kroku, velikost a rychlost, využití procesoru a paměti, volné místo před a po, největší soubory a složky a dřívější spuštění. Náhlý skok ve velikosti nebo čase může znamenat problém, dokonce i virus, který šifruje soubory.\n„Duplicitní soubory“ vedle názvu vybrané úlohy ukazují soubory se stejným obsahem podle její poslední zálohy a kolik místa zabírají. Jen se zobrazí; nic se nemaže.
 H10_T¦Správa jiných počítačů
 H10_B¦Z jednoho okna můžete spravovat MaxaBackup na jiných počítačích, například na serveru.\n1. Na druhém počítači: „Vzdálená správa…“ a „Zobrazit párovací kód“.\n2. Zde: „Přidat počítač…“, jeho adresa a kód.\nPak se jeho úlohy objeví zde a „Vzdálená plocha“ ukáže jeho obrazovku; na ní červený pruh oznamuje, kdo je připojen. Funguje to jen v místní síti nebo přes VPN a jen mezi spárovanými počítači.
 H11_T¦Aktualizace
@@ -525,7 +544,7 @@ Msg.NoDisk.do¦Připojte disk a spusťte zálohu znovu.
 Msg.NoServer.do¦Zkontrolujte, zda je síťové zařízení zapnuté a v síti, a uživatelské jméno a heslo cíle.
 Msg.NoGoogle¦Složka Google Disku chybí: {p}
 Msg.NoGoogle.do¦Zkontrolujte, zda Google Disk pro počítač běží a je přihlášený.
-Msg.NoSource¦Složka k zálohování chybí: {p}
+Msg.NoSource¦Složka nebo soubor k zálohování nebyly nalezeny: {p}
 Msg.NoSource.do¦Zkontrolujte, zda nebyla přesunuta nebo přejmenována či zda nechybí její disk, a opravte úlohu.
 Msg.FolderUnread¦{f}: složku nelze přečíst
 Msg.NothingToArchive¦Není co archivovat: žádný soubor ve složkách nelze přečíst.

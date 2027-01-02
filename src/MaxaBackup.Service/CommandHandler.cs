@@ -25,6 +25,7 @@ public sealed class CommandHandler
     private readonly WorkQueue _queue;
     private readonly RemoteHost _remote;
     private readonly LoadMeter _load = new();
+    private readonly SemaphoreSlim _duplicates = new(1, 1);
     private readonly UpdateService _updates;
     private readonly HealthService _health;
     private readonly DiskWatch _disks;
@@ -175,6 +176,7 @@ public sealed class CommandHandler
                 }, ct);
                 result.Messages.Insert(0, $"Restore of {point.CreatedUtc.ToLocalTime():yyyy-MM-dd HH:mm} into {output}" + caller.Suffix);
                 HistoryStore.Append(result);
+                MemoryRelease.AfterRun();
                 return new ControlResponse { Ok = true, Result = result };
             }
 
@@ -222,6 +224,20 @@ public sealed class CommandHandler
                 if (request.Job is null || request.Job.Sources.Count == 0) return new ControlResponse { Message = "No folders." };
                 var (stats, incomplete) = SourceMeasure.Run(request.Job, TimeSpan.FromSeconds(45));
                 return new ControlResponse { Ok = true, Measure = stats, MeasureIncomplete = incomplete };
+            }
+
+            case "duplicates":
+            {
+                var job = BackupWorker.Current.Jobs.FirstOrDefault(j => j.Id == request.JobId);
+                if (job is null) return new ControlResponse { Message = "Task not found (save the settings first)." };
+                // The list of a big task takes a lot of memory: one at a time, and it goes back to Windows after that.
+                await _duplicates.WaitAsync(ct);
+                try { return new ControlResponse { Ok = true, Duplicates = await Task.Run(() => Duplicates.Of(job, new DestinationResolver(), request.Small, ct), ct) }; }
+                finally
+                {
+                    _duplicates.Release();
+                    _ = Task.Run(MemoryRelease.AfterRun, CancellationToken.None);
+                }
             }
 
             case "update":
@@ -327,6 +343,8 @@ public sealed class CommandHandler
             return new ControlResponse { Ok = true, Path = null, Folders = disks.Select(d => d.Root).ToList(), Disks = disks };
         }
         path = path.Trim();
+        // The last source of the task can be a single file: start in its folder.
+        if (File.Exists(path)) path = Path.GetDirectoryName(path) ?? path;
         if (!Path.IsPathFullyQualified(path)) return new ControlResponse { Message = "A full path is needed, e.g. D:\\Backup." };
         if (!Directory.Exists(path)) return new ControlResponse { Message = "The folder does not exist: " + path };
         var folders = new List<string>();

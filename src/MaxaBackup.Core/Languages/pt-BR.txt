@@ -7,12 +7,16 @@ Save¦Salvar configurações
 TabFolders¦Pastas
 TabRestore¦Restaurar
 TabHistory¦Histórico
-Sources¦Pastas para backup
+Sources¦Pastas e arquivos para backup
 AddFolder¦Adicionar pasta…
+AddFile¦Adicionar arquivo…
 Remove¦Remover
 Exclusions¦Exclusões
 UseDefaults¦Ignorar arquivos temporários (temporários do Office, Thumbs.db, Temp, node_modules, bin, obj …)
 Patterns¦Regras próprias, uma por linha (ex.: *.iso, Arquivo 2015/, Projetos/*/bin/)
+ExcludeFolder¦Ignorar uma pasta…
+ExcludeFile¦Ignorar um arquivo…
+ErrExcludeOutside¦Escolha algo dentro das pastas desta tarefa.
 MaxSize¦Ignorar arquivos maiores que (MB, vazio = sem limite)
 Targets¦Destinos: onde e como esta tarefa é copiada. Uma tarefa pode ter vários destinos com métodos diferentes.
 AddTarget¦Adicionar destino
@@ -275,7 +279,7 @@ SumTargets¦Destinos
 SumChecks¦Verificações
 SumChecksValue¦cópias antigas a cada {0} dias, teste de restauração a cada {1} dias
 SaveAndRun¦Salvar e executar agora
-ErrNoSources¦Adicione pelo menos uma pasta.
+ErrNoSources¦Adicione pelo menos uma pasta ou um arquivo.
 ErrNoTargets¦Adicione pelo menos um destino.
 EditTargetShort¦Alterar…
 RemoveTargetShort¦Remover
@@ -307,6 +311,21 @@ StLargestFiles¦Maiores arquivos
 StLargestFolders¦Maiores pastas
 StHistory¦Execuções anteriores deste destino
 StHistoryHint¦Um salto repentino no tempo ou no tamanho pode indicar um problema – ou um vírus que criptografa arquivos.
+# duplicate files
+Duplicates¦Arquivos duplicados
+DupTitle¦Arquivos duplicados – {0}
+DupHint¦Arquivos com o mesmo conteúdo, segundo o backup de {0} ({1}). O MaxaBackup apenas os mostra e não exclui nada. Antes de excluir um arquivo, verifique se ninguém precisa dele naquele local.
+DupSum¦{0} grupos · {1} arquivos · {2} podem ser liberados
+DupFirst¦Só são mostrados os {0} grupos que ocupam mais espaço.
+DupNone¦Nenhum arquivo duplicado foi encontrado.
+DupNoBackup¦Ainda não há um backup para comparar ou o disco dele não está conectado. Execute primeiro a tarefa.
+DupSmall¦Mostrar também os arquivos com menos de 1 MB
+DupGroup¦{0} arquivos de {1} · {2} podem ser liberados
+DupOpen¦Abrir a pasta
+DupSave¦Salvar para o Excel…
+DupSaved¦Salvo: {0}
+DupGone¦Este arquivo não existe mais.
+DupFile¦Arquivo
 StColWhen¦Quando
 StColTime¦Tempo
 StColSize¦Tamanho
@@ -370,13 +389,13 @@ UpdateFailed¦A verificação não deu certo. Tente mais tarde.
 H1_T¦O que o MaxaBackup faz
 H1_B¦O MaxaBackup guarda cópias das suas pastas em outro disco, em um disco USB, em uma pasta de rede (NAS) ou na pasta do Google Drive. Ele trabalha conforme um agendamento, mesmo quando ninguém está conectado, porque o trabalho é feito por um serviço do Windows. A janela só mostra e configura; você pode fechá-la.\nCada cópia nova é relida e comparada com o original.
 H2_T¦Sua primeira tarefa
-H2_B¦Clique em “Nova tarefa” e siga as cinco etapas: um nome, as pastas, para onde vão as cópias, as verificações e um resumo. “Salvar e executar agora” faz a primeira cópia imediatamente.\nPara alterar uma tarefa depois, clique em “Editar” ou clique duas vezes nela. Excluir uma tarefa não exclui as cópias dela.
+H2_B¦Clique em “Nova tarefa” e siga as cinco etapas: um nome, as pastas, para onde vão as cópias, as verificações e um resumo. “Salvar e executar agora” faz a primeira cópia imediatamente.\nPara alterar uma tarefa depois, clique em “Editar” ou clique duas vezes nela. Excluir uma tarefa não exclui as cópias dela. Com “Adicionar arquivo…” você escolhe um único arquivo em vez de uma pasta inteira.
 H3_T¦Para onde vão as cópias
 H3_B¦Uma tarefa pode ter vários destinos, por exemplo um segundo disco e um NAS.\nDisco deste computador: protege contra erros, mas não se o próprio disco falhar.\nDisco externo: reconhecido pelo número de série, por isso a letra pode mudar.\nPasta de rede (NAS): com usuário próprio e sem letra de unidade, para que um vírus que procura unidades não a veja. Nomes longos demais para o NAS são encurtados lá; a restauração devolve os nomes completos.\nGoogle Drive: a pasta do programa Google Drive neste computador.\nPen drive: somente como cópia adicional, nunca como a única; pode falhar sem aviso.\nDepois de copiar para um disco externo, desconecte-o e guarde-o em outro lugar: assim um vírus ou um incêndio não o atinge.
 H4_T¦Como ele copia
 H4_B¦Cópia dos arquivos: os arquivos como são, você pode abri-los no Explorador. Arquivos alterados e excluídos são mantidos como versões antigas.\n7-Zip completo: um pacote completo novo a cada vez.\n7-Zip incremental: um pacote completo e depois só o que mudou desde o último backup. O menor.\n7-Zip diferencial: um pacote completo e depois tudo o que mudou desde esse completo. A restauração precisa só de dois pacotes.\nUma compactação maior exige mais tempo e memória. Para fotos, vídeos e PDFs, 1 é suficiente. Um pacote pode ter senha; sem ela ninguém, nem nós, consegue abri-lo.\nArquivos abertos em outro programa são lidos de um instantâneo que o Windows cria durante o backup. Funciona em discos internos e externos com NTFS ou ReFS; nos outros casos os arquivos são lidos diretamente. A opção fica nas configurações do destino.
 H5_T¦Agendamento e exclusões
-H5_B¦Cada destino tem seu próprio agendamento: manual, a cada N minutos, todos os dias, em dias escolhidos ou quando o disco externo é conectado. Uma execução perdida porque o computador estava desligado começa quando ele for ligado de novo.\nAs tarefas são executadas uma após a outra. Arquivos temporários são ignorados; na aba “Pastas” você pode adicionar regras próprias e um limite de tamanho.
+H5_B¦Cada destino tem seu próprio agendamento: manual, a cada N minutos, todos os dias, em dias escolhidos ou quando o disco externo é conectado. Uma execução perdida porque o computador estava desligado começa quando ele for ligado de novo.\nAs tarefas são executadas uma após a outra. Arquivos temporários são ignorados; na aba “Pastas” você pode adicionar regras próprias e um limite de tamanho. Com “Ignorar uma pasta…” e “Ignorar um arquivo…” você os escolhe com o mouse.
 H6_T¦A tela inicial
 H6_B¦Cada computador aparece com suas tarefas. “Executar” inicia uma tarefa agora. “Pausar” a interrompe por um tempo e “Continuar” retoma do mesmo ponto; enquanto isso, as outras tarefas daquele computador esperam. Durante a execução você vê a etapa, a porcentagem e o tempo restante.\nOs mostradores embaixo indicam o processador e a memória. Clique em uma tarefa para ver quão cheio está o disco com as cópias dela e o que deu errado nas últimas execuções; você pode copiar esse texto.\nAbaixo deles estão os discos do computador. Um disco novo aparece sozinho. Um disco interno ou local de rede que sumiu fica em vermelho até voltar ou até você excluí-lo da lista com ✕. Discos externos e pen drives só aparecem enquanto estão conectados.
 H7_T¦Verificações
@@ -384,7 +403,7 @@ H7_B¦Uma cópia que não pode ser lida é pior do que nenhuma, porque você con
 H8_T¦Restaurar arquivos
 H8_B¦Abra a tarefa, aba “Restaurar”, escolha o destino e o momento e clique em “Restaurar para a pasta…”. Os arquivos vão para a pasta que você escolher, nunca sobre os originais. Para restaurar só uma parte, digite o início do caminho.\nSem o MaxaBackup: uma cópia dos arquivos abre no Explorador (pasta “current”), um pacote abre com o 7-Zip.
 H9_T¦Histórico e estatísticas
-H9_B¦A aba “Histórico” de uma tarefa lista cada execução com suas mensagens. “Estatísticas” mostra o tempo de cada etapa, o tamanho e a velocidade, o processador e a memória usados, o espaço livre antes e depois, os maiores arquivos e pastas e as execuções anteriores. Um salto repentino no tamanho ou no tempo pode indicar um problema, até um vírus que criptografa arquivos.
+H9_B¦A aba “Histórico” de uma tarefa lista cada execução com suas mensagens. “Estatísticas” mostra o tempo de cada etapa, o tamanho e a velocidade, o processador e a memória usados, o espaço livre antes e depois, os maiores arquivos e pastas e as execuções anteriores. Um salto repentino no tamanho ou no tempo pode indicar um problema, até um vírus que criptografa arquivos.\n“Arquivos duplicados”, ao lado do nome da tarefa escolhida, mostra os arquivos com o mesmo conteúdo segundo o último backup e quanto espaço ocupam. Apenas os mostra; nada é excluído.
 H10_T¦Gerenciar outros computadores
 H10_B¦De uma só janela você pode gerenciar o MaxaBackup em outros computadores, por exemplo em um servidor.\n1. No outro computador: “Gerenciamento remoto…” e “Mostrar código de pareamento”.\n2. Aqui: “Adicionar computador…”, o endereço e o código.\nEntão as tarefas dele aparecem aqui, e “Área de trabalho remota” mostra a tela dele; nessa tela uma barra vermelha indica quem está conectado. Funciona somente na rede local ou por uma VPN e somente entre computadores pareados.
 H11_T¦Atualizações
@@ -525,7 +544,7 @@ Msg.NoDisk.do¦Conecte o disco e inicie o backup de novo.
 Msg.NoServer.do¦Verifique se o dispositivo de rede está ligado e na rede, e o nome de usuário e a senha do destino.
 Msg.NoGoogle¦A pasta do Google Drive não está presente: {p}
 Msg.NoGoogle.do¦Verifique se o Google Drive para computador está em execução e conectado à conta.
-Msg.NoSource¦A pasta do backup não está presente: {p}
+Msg.NoSource¦A pasta ou o arquivo do backup não foi encontrado: {p}
 Msg.NoSource.do¦Verifique se ela foi movida ou renomeada, ou se o disco dela está ausente, e corrija a tarefa.
 Msg.FolderUnread¦{f}: não é possível ler a pasta
 Msg.NothingToArchive¦Não há nada para compactar: nenhum arquivo das pastas pode ser lido.

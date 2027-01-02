@@ -33,6 +33,24 @@ public class ExclusionTests
     public void Folders(string path, bool excluded) =>
         Assert.Equal(excluded, Matcher("Archive 2015/").IsExcludedDirectory(path));
 
+    /// <summary>What the buttons write (0.9.0): only the chosen folder or file, not others with the same name.</summary>
+    [Fact]
+    public void AFullPathIsExactlyThatFolderOrFile()
+    {
+        string[] sources = [@"D:\Данни", @"\\nas\share"];
+        var folder = ExclusionMatcher.RuleFor(@"D:\данни\Лични", true, sources)!;
+        var file = ExclusionMatcher.RuleFor(@"\\nas\share\a\mail.pst", false, sources)!;
+        Assert.Equal((@"D:\данни\Лични\", @"\\nas\share\a\mail.pst"), (folder, file));
+        foreach (var outside in new[] { @"D:\Данни", @"D:\Данни 2\x", @"E:\x" }) Assert.Null(ExclusionMatcher.RuleFor(outside, true, sources));
+
+        var m = new ExclusionMatcher(new ExclusionSettings { UseDefaults = false, Patterns = [folder, file] });
+        Assert.True(m.IsExcludedDirectory("Лични", @"D:\Данни\Лични"));
+        Assert.False(m.IsExcludedDirectory("Иван/Лични", @"D:\Данни\Иван\Лични"));
+        Assert.False(m.IsExcludedFile("Лични", 1, @"D:\Данни\Лични"));
+        Assert.True(m.IsExcludedFile("a/mail.pst", 1, @"\\nas\share\a\mail.pst"));
+        Assert.False(m.IsExcludedFile("b/mail.pst", 1, @"\\nas\share\b\mail.pst"));
+    }
+
     [Fact]
     public void FolderRuleDoesNotHitFiles() => Assert.False(Matcher().IsExcludedFile("Temp", 1));
 

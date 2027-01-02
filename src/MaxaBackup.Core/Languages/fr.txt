@@ -7,12 +7,16 @@ Save¦Enregistrer les paramètres
 TabFolders¦Dossiers
 TabRestore¦Restauration
 TabHistory¦Historique
-Sources¦Dossiers à sauvegarder
+Sources¦Dossiers et fichiers à sauvegarder
 AddFolder¦Ajouter un dossier…
+AddFile¦Ajouter un fichier…
 Remove¦Supprimer
 Exclusions¦Exclusions
 UseDefaults¦Ignorer les fichiers temporaires (fichiers temporaires d’Office, Thumbs.db, Temp, node_modules, bin, obj …)
 Patterns¦Vos règles, une par ligne (p. ex. *.iso, Archives 2015/, Projects/*/bin/)
+ExcludeFolder¦Exclure un dossier…
+ExcludeFile¦Exclure un fichier…
+ErrExcludeOutside¦Choisissez un élément situé dans les dossiers de cette tâche.
 MaxSize¦Ignorer les fichiers de plus de (Mo, vide = sans limite)
 Targets¦Destinations : où et comment cette tâche est copiée. Une tâche peut avoir plusieurs destinations avec des méthodes différentes.
 AddTarget¦Ajouter une destination
@@ -275,7 +279,7 @@ SumTargets¦Destinations
 SumChecks¦Vérifications
 SumChecksValue¦anciennes copies tous les {0} jours, test de restauration tous les {1} jours
 SaveAndRun¦Enregistrer et lancer
-ErrNoSources¦Ajoutez au moins un dossier.
+ErrNoSources¦Ajoutez au moins un dossier ou un fichier.
 ErrNoTargets¦Ajoutez au moins une destination.
 EditTargetShort¦Modifier…
 RemoveTargetShort¦Supprimer
@@ -307,6 +311,21 @@ StLargestFiles¦Plus gros fichiers
 StLargestFolders¦Plus gros dossiers
 StHistory¦Exécutions précédentes de cette destination
 StHistoryHint¦Un bond soudain de la durée ou de la taille peut signaler un problème – ou un virus qui chiffre les fichiers.
+# duplicate files
+Duplicates¦Fichiers en double
+DupTitle¦Fichiers en double – {0}
+DupHint¦Fichiers au contenu identique, d’après la sauvegarde du {0} ({1}). MaxaBackup les affiche seulement et ne supprime rien. Avant de supprimer un fichier, vérifiez que personne n’en a besoin à cet endroit.
+DupSum¦{0} groupes · {1} fichiers · {2} pourraient être libérés
+DupFirst¦Seuls les {0} groupes qui occupent le plus de place sont affichés.
+DupNone¦Aucun fichier en double trouvé.
+DupNoBackup¦Il n’y a pas encore de sauvegarde à comparer, ou son disque n’est pas connecté. Lancez d’abord la tâche.
+DupSmall¦Afficher aussi les fichiers de moins de 1 Mo
+DupGroup¦{0} fichiers de {1} · {2} pourraient être libérés
+DupOpen¦Ouvrir le dossier
+DupSave¦Enregistrer pour Excel…
+DupSaved¦Enregistré : {0}
+DupGone¦Ce fichier n’existe plus.
+DupFile¦Fichier
 StColWhen¦Quand
 StColTime¦Durée
 StColSize¦Taille
@@ -370,13 +389,13 @@ UpdateFailed¦La vérification a échoué. Réessayez plus tard.
 H1_T¦Ce que fait MaxaBackup
 H1_B¦MaxaBackup garde des copies de vos dossiers sur un autre disque, un disque USB, un dossier réseau (NAS) ou dans le dossier Google Drive. Il suit un planning, même quand personne n’est connecté, car c’est un service Windows qui travaille. La fenêtre sert seulement à voir et à régler ; vous pouvez la fermer.\nChaque nouvelle copie est relue et comparée à l’original.
 H2_T¦Votre première tâche
-H2_B¦Cliquez sur « Nouvelle tâche » et suivez les cinq étapes : un nom, les dossiers, l’emplacement des copies, les vérifications et un résumé. « Enregistrer et lancer » fait tout de suite la première copie.\nPour modifier une tâche plus tard, cliquez sur « Modifier » ou double-cliquez dessus. Supprimer une tâche ne supprime pas ses copies.
+H2_B¦Cliquez sur « Nouvelle tâche » et suivez les cinq étapes : un nom, les dossiers, l’emplacement des copies, les vérifications et un résumé. « Enregistrer et lancer » fait tout de suite la première copie.\nPour modifier une tâche plus tard, cliquez sur « Modifier » ou double-cliquez dessus. Supprimer une tâche ne supprime pas ses copies. « Ajouter un fichier… » permet de choisir un seul fichier au lieu d’un dossier entier.
 H3_T¦Où vont les copies
 H3_B¦Une tâche peut avoir plusieurs destinations, par exemple un second disque et un NAS.\nDisque de cet ordinateur : protège des erreurs, mais pas si ce même disque tombe en panne.\nDisque externe : reconnu par son numéro de série, sa lettre peut donc changer.\nDossier réseau (NAS) : avec son propre utilisateur et sans lettre de lecteur, pour qu’un virus qui cherche des lecteurs ne le voie pas. Les noms trop longs pour le NAS y sont raccourcis ; la restauration rend les noms complets.\nGoogle Drive : le dossier du programme Google Drive de cet ordinateur.\nClé USB : seulement comme copie supplémentaire, jamais comme seule copie ; elle peut tomber en panne sans prévenir.\nAprès une copie sur un disque externe, débranchez-le et gardez-le dans un autre endroit : un virus ou un incendie ne l’atteindra pas.
 H4_T¦Comment il copie
 H4_B¦Copie des fichiers : les fichiers tels quels, à ouvrir avec l’Explorateur. Les fichiers modifiés et supprimés sont gardés comme anciennes versions.\n7-Zip complète : une nouvelle archive entière à chaque fois.\n7-Zip incrémentielle : une archive complète, puis seulement ce qui a changé depuis la dernière sauvegarde. La plus petite.\n7-Zip différentielle : une archive complète, puis tout ce qui a changé depuis celle-ci. La restauration n’exige que deux fichiers.\nUne compression plus forte prend plus de temps et de mémoire. Pour les photos, vidéos et PDF, 1 suffit. Une archive peut avoir un mot de passe ; sans lui personne, nous compris, ne peut l’ouvrir.\nLes fichiers ouverts dans un autre programme sont lus dans un instantané que Windows crée pour la durée de la sauvegarde. Cela fonctionne pour les disques internes et externes en NTFS ou ReFS ; ailleurs, les fichiers sont lus directement. La case se trouve dans les réglages de la destination.
 H5_T¦Planning et exclusions
-H5_B¦Chaque destination a son planning : à la main, toutes les N minutes, chaque jour, certains jours ou quand le disque externe est branché. Une exécution manquée parce que l’ordinateur était éteint démarre à son rallumage.\nLes tâches s’exécutent l’une après l’autre. Les fichiers temporaires sont ignorés ; dans l’onglet « Dossiers », vous pouvez ajouter vos règles et une limite de taille.
+H5_B¦Chaque destination a son planning : à la main, toutes les N minutes, chaque jour, certains jours ou quand le disque externe est branché. Une exécution manquée parce que l’ordinateur était éteint démarre à son rallumage.\nLes tâches s’exécutent l’une après l’autre. Les fichiers temporaires sont ignorés ; dans l’onglet « Dossiers », vous pouvez ajouter vos règles et une limite de taille. « Exclure un dossier… » et « Exclure un fichier… » permettent de les choisir à la souris.
 H6_T¦L’écran d’accueil
 H6_B¦Chaque ordinateur s’affiche avec ses tâches. « Lancer » démarre une tâche tout de suite. « Pause » l’arrête un moment et « Reprendre » continue au même endroit ; pendant ce temps, les autres tâches de cet ordinateur attendent. Pendant une tâche, vous voyez l’étape, le pourcentage et le temps restant.\nLes cadrans du bas montrent le processeur et la mémoire. Cliquez sur une tâche pour voir le remplissage du disque de ses copies et ce qui n’a pas marché lors des dernières exécutions ; ce texte peut être copié.\nEn dessous se trouvent les disques de l’ordinateur. Un nouveau disque apparaît tout seul. Un disque interne ou un emplacement réseau absent reste en rouge jusqu’à son retour ou jusqu’à ce que vous le supprimiez de la liste avec ✕. Les disques externes et les clés USB ne sont visibles que lorsqu’ils sont branchés.
 H7_T¦Vérifications
@@ -384,7 +403,7 @@ H7_B¦Une copie illisible est pire que pas de copie, car vous comptez dessus. Ou
 H8_T¦Restaurer des fichiers
 H8_B¦Ouvrez la tâche, onglet « Restauration », choisissez la destination et le moment, puis « Restaurer dans un dossier… ». Les fichiers vont dans le dossier choisi, jamais par-dessus les originaux. Pour n’en restaurer qu’une partie, saisissez le début de son chemin.\nSans MaxaBackup : une copie des fichiers s’ouvre dans l’Explorateur (dossier « current »), une archive avec 7-Zip.
 H9_T¦Historique et statistiques
-H9_B¦L’onglet « Historique » d’une tâche liste chaque exécution avec ses messages. « Statistiques » montre la durée de chaque étape, la taille et la vitesse, le processeur et la mémoire utilisés, l’espace libre avant et après, les plus gros fichiers et dossiers et les exécutions précédentes. Un bond soudain de la taille ou de la durée peut signaler un problème, voire un virus qui chiffre les fichiers.
+H9_B¦L’onglet « Historique » d’une tâche liste chaque exécution avec ses messages. « Statistiques » montre la durée de chaque étape, la taille et la vitesse, le processeur et la mémoire utilisés, l’espace libre avant et après, les plus gros fichiers et dossiers et les exécutions précédentes. Un bond soudain de la taille ou de la durée peut signaler un problème, voire un virus qui chiffre les fichiers.\n« Fichiers en double », à côté du nom de la tâche choisie, liste les fichiers au contenu identique d’après sa dernière sauvegarde et la place qu’ils occupent. Ils sont seulement affichés ; rien n’est supprimé.
 H10_T¦Gérer d’autres ordinateurs
 H10_B¦Depuis une seule fenêtre, vous pouvez gérer MaxaBackup sur d’autres ordinateurs, par exemple un serveur.\n1. Sur l’autre ordinateur : « Gestion à distance… » puis « Afficher le code d’appairage ».\n2. Ici : « Ajouter un ordinateur… », son adresse et le code.\nSes tâches apparaissent alors ici, et « Bureau à distance » montre son écran ; là-bas, une barre rouge indique qui est connecté. Cela ne fonctionne que dans le réseau local ou via un VPN, et seulement entre ordinateurs appairés.
 H11_T¦Mises à jour
@@ -525,7 +544,7 @@ Msg.NoDisk.do¦Branchez le disque et relancez la sauvegarde.
 Msg.NoServer.do¦Vérifiez que l’appareil réseau est allumé et connecté, ainsi que le nom d’utilisateur et le mot de passe de la destination.
 Msg.NoGoogle¦Le dossier Google Drive est absent : {p}
 Msg.NoGoogle.do¦Vérifiez que Google Drive pour ordinateur est lancé et connecté.
-Msg.NoSource¦Le dossier à sauvegarder est introuvable : {p}
+Msg.NoSource¦Le dossier ou le fichier à sauvegarder est introuvable : {p}
 Msg.NoSource.do¦Vérifiez s’il a été déplacé ou renommé, ou si son disque manque, et corrigez la tâche.
 Msg.FolderUnread¦{f} : dossier illisible
 Msg.NothingToArchive¦Rien à archiver : aucun fichier lisible dans les dossiers.

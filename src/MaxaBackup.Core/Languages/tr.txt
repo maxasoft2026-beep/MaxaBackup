@@ -7,12 +7,16 @@ Save¦Ayarları kaydet
 TabFolders¦Klasörler
 TabRestore¦Geri yükle
 TabHistory¦Geçmiş
-Sources¦Yedeklenecek klasörler
+Sources¦Yedeklenecek klasörler ve dosyalar
 AddFolder¦Klasör ekle…
+AddFile¦Dosya ekle…
 Remove¦Kaldır
 Exclusions¦Hariç tutulanlar
 UseDefaults¦Geçici dosyaları atla (Office geçici dosyaları, Thumbs.db, Temp, node_modules, bin, obj …)
 Patterns¦Kendi kurallarınız, her satıra bir tane (ör. *.iso, Arşiv 2015/, Projeler/*/bin/)
+ExcludeFolder¦Klasörü hariç tut…
+ExcludeFile¦Dosyayı hariç tut…
+ErrExcludeOutside¦Bu görevin klasörlerinin içinden bir şey seçin.
 MaxSize¦Şundan büyük dosyaları atla (MB, boş = sınır yok)
 Targets¦Hedefler: bu görev nereye ve nasıl kopyalanır. Bir görevin farklı yöntemlerle birden çok hedefi olabilir.
 AddTarget¦Hedef ekle
@@ -275,7 +279,7 @@ SumTargets¦Hedefler
 SumChecks¦Denetimler
 SumChecksValue¦eski kopyalar {0} günde bir, geri yükleme denemesi {1} günde bir
 SaveAndRun¦Kaydet ve şimdi çalıştır
-ErrNoSources¦En az bir klasör ekleyin.
+ErrNoSources¦En az bir klasör veya dosya ekleyin.
 ErrNoTargets¦En az bir hedef ekleyin.
 EditTargetShort¦Değiştir…
 RemoveTargetShort¦Kaldır
@@ -307,6 +311,21 @@ StLargestFiles¦En büyük dosyalar
 StLargestFolders¦En büyük klasörler
 StHistory¦Bu hedefin önceki çalıştırmaları
 StHistoryHint¦Süre veya boyuttaki ani bir sıçrama bir sorunu – ya da dosyaları şifreleyen bir virüsü – gösterebilir.
+# duplicate files
+Duplicates¦Yinelenen dosyalar
+DupTitle¦Yinelenen dosyalar – {0}
+DupHint¦{0} tarihli yedeğe ({1}) göre içeriği aynı olan dosyalar. MaxaBackup bunları yalnızca gösterir, hiçbir şeyi silmez. Bir dosyayı silmeden önce orada kimsenin ona ihtiyacı olmadığından emin olun.
+DupSum¦{0} grup · {1} dosya · {2} boşaltılabilir
+DupFirst¦Yalnızca en çok yer kaplayan {0} grup gösteriliyor.
+DupNone¦Yinelenen dosya bulunamadı.
+DupNoBackup¦Henüz karşılaştırılacak bir yedek yok veya diski bağlı değil. Önce görevi çalıştırın.
+DupSmall¦1 MB altındaki dosyaları da göster
+DupGroup¦Her biri {1} olan {0} dosya · {2} boşaltılabilir
+DupOpen¦Klasörü aç
+DupSave¦Excel için kaydet…
+DupSaved¦Kaydedildi: {0}
+DupGone¦Bu dosya artık yok.
+DupFile¦Dosya
 StColWhen¦Ne zaman
 StColTime¦Süre
 StColSize¦Boyut
@@ -370,13 +389,13 @@ UpdateFailed¦Denetim başarılı olmadı. Daha sonra yeniden deneyin.
 H1_T¦MaxaBackup ne yapar
 H1_B¦MaxaBackup klasörlerinizin kopyalarını başka bir diskte, USB diskte, ağ klasöründe (NAS) veya Google Drive klasöründe saklar. İşi bir Windows hizmeti yaptığı için, kimse oturum açmamışken bile bir zamanlamaya göre çalışır. Pencere yalnızca gösterir ve ayarlar; kapatabilirsiniz.\nHer yeni kopya geri okunur ve aslıyla karşılaştırılır.
 H2_T¦İlk göreviniz
-H2_B¦“Yeni görev” düğmesine basın ve beş adımı izleyin: ad, klasörler, kopyaların gideceği yer, denetimler ve özet. “Kaydet ve şimdi çalıştır” ilk kopyayı hemen alır.\nBir görevi sonradan değiştirmek için “Düzenle” düğmesine basın veya ona çift tıklayın. Görevi silmek kopyalarını silmez.
+H2_B¦“Yeni görev” düğmesine basın ve beş adımı izleyin: ad, klasörler, kopyaların gideceği yer, denetimler ve özet. “Kaydet ve şimdi çalıştır” ilk kopyayı hemen alır.\nBir görevi sonradan değiştirmek için “Düzenle” düğmesine basın veya ona çift tıklayın. Görevi silmek kopyalarını silmez. “Dosya ekle…” ile bütün bir klasör yerine tek bir dosya seçersiniz.
 H3_T¦Kopyalar nereye gider
 H3_B¦Bir görevin birden çok hedefi olabilir, örneğin ikinci bir disk ve bir NAS.\nBu bilgisayarın diski: yanlışlıklara karşı korur, ama aynı disk bozulursa korumaz.\nHarici disk: seri numarasından tanınır, bu yüzden harfi değişebilir.\nAğ klasörü (NAS): kendi kullanıcı adıyla ve sürücü harfi olmadan; böylece sürücü arayan bir virüs onu görmez. NAS için çok uzun olan adlar orada kısaltılır; geri yükleme tam adları geri verir.\nGoogle Drive: bu bilgisayardaki Google Drive programının klasörü.\nUSB bellek: yalnızca ek kopya olarak, asla tek kopya olarak değil; uyarı vermeden bozulabilir.\nHarici diske kopyaladıktan sonra diski çıkarın ve başka bir yerde saklayın: böylece virüs veya yangın ona ulaşamaz.
 H4_T¦Nasıl kopyalar
 H4_B¦Dosyaların kopyası: dosyalar oldukları gibi, Dosya Gezgini’nde açabilirsiniz. Değişen ve silinen dosyalar eski sürüm olarak saklanır.\n7-Zip tam: her seferinde baştan sona yeni bir arşiv.\n7-Zip artımlı: bir tam arşiv, sonra yalnızca son yedekten bu yana değişenler. En küçüğü.\n7-Zip fark: bir tam arşiv, sonra o tam arşivden bu yana değişen her şey. Geri yükleme için yalnızca iki dosya gerekir.\nDaha yüksek sıkıştırma daha çok zaman ve bellek ister. Fotoğraf, video ve PDF dosyaları için 1 yeterlidir. Arşivin parolası olabilir; parola olmadan biz dahil hiç kimse arşivi açamaz.\nBaşka bir programda açık olan dosyalar, Windows’un yedekleme süresince oluşturduğu bir anlık görüntüden okunur. NTFS veya ReFS kullanan dahili ve harici disklerde çalışır; diğer yerlerde dosyalar doğrudan okunur. Onay kutusu hedefin ayarlarındadır.
 H5_T¦Zamanlama ve hariç tutulanlar
-H5_B¦Her hedefin kendi zamanlaması vardır: elle, N dakikada bir, her gün, seçilen günlerde veya harici disk bağlandığında. Bilgisayar kapalı olduğu için kaçırılan bir çalıştırma, bilgisayar yeniden açılınca başlar.\nGörevler birbiri ardına çalışır. Geçici dosyalar atlanır; “Klasörler” sekmesinde kendi kurallarınızı ve bir boyut sınırı ekleyebilirsiniz.
+H5_B¦Her hedefin kendi zamanlaması vardır: elle, N dakikada bir, her gün, seçilen günlerde veya harici disk bağlandığında. Bilgisayar kapalı olduğu için kaçırılan bir çalıştırma, bilgisayar yeniden açılınca başlar.\nGörevler birbiri ardına çalışır. Geçici dosyalar atlanır; “Klasörler” sekmesinde kendi kurallarınızı ve bir boyut sınırı ekleyebilirsiniz. “Klasörü hariç tut…” ve “Dosyayı hariç tut…” ile bunları fareyle seçebilirsiniz.
 H6_T¦Başlangıç ekranı
 H6_B¦Her bilgisayar görevleriyle birlikte gösterilir. “Çalıştır” bir görevi hemen başlatır. “Duraklat” onu bir süreliğine durdurur, “Sürdür” kaldığı yerden devam ettirir; bu sırada o bilgisayarın diğer görevleri bekler. Görev çalışırken adımı, yüzdeyi ve kalan süreyi görürsünüz.\nAlttaki göstergeler işlemciyi ve belleği gösterir. Kopyalarının bulunduğu diskin ne kadar dolu olduğunu ve son çalıştırmalarda neyin ters gittiğini görmek için bir göreve tıklayın; bu metni kopyalayabilirsiniz.\nOnların altında bilgisayarın diskleri vardır. Yenisi kendiliğinden görünür. Kaybolan bir dahili disk veya ağ konumu, geri gelene ya da siz onu ✕ ile listeden silene kadar kırmızı kalır. Harici diskler ve USB bellekler yalnızca bağlıyken gösterilir.
 H7_T¦Denetimler
@@ -384,7 +403,7 @@ H7_B¦Okunamayan bir kopya, hiç olmamasından daha kötüdür, çünkü ona gü
 H8_T¦Dosyaları geri yükleme
 H8_B¦Görevi açın, “Geri yükle” sekmesinde hedefi ve zamanı seçin, “Klasöre geri yükle…” düğmesine basın. Dosyalar seçtiğiniz klasöre gider, asla asıllarının üzerine yazılmaz. Yalnızca bir bölümü geri yüklemek için yolunun başını yazın.\nMaxaBackup olmadan: dosyaların kopyası Dosya Gezgini’nde (“current” klasörü), arşiv ise 7-Zip ile açılır.
 H9_T¦Geçmiş ve istatistikler
-H9_B¦Bir görevin “Geçmiş” sekmesi her çalıştırmayı iletileriyle listeler. “İstatistikler” her adımın süresini, boyutu ve hızı, kullanılan işlemci ve belleği, önceki ve sonraki boş alanı, en büyük dosya ve klasörleri ve önceki çalıştırmaları gösterir. Boyut veya süredeki ani bir sıçrama bir sorunu, hatta dosyaları şifreleyen bir virüsü gösterebilir.
+H9_B¦Bir görevin “Geçmiş” sekmesi her çalıştırmayı iletileriyle listeler. “İstatistikler” her adımın süresini, boyutu ve hızı, kullanılan işlemci ve belleği, önceki ve sonraki boş alanı, en büyük dosya ve klasörleri ve önceki çalıştırmaları gösterir. Boyut veya süredeki ani bir sıçrama bir sorunu, hatta dosyaları şifreleyen bir virüsü gösterebilir.\nSeçili görevin adının yanındaki “Yinelenen dosyalar”, son yedeğe göre içeriği aynı olan dosyaları ve kapladıkları yeri gösterir. Yalnızca gösterilir; hiçbir şey silinmez.
 H10_T¦Diğer bilgisayarları yönetme
 H10_B¦Tek bir pencereden diğer bilgisayarlardaki, örneğin bir sunucudaki MaxaBackup’ı yönetebilirsiniz.\n1. Diğer bilgisayarda: “Uzaktan yönetim…” ve “Eşleştirme kodunu göster”.\n2. Burada: “Bilgisayar ekle…”, adresi ve kod.\nSonra onun görevleri burada görünür ve “Uzak masaüstü” ekranını gösterir; o ekranda kırmızı bir çubuk kimin bağlı olduğunu bildirir. Yalnızca yerel ağda veya VPN üzerinden ve yalnızca eşleştirilmiş bilgisayarlar arasında çalışır.
 H11_T¦Güncellemeler
@@ -525,7 +544,7 @@ Msg.NoDisk.do¦Diski bağlayın ve yedeklemeyi yeniden başlatın.
 Msg.NoServer.do¦Ağ aygıtının açık ve ağda olduğunu, hedefin kullanıcı adını ve parolasını denetleyin.
 Msg.NoGoogle¦Google Drive klasörü yerinde değil: {p}
 Msg.NoGoogle.do¦Masaüstü için Google Drive’ın çalıştığını ve oturum açıldığını denetleyin.
-Msg.NoSource¦Yedeklenecek klasör yerinde değil: {p}
+Msg.NoSource¦Yedeklenecek klasör veya dosya bulunamadı: {p}
 Msg.NoSource.do¦Taşınıp taşınmadığını, adının değişip değişmediğini veya diskinin eksik olup olmadığını denetleyin ve görevi düzeltin.
 Msg.FolderUnread¦{f}: klasör okunamıyor
 Msg.NothingToArchive¦Arşivlenecek bir şey yok: klasörlerdeki hiçbir dosya okunamıyor.

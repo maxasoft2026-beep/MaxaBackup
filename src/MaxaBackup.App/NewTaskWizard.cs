@@ -147,7 +147,16 @@ public sealed class NewTaskWizard : Window
             _job.Sources.Remove(folder);
             RefreshSources();
         });
-        p.Children.Add(Ui.Row(add, remove));
+        var addFile = Ui.Button(Loc.T("AddFile"), (_, _) =>
+        {
+            var dialog = new OpenFileDialog { Multiselect = true };
+            if (dialog.ShowDialog(this) != true) return;
+            foreach (var file in dialog.FileNames)
+                if (!_job.Sources.Contains(file, StringComparer.OrdinalIgnoreCase)) _job.Sources.Add(file);
+            RefreshSources();
+        });
+        if (Channel.IsRemote) addFile.Visibility = Visibility.Collapsed;
+        p.Children.Add(Ui.Row(add, addFile, remove));
         p.Children.Add(_measure);
         return p;
     }

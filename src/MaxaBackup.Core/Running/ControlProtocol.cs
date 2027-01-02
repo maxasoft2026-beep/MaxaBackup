@@ -19,7 +19,7 @@ public sealed class ControlRequest
     /// <summary>
     /// "ping", "status", "get-settings", "save-settings", "run", "verify", "restoretest", "get-history",
     /// "list-points", "restore", "list-dir", "make-dir", "volume-serial", "disk-info", "measure", "update", "pair" (remote only),
-    /// "pause", "resume" (the running task, 0.5.0), "update-check" (0.6.0), "health", "health-check", "health-known", "mail-test" (0.7.0), "disks", "disk-forget" (0.8.0), "remote-get", "remote-set", "remote-pair-start", "remote-pair-stop", "remote-remove-client" (this computer only).
+    /// "pause", "resume" (the running task, 0.5.0), "update-check" (0.6.0), "health", "health-check", "health-known", "mail-test" (0.7.0), "disks", "disk-forget" (0.8.0), "duplicates" (0.9.0), "remote-get", "remote-set", "remote-pair-start", "remote-pair-stop", "remote-remove-client" (this computer only).
     /// </summary>
     public string Command { get; set; } = "ping";
 
@@ -60,6 +60,9 @@ public sealed class ControlRequest
 
     /// <summary>disk-forget: the disk that is deleted from the list (0.8.0).</summary>
     public string? DiskKey { get; set; }
+
+    /// <summary>duplicates: the files under 1 MB too (0.9.0).</summary>
+    public bool Small { get; set; }
 
     /// <summary>measure (0.4.0): the task whose folders are measured (its sources and exclusions).</summary>
     public BackupJob? Job { get; set; }
@@ -118,6 +121,9 @@ public sealed class ControlResponse
 
     /// <summary>measure: the folders were not read to the end in time; the numbers are what was found.</summary>
     public bool MeasureIncomplete { get; set; }
+
+    /// <summary>duplicates (0.9.0); null when there is no backup to compare by yet.</summary>
+    public DuplicateReport? Duplicates { get; set; }
 
     /// <summary>pair: the service's proof that it knows the code too.</summary>
     public string? Proof { get; set; }

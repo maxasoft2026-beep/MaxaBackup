@@ -7,12 +7,16 @@ Save¦Salvează setările
 TabFolders¦Foldere
 TabRestore¦Restaurare
 TabHistory¦Istoric
-Sources¦Foldere de copiat
+Sources¦Foldere și fișiere de copiat
 AddFolder¦Adaugă folder…
+AddFile¦Adaugă fișier…
 Remove¦Elimină
 Exclusions¦Excluderi
 UseDefaults¦Omite fișierele temporare (fișiere temporare Office, Thumbs.db, Temp, node_modules, bin, obj …)
 Patterns¦Reguli proprii, câte una pe rând (de ex. *.iso, Arhiva 2015/, Proiecte/*/bin/)
+ExcludeFolder¦Exclude un folder…
+ExcludeFile¦Exclude un fișier…
+ErrExcludeOutside¦Alegeți ceva din interiorul folderelor acestei sarcini.
 MaxSize¦Omite fișierele mai mari de (MB, gol = fără limită)
 Targets¦Destinații: unde și cum este copiată această sarcină. O sarcină poate avea mai multe destinații cu metode diferite.
 AddTarget¦Adaugă destinație
@@ -275,7 +279,7 @@ SumTargets¦Destinații
 SumChecks¦Verificări
 SumChecksValue¦copii mai vechi la fiecare {0} zile, test de restaurare la fiecare {1} zile
 SaveAndRun¦Salvează și pornește acum
-ErrNoSources¦Adăugați cel puțin un folder.
+ErrNoSources¦Adăugați cel puțin un folder sau un fișier.
 ErrNoTargets¦Adăugați cel puțin o destinație.
 EditTargetShort¦Modifică…
 RemoveTargetShort¦Elimină
@@ -307,6 +311,21 @@ StLargestFiles¦Cele mai mari fișiere
 StLargestFolders¦Cele mai mari foldere
 StHistory¦Rulări anterioare ale acestei destinații
 StHistoryHint¦Un salt brusc al duratei sau al dimensiunii poate însemna o problemă – sau un virus care criptează fișiere.
+# duplicate files
+Duplicates¦Fișiere duplicate
+DupTitle¦Fișiere duplicate – {0}
+DupHint¦Fișiere cu același conținut, după copia din {0} ({1}). MaxaBackup doar le arată și nu șterge nimic. Înainte de a șterge un fișier, verificați că nimeni nu are nevoie de el în acel loc.
+DupSum¦Grupuri: {0} · fișiere: {1} · se pot elibera {2}
+DupFirst¦Sunt afișate doar grupurile care ocupă cel mai mult: {0}.
+DupNone¦Nu s-au găsit fișiere duplicate.
+DupNoBackup¦Încă nu există o copie după care să se compare sau discul ei nu este conectat. Rulați mai întâi sarcina.
+DupSmall¦Arată și fișierele sub 1 MB
+DupGroup¦Fișiere: {0} a câte {1} · se pot elibera {2}
+DupOpen¦Deschide folderul
+DupSave¦Salvează pentru Excel…
+DupSaved¦Salvat: {0}
+DupGone¦Acest fișier nu mai există.
+DupFile¦Fișier
 StColWhen¦Când
 StColTime¦Timp
 StColSize¦Dimensiune
@@ -370,13 +389,13 @@ UpdateFailed¦Căutarea nu a reușit. Încercați mai târziu.
 H1_T¦Ce face MaxaBackup
 H1_B¦MaxaBackup păstrează copii ale folderelor dumneavoastră pe alt disc, pe un disc USB, într-un folder de rețea (NAS) sau în folderul Google Drive. Lucrează după un program, chiar și când nu este nimeni conectat, pentru că munca o face un serviciu Windows. Fereastra doar arată și configurează; o puteți închide.\nFiecare copie nouă este recitită și comparată cu originalul.
 H2_T¦Prima dumneavoastră sarcină
-H2_B¦Apăsați „Sarcină nouă” și urmați cei cinci pași: un nume, folderele, unde ajung copiile, verificările și un rezumat. „Salvează și pornește acum” face imediat prima copie.\nPentru a modifica mai târziu o sarcină, apăsați „Editează” sau faceți dublu clic pe ea. Ștergerea unei sarcini nu îi șterge copiile.
+H2_B¦Apăsați „Sarcină nouă” și urmați cei cinci pași: un nume, folderele, unde ajung copiile, verificările și un rezumat. „Salvează și pornește acum” face imediat prima copie.\nPentru a modifica mai târziu o sarcină, apăsați „Editează” sau faceți dublu clic pe ea. Ștergerea unei sarcini nu îi șterge copiile. Cu „Adaugă fișier…” alegeți un singur fișier în locul unui folder întreg.
 H3_T¦Unde ajung copiile
 H3_B¦O sarcină poate avea mai multe destinații, de exemplu un al doilea disc și un NAS.\nDisc al acestui computer: protejează împotriva greșelilor, dar nu și când se defectează chiar acel disc.\nDisc extern: recunoscut după numărul de serie, deci litera se poate schimba.\nFolder de rețea (NAS): cu utilizator propriu și fără literă de unitate, astfel încât un virus care caută unități nu îl vede. Numele prea lungi pentru NAS sunt scurtate acolo; restaurarea redă numele complete.\nGoogle Drive: folderul programului Google Drive de pe acest computer.\nStick USB: doar ca o copie suplimentară, niciodată ca singura; se poate defecta fără avertisment.\nDupă copierea pe un disc extern, deconectați-l și păstrați-l în alt loc: astfel nu ajunge la el un virus sau un incendiu.
 H4_T¦Cum copiază
 H4_B¦Copie a fișierelor: fișierele așa cum sunt, le puteți deschide în Explorer. Fișierele modificate și șterse sunt păstrate ca versiuni mai vechi.\n7-Zip complet: de fiecare dată o arhivă nouă întreagă.\n7-Zip incremental: o arhivă completă, apoi doar ce s-a schimbat de la ultima copie. Cea mai mică.\n7-Zip diferențial: o arhivă completă, apoi tot ce s-a schimbat de la acea arhivă completă. Restaurarea are nevoie de numai două fișiere.\nO compresie mai mare cere mai mult timp și mai multă memorie. Pentru fotografii, videoclipuri și fișiere PDF ajunge 1. O arhivă poate avea parolă; fără ea nimeni, nici noi, nu o poate deschide.\nFișierele deschise în alt program sunt citite dintr-un instantaneu pe care Windows îl face pe durata copierii. Funcționează pentru discuri interne și externe cu NTFS sau ReFS; în rest fișierele sunt citite direct. Bifa se află în setările destinației.
 H5_T¦Program și excluderi
-H5_B¦Fiecare destinație are propriul program: manual, la fiecare N minute, în fiecare zi, în zilele alese sau când se conectează discul extern. O rulare ratată pentru că era oprit computerul începe când acesta este pornit din nou.\nSarcinile rulează una după alta. Fișierele temporare sunt omise; în fila „Foldere” puteți adăuga reguli proprii și o limită de dimensiune.
+H5_B¦Fiecare destinație are propriul program: manual, la fiecare N minute, în fiecare zi, în zilele alese sau când se conectează discul extern. O rulare ratată pentru că era oprit computerul începe când acesta este pornit din nou.\nSarcinile rulează una după alta. Fișierele temporare sunt omise; în fila „Foldere” puteți adăuga reguli proprii și o limită de dimensiune. Cu „Exclude un folder…” și „Exclude un fișier…” le alegeți cu mouse-ul.
 H6_T¦Ecranul de pornire
 H6_B¦Fiecare computer este afișat cu sarcinile lui. „Pornește” începe o sarcină acum. „Pauză” o oprește pentru un timp, iar „Continuă” o reia din același loc; între timp celelalte sarcini ale acelui computer așteaptă. Cât timp rulează o sarcină, vedeți pasul, procentul și timpul rămas.\nCadranele de jos arată procesorul și memoria. Faceți clic pe o sarcină pentru a vedea cât de plin este discul cu copiile ei și ce nu a mers la ultimele rulări; puteți copia acel text.\nSub ele sunt discurile computerului. Unul nou apare singur. Un disc intern sau un loc de rețea care a dispărut rămâne cu roșu până revine sau până îl ștergeți din listă cu ✕. Discurile externe și stickurile USB apar doar cât sunt conectate.
 H7_T¦Verificări
@@ -384,7 +403,7 @@ H7_B¦O copie care nu poate fi citită este mai rea decât niciuna, pentru că v
 H8_T¦Restaurarea fișierelor
 H8_B¦Deschideți sarcina, fila „Restaurare”, alegeți destinația și momentul și apăsați „Restaurează în folder…”. Fișierele ajung în folderul ales, niciodată peste originale. Pentru a restaura doar o parte, scrieți începutul căii ei.\nFără MaxaBackup: o copie a fișierelor se deschide în Explorer (folderul „current”), o arhivă se deschide cu 7-Zip.
 H9_T¦Istoric și statistici
-H9_B¦Fila „Istoric” a unei sarcini cuprinde fiecare rulare cu mesajele ei. „Statistici” arată timpul fiecărui pas, dimensiunea și viteza, procesorul și memoria folosite, spațiul liber înainte și după, cele mai mari fișiere și foldere și rulările anterioare. Un salt brusc al dimensiunii sau al timpului poate însemna o problemă, chiar un virus care criptează fișiere.
+H9_B¦Fila „Istoric” a unei sarcini cuprinde fiecare rulare cu mesajele ei. „Statistici” arată timpul fiecărui pas, dimensiunea și viteza, procesorul și memoria folosite, spațiul liber înainte și după, cele mai mari fișiere și foldere și rulările anterioare. Un salt brusc al dimensiunii sau al timpului poate însemna o problemă, chiar un virus care criptează fișiere.\n„Fișiere duplicate”, lângă numele sarcinii alese, arată fișierele cu același conținut după ultima ei copie și cât spațiu ocupă. Doar le arată; nu se șterge nimic.
 H10_T¦Administrarea altor computere
 H10_B¦Dintr-o singură fereastră puteți administra MaxaBackup pe alte computere, de exemplu pe un server.\n1. Pe celălalt computer: „Administrare la distanță…” și „Arată codul de asociere”.\n2. Aici: „Adaugă computer…”, adresa lui și codul.\nApoi sarcinile lui apar aici, iar „Desktop la distanță” îi arată ecranul; pe acel ecran o bară roșie spune cine este conectat. Funcționează doar în rețeaua locală sau printr-un VPN și doar între computere asociate.
 H11_T¦Actualizări
@@ -525,7 +544,7 @@ Msg.NoDisk.do¦Conectați discul și porniți din nou copierea.
 Msg.NoServer.do¦Verificați dacă dispozitivul de rețea este pornit și în rețea, precum și numele de utilizator și parola destinației.
 Msg.NoGoogle¦Folderul Google Drive nu este prezent: {p}
 Msg.NoGoogle.do¦Verificați dacă Google Drive pentru computer rulează și este conectat la cont.
-Msg.NoSource¦Folderul de copiat nu este prezent: {p}
+Msg.NoSource¦Folderul sau fișierul de copiat nu a fost găsit: {p}
 Msg.NoSource.do¦Verificați dacă a fost mutat sau redenumit ori dacă îi lipsește discul și corectați sarcina.
 Msg.FolderUnread¦{f}: folderul nu poate fi citit
 Msg.NothingToArchive¦Nu este nimic de arhivat: niciun fișier din foldere nu poate fi citit.

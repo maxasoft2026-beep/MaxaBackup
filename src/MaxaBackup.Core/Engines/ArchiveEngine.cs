@@ -227,13 +227,15 @@ public sealed class ArchiveEngine : IBackupEngine
                 var parent = Path.GetDirectoryName(realRoot);
                 var workDir = ctx.MapSource(string.IsNullOrEmpty(parent) ? realRoot + Path.DirectorySeparatorChar : parent);
                 var folderName = string.IsNullOrEmpty(parent) ? "" : Path.GetFileName(realRoot);
-                foreach (var rel in included.Keys.Where(k => k.StartsWith(root.Name + "/", StringComparison.OrdinalIgnoreCase)))
+                var mine = root.IsFile ? included.Keys.Where(k => k.Equals(root.Name, StringComparison.OrdinalIgnoreCase))
+                    : included.Keys.Where(k => k.StartsWith(root.Name + "/", StringComparison.OrdinalIgnoreCase));
+                foreach (var rel in mine)
                 {
-                    var rest = rel[(root.Name.Length + 1)..];
-                    var entry = folderName.Length == 0 ? rest : folderName + "/" + rest;
+                    var rest = root.IsFile ? "" : rel[(root.Name.Length + 1)..];
+                    var entry = root.IsFile ? folderName : folderName.Length == 0 ? rest : folderName + "/" + rest;
                     if (!archiveToRel.TryAdd(entry, rel))
                     {
-                        result.Errors.Add($"Two source folders have the same name; \"{entry}\" would be stored twice. Rename one folder or use separate tasks.");
+                        result.Errors.Add($"Two sources have the same name; \"{entry}\" would be stored twice. Rename one of them or use separate tasks.");
                         return false;
                     }
                     manifest.ArchivePaths[rel] = entry;

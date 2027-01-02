@@ -7,12 +7,16 @@ Save¦Save settings
 TabFolders¦Folders
 TabRestore¦Restore
 TabHistory¦History
-Sources¦Folders to back up
+Sources¦Folders and files to back up
 AddFolder¦Add folder…
+AddFile¦Add file…
 Remove¦Remove
 Exclusions¦Exclusions
 UseDefaults¦Skip temporary files (Office temp files, Thumbs.db, Temp, node_modules, bin, obj …)
 Patterns¦Own rules, one per line (e.g. *.iso, Archive 2015/, Projects/*/bin/)
+ExcludeFolder¦Exclude a folder…
+ExcludeFile¦Exclude a file…
+ErrExcludeOutside¦Choose something inside the folders of this task.
 MaxSize¦Skip files larger than (MB, empty = no limit)
 Targets¦Targets: where and how this task is copied. One task can have several targets with different methods.
 AddTarget¦Add target
@@ -275,7 +279,7 @@ SumTargets¦Targets
 SumChecks¦Checks
 SumChecksValue¦older copies every {0} days, restore test every {1} days
 SaveAndRun¦Save and run now
-ErrNoSources¦Add at least one folder.
+ErrNoSources¦Add at least one folder or file.
 ErrNoTargets¦Add at least one target.
 EditTargetShort¦Change…
 RemoveTargetShort¦Remove
@@ -307,6 +311,21 @@ StLargestFiles¦Biggest files
 StLargestFolders¦Biggest folders
 StHistory¦Earlier runs of this target
 StHistoryHint¦A sudden jump in time or size can mean a problem – or a virus that encrypts files.
+# duplicate files
+Duplicates¦Duplicate files
+DupTitle¦Duplicate files – {0}
+DupHint¦Files with the same content, by the backup of {0} ({1}). MaxaBackup only shows them and deletes nothing. Before you delete a file, make sure nobody needs it in that place.
+DupSum¦{0} groups · {1} files · {2} could be freed
+DupFirst¦Only the {0} groups that take the most are listed.
+DupNone¦No duplicate files were found.
+DupNoBackup¦There is no backup to compare by yet, or its disk is not connected. Run the task first.
+DupSmall¦Show files under 1 MB too
+DupGroup¦{0} files of {1} · {2} could be freed
+DupOpen¦Open the folder
+DupSave¦Save for Excel…
+DupSaved¦Saved: {0}
+DupGone¦This file is no longer there.
+DupFile¦File
 StColWhen¦When
 StColTime¦Time
 StColSize¦Size
@@ -370,13 +389,13 @@ UpdateFailed¦The check did not succeed. Try again later.
 H1_T¦What MaxaBackup does
 H1_B¦MaxaBackup keeps copies of your folders on another disk, a USB disk, a network folder (NAS) or in the Google Drive folder. It works on a schedule, also when nobody is logged in, because a Windows service does the work. The window only shows and sets it up; you can close it.\nEvery new copy is read back and compared with the original.
 H2_T¦Your first task
-H2_B¦Press “New task” and follow the five steps: a name, the folders, where the copies go, the checks, and a summary. “Save and run now” makes the first copy at once.\nTo change a task later, press “Edit” or double-click it. Deleting a task does not delete its copies.
+H2_B¦Press “New task” and follow the five steps: a name, the folders, where the copies go, the checks, and a summary. “Save and run now” makes the first copy at once.\nTo change a task later, press “Edit” or double-click it. Deleting a task does not delete its copies. With “Add file…” you choose a single file instead of a whole folder.
 H3_T¦Where the copies go
 H3_B¦One task can have several targets, for example a second disk and a NAS.\nDisk of this computer: protects against mistakes, but not when the same disk fails.\nExternal disk: recognised by its serial number, so its letter may change.\nNetwork folder (NAS): with its own user name, without a drive letter, so a virus that looks for drives does not see it. Names that are too long for the NAS are shortened there; a restore gives the full names back.\nGoogle Drive: the folder of the Google Drive program on this computer.\nMemory stick: only as an additional copy, never as the only one; it can fail without warning.\nAfter a copy to an external disk, disconnect it and keep it in another place: a virus or a fire then does not reach it.
 H4_T¦How it copies
 H4_B¦Copy of the files: the files as they are, you can open them in Explorer. Changed and deleted files are kept as older versions.\n7-Zip full: a whole new archive every time.\n7-Zip incremental: a full archive, then only what changed since the last backup. The smallest.\n7-Zip differential: a full archive, then everything changed since that full one. A restore needs only two files.\nA higher compression takes more time and memory. For photos, videos and PDF files 1 is enough. An archive can have a password; without it nobody, including us, can open the archive.\nFiles that are open in another program are read from a snapshot that Windows makes for the time of the backup. It works for internal and external disks with NTFS or ReFS; elsewhere the files are read directly. The tick is in the settings of the target.
 H5_T¦Schedule and exclusions
-H5_B¦Each target has its own schedule: by hand, every N minutes, every day, chosen days, or when the external disk is connected. A run missed because the computer was off starts when it is on again.\nTasks run one after another. Temporary files are skipped; in the tab “Folders” you can add your own rules and a size limit.
+H5_B¦Each target has its own schedule: by hand, every N minutes, every day, chosen days, or when the external disk is connected. A run missed because the computer was off starts when it is on again.\nTasks run one after another. Temporary files are skipped; in the tab “Folders” you can add your own rules and a size limit. “Exclude a folder…” and “Exclude a file…” let you choose them with the mouse.
 H6_T¦The start screen
 H6_B¦Every computer is shown with its tasks. “Run” starts a task now. “Pause” stops it for a while and “Resume” goes on from the same place; meanwhile the other tasks of that computer wait. While a task runs, you see the step, the percent and the time left.\nThe dials at the bottom show the processor and the memory. Click a task to see how full the disk with its copies is and what went wrong in its last runs; you can copy that text.\nUnder them are the disks of the computer. A new one appears by itself. An internal disk or a network place that is gone stays in red until it is back or you delete it from the list with ✕. External disks and memory sticks are shown only while they are connected.
 H7_T¦Checks
@@ -384,7 +403,7 @@ H7_B¦A copy that cannot be read is worse than none, because you count on it. So
 H8_T¦Restoring files
 H8_B¦Open the task, tab “Restore”, choose the target and the point in time, and press “Restore to folder…”. The files go into the folder you choose, never over the originals. To restore only a part, type the start of its path.\nWithout MaxaBackup: a copy of the files opens in Explorer (folder “current”), an archive opens with 7-Zip.
 H9_T¦History and statistics
-H9_B¦The tab “History” of a task lists every run with its messages. “Statistics” shows the time of each step, the size and speed, the processor and memory used, the free space before and after, the biggest files and folders, and earlier runs. A sudden jump in size or time can mean a problem, even a virus that encrypts files.
+H9_B¦The tab “History” of a task lists every run with its messages. “Statistics” shows the time of each step, the size and speed, the processor and memory used, the free space before and after, the biggest files and folders, and earlier runs. A sudden jump in size or time can mean a problem, even a virus that encrypts files.\n“Duplicate files”, next to the name of the selected task, lists the files with the same content by its last backup and how much space they take. It only shows them; nothing is deleted.
 H10_T¦Managing other computers
 H10_B¦From one window you can manage MaxaBackup on other computers, for example a server.\n1. On the other computer: “Remote management…” and “Show pairing code”.\n2. Here: “Add computer…”, its address and the code.\nThen its tasks appear here, and “Remote desktop” shows its screen; on that screen a red bar tells who is connected. It works only in the local network or through a VPN and only between paired computers.
 H11_T¦Updates
@@ -525,7 +544,7 @@ Msg.NoDisk.do¦Connect the disk and start the backup again.
 Msg.NoServer.do¦Check that the network device is switched on and in the network, and the user name and password of the target.
 Msg.NoGoogle¦The Google Drive folder is not there: {p}
 Msg.NoGoogle.do¦Check that Google Drive for desktop is running and signed in.
-Msg.NoSource¦The folder to back up is not there: {p}
+Msg.NoSource¦The folder or file to back up is not there: {p}
 Msg.NoSource.do¦Check whether it was moved or renamed, or its disk is missing, and correct the task.
 Msg.FolderUnread¦{f}: the folder cannot be read
 Msg.NothingToArchive¦There is nothing to archive: no file in the folders can be read.

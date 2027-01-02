@@ -7,12 +7,16 @@ Save¦Spara inställningar
 TabFolders¦Mappar
 TabRestore¦Återställ
 TabHistory¦Historik
-Sources¦Mappar att säkerhetskopiera
+Sources¦Mappar och filer att säkerhetskopiera
 AddFolder¦Lägg till mapp…
+AddFile¦Lägg till fil…
 Remove¦Ta bort
 Exclusions¦Undantag
 UseDefaults¦Hoppa över tillfälliga filer (tillfälliga Office-filer, Thumbs.db, Temp, node_modules, bin, obj …)
 Patterns¦Egna regler, en per rad (t.ex. *.iso, Arkiv 2015/, Projekt/*/bin/)
+ExcludeFolder¦Undanta en mapp…
+ExcludeFile¦Undanta en fil…
+ErrExcludeOutside¦Välj något inuti uppgiftens mappar.
 MaxSize¦Hoppa över filer större än (MB, tomt = ingen gräns)
 Targets¦Mål: var och hur den här uppgiften kopieras. En uppgift kan ha flera mål med olika metoder.
 AddTarget¦Lägg till mål
@@ -275,7 +279,7 @@ SumTargets¦Mål
 SumChecks¦Kontroller
 SumChecksValue¦äldre kopior var {0}:e dag, återställningstest var {1}:e dag
 SaveAndRun¦Spara och kör nu
-ErrNoSources¦Lägg till minst en mapp.
+ErrNoSources¦Lägg till minst en mapp eller fil.
 ErrNoTargets¦Lägg till minst ett mål.
 EditTargetShort¦Ändra…
 RemoveTargetShort¦Ta bort
@@ -307,6 +311,21 @@ StLargestFiles¦Största filerna
 StLargestFolders¦Största mapparna
 StHistory¦Tidigare körningar av det här målet
 StHistoryHint¦Ett plötsligt hopp i tid eller storlek kan betyda ett problem – eller ett virus som krypterar filer.
+# duplicate files
+Duplicates¦Dubbletter av filer
+DupTitle¦Dubbletter av filer – {0}
+DupHint¦Filer med samma innehåll, enligt säkerhetskopian från {0} ({1}). MaxaBackup visar dem bara och tar inte bort något. Innan du tar bort en fil, kontrollera att ingen behöver den just där.
+DupSum¦{0} grupper · {1} filer · {2} kan frigöras
+DupFirst¦Bara de {0} grupper som tar mest plats visas.
+DupNone¦Inga dubbletter hittades.
+DupNoBackup¦Det finns ännu ingen säkerhetskopia att jämföra med, eller så är dess disk inte ansluten. Kör uppgiften först.
+DupSmall¦Visa även filer under 1 MB
+DupGroup¦{0} filer på {1} · {2} kan frigöras
+DupOpen¦Öppna mappen
+DupSave¦Spara för Excel…
+DupSaved¦Sparat: {0}
+DupGone¦Filen finns inte längre.
+DupFile¦Fil
 StColWhen¦När
 StColTime¦Tid
 StColSize¦Storlek
@@ -370,13 +389,13 @@ UpdateFailed¦Sökningen lyckades inte. Försök igen senare.
 H1_T¦Vad MaxaBackup gör
 H1_B¦MaxaBackup sparar kopior av dina mappar på en annan disk, en USB-disk, i en nätverksmapp (NAS) eller i mappen för Google Drive. Det arbetar efter ett schema, även när ingen är inloggad, eftersom en Windows-tjänst gör arbetet. Fönstret visar och ställer bara in; du kan stänga det.\nVarje ny kopia läses tillbaka och jämförs med originalet.
 H2_T¦Din första uppgift
-H2_B¦Tryck på ”Ny uppgift” och följ de fem stegen: ett namn, mapparna, vart kopiorna ska, kontrollerna och en sammanfattning. ”Spara och kör nu” gör den första kopian direkt.\nFör att ändra en uppgift senare trycker du på ”Redigera” eller dubbelklickar på den. När en uppgift tas bort finns dess kopior kvar.
+H2_B¦Tryck på ”Ny uppgift” och följ de fem stegen: ett namn, mapparna, vart kopiorna ska, kontrollerna och en sammanfattning. ”Spara och kör nu” gör den första kopian direkt.\nFör att ändra en uppgift senare trycker du på ”Redigera” eller dubbelklickar på den. När en uppgift tas bort finns dess kopior kvar. Med ”Lägg till fil…” väljer du en enskild fil i stället för en hel mapp.
 H3_T¦Vart kopiorna hamnar
 H3_B¦En uppgift kan ha flera mål, till exempel en andra disk och en NAS.\nDisk i den här datorn: skyddar mot misstag, men inte när samma disk går sönder.\nExtern disk: känns igen på serienumret, så bokstaven kan ändras.\nNätverksmapp (NAS): med ett eget användarnamn och utan enhetsbokstav, så att ett virus som letar efter enheter inte ser den. Namn som är för långa för NAS:en förkortas där; vid återställning får du tillbaka de fullständiga namnen.\nGoogle Drive: mappen för programmet Google Drive på den här datorn.\nUSB-minne: bara som en extra kopia, aldrig som den enda; det kan gå sönder utan förvarning.\nKoppla från en extern disk efter kopieringen och förvara den på en annan plats: då når varken virus eller brand den.
 H4_T¦Hur det kopieras
 H4_B¦Kopia av filerna: filerna som de är, du kan öppna dem i Utforskaren. Ändrade och borttagna filer behålls som äldre versioner.\n7-Zip fullständigt: ett helt nytt arkiv varje gång.\n7-Zip inkrementellt: ett fullständigt arkiv, sedan bara det som ändrats sedan den senaste säkerhetskopian. Minst.\n7-Zip differentiellt: ett fullständigt arkiv, sedan allt som ändrats sedan det fullständiga. En återställning kräver bara två filer.\nHögre komprimering tar mer tid och minne. För foton, videor och PDF-filer räcker 1. Ett arkiv kan ha ett lösenord; utan det kan ingen, inte ens vi, öppna arkivet.\nFiler som är öppna i ett annat program läses från en ögonblicksbild som Windows gör under säkerhetskopieringen. Det fungerar för interna och externa diskar med NTFS eller ReFS; i övrigt läses filerna direkt. Kryssrutan finns i målets inställningar.
 H5_T¦Schema och undantag
-H5_B¦Varje mål har ett eget schema: manuellt, var N:e minut, varje dag, valda dagar eller när den externa disken ansluts. En körning som missades för att datorn var avstängd startar när den är på igen.\nUppgifterna körs en i taget. Tillfälliga filer hoppas över; på fliken ”Mappar” kan du lägga till egna regler och en storleksgräns.
+H5_B¦Varje mål har ett eget schema: manuellt, var N:e minut, varje dag, valda dagar eller när den externa disken ansluts. En körning som missades för att datorn var avstängd startar när den är på igen.\nUppgifterna körs en i taget. Tillfälliga filer hoppas över; på fliken ”Mappar” kan du lägga till egna regler och en storleksgräns. Med ”Undanta en mapp…” och ”Undanta en fil…” väljer du dem med musen.
 H6_T¦Startskärmen
 H6_B¦Varje dator visas med sina uppgifter. ”Kör” startar en uppgift nu. ”Pausa” stoppar den ett tag och ”Fortsätt” går vidare från samma ställe; under tiden väntar datorns övriga uppgifter. Medan en uppgift körs ser du steget, procenten och återstående tid.\nMätarna längst ned visar processorn och minnet. Klicka på en uppgift för att se hur full disken med dess kopior är och vad som gick fel i de senaste körningarna; du kan kopiera texten.\nUnder dem finns datorns diskar. En ny visas av sig själv. En intern disk eller nätverksplats som försvunnit står kvar i rött tills den är tillbaka eller tills du tar bort den från listan med ✕. Externa diskar och USB-minnen visas bara medan de är anslutna.
 H7_T¦Kontroller
@@ -384,7 +403,7 @@ H7_B¦En kopia som inte går att läsa är värre än ingen, eftersom du räknar
 H8_T¦Återställa filer
 H8_B¦Öppna uppgiften, fliken ”Återställ”, välj mål och tidpunkt och tryck på ”Återställ till mapp…”. Filerna hamnar i den mapp du väljer, aldrig över originalen. För att återställa bara en del skriver du början av dess sökväg.\nUtan MaxaBackup: en kopia av filerna öppnas i Utforskaren (mappen ”current”), ett arkiv öppnas med 7-Zip.
 H9_T¦Historik och statistik
-H9_B¦Fliken ”Historik” i en uppgift listar varje körning med dess meddelanden. ”Statistik” visar tiden för varje steg, storleken och hastigheten, använd processor och minne, ledigt utrymme före och efter, de största filerna och mapparna och tidigare körningar. Ett plötsligt hopp i storlek eller tid kan betyda ett problem, till och med ett virus som krypterar filer.
+H9_B¦Fliken ”Historik” i en uppgift listar varje körning med dess meddelanden. ”Statistik” visar tiden för varje steg, storleken och hastigheten, använd processor och minne, ledigt utrymme före och efter, de största filerna och mapparna och tidigare körningar. Ett plötsligt hopp i storlek eller tid kan betyda ett problem, till och med ett virus som krypterar filer.\n”Dubbletter av filer” bredvid namnet på den valda uppgiften visar filer med samma innehåll enligt den senaste säkerhetskopian och hur mycket plats de tar. De visas bara; inget tas bort.
 H10_T¦Hantera andra datorer
 H10_B¦Från ett enda fönster kan du hantera MaxaBackup på andra datorer, till exempel på en server.\n1. På den andra datorn: ”Fjärrhantering…” och ”Visa parkopplingskod”.\n2. Här: ”Lägg till dator…”, dess adress och koden.\nSedan visas dess uppgifter här, och ”Fjärrskrivbord” visar dess skärm; på den skärmen talar en röd list om vem som är ansluten. Det fungerar bara i det lokala nätverket eller via ett VPN och bara mellan parkopplade datorer.
 H11_T¦Uppdateringar
@@ -525,7 +544,7 @@ Msg.NoDisk.do¦Anslut disken och starta säkerhetskopieringen igen.
 Msg.NoServer.do¦Kontrollera att nätverksenheten är på och i nätverket, samt målets användarnamn och lösenord.
 Msg.NoGoogle¦Mappen för Google Drive finns inte där: {p}
 Msg.NoGoogle.do¦Kontrollera att Google Drive för datorn körs och är inloggat.
-Msg.NoSource¦Mappen att säkerhetskopiera finns inte där: {p}
+Msg.NoSource¦Mappen eller filen som ska säkerhetskopieras hittades inte: {p}
 Msg.NoSource.do¦Kontrollera om den flyttats eller bytt namn eller om dess disk saknas, och rätta uppgiften.
 Msg.FolderUnread¦{f}: mappen går inte att läsa
 Msg.NothingToArchive¦Det finns inget att arkivera: ingen fil i mapparna går att läsa.

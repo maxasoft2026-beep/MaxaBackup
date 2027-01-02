@@ -4,8 +4,8 @@ namespace MaxaBackup.Core.Scanning;
 /// <param name="RelativePath">"&lt;source name&gt;/sub/file.ext" with '/' separators; the same in every target.</param>
 public sealed record ScannedFile(string RelativePath, string FullPath, long Length, DateTime LastWriteUtc);
 
-/// <summary>A backed-up folder and the name it gets inside the copies.</summary>
-public sealed record SourceRoot(string FullPath, string Name);
+/// <summary>A backed-up folder, or a single file (0.9.0), and the name it gets inside the copies.</summary>
+public sealed record SourceRoot(string FullPath, string Name, bool IsFile = false);
 
 public sealed class ScanResult
 {
@@ -39,6 +39,7 @@ public static class FileScanner
     /// <summary>
     /// Each source folder becomes a top-level folder in the copy, named after the folder
     /// ("D:\Data\Accounting" → "Accounting/..."). Two sources with the same name get "_2", "_3".
+    /// A single file (0.9.0) lies next to these folders: "D:\Data\mail.pst" → "mail.pst", the second one "mail_2.pst".
     /// </summary>
     public static IReadOnlyList<SourceRoot> ResolveRoots(IEnumerable<string> sources)
     {
@@ -54,8 +55,10 @@ public static class FileScanner
                 name = new string(trimmed.Where(char.IsLetterOrDigit).ToArray()); // "D:\" → "D"
             if (string.IsNullOrEmpty(name)) name = "Root";
             var unique = name;
-            for (var i = 2; !used.Add(unique); i++) unique = $"{name}_{i}";
-            roots.Add(new SourceRoot(full, unique));
+            var isFile = File.Exists(trimmed);
+            for (var i = 2; !used.Add(unique); i++)
+                unique = isFile ? $"{Path.GetFileNameWithoutExtension(name)}_{i}{Path.GetExtension(name)}" : $"{name}_{i}";
+            roots.Add(new SourceRoot(isFile ? trimmed : full, unique, isFile));
         }
         return roots;
     }
@@ -70,6 +73,23 @@ public static class FileScanner
             result.Roots.Add(root);
             // With a snapshot (0.8.0) the sizes and dates must be from it too, or a change made meanwhile would be missed next time.
             var folder = map?.Invoke(root.FullPath) ?? root.FullPath;
+            if (root.IsFile)
+            {
+                // Chosen by itself, so the rules for what is left out do not apply to it.
+                try
+                {
+                    var file = new FileInfo(folder);
+                    result.Files[root.Name] = new ScannedFile(root.Name, root.FullPath, file.Length, file.LastWriteTimeUtc);
+                    bytes += file.Length;
+                    progress?.Found(result.Files.Count, bytes);
+                }
+                catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+                {
+                    result.Errors.Add($"Cannot read {root.FullPath}: {ex.Message}");
+                    result.MissingRoots.Add(root.Name);
+                }
+                continue;
+            }
             if (!Directory.Exists(folder))
             {
                 result.Errors.Add($"Source folder not found: {root.FullPath}");
@@ -113,7 +133,7 @@ public static class FileScanner
                 if (entry is DirectoryInfo sub)
                 {
                     // The path rule is checked without the source name: "Projects/*/bin/" means inside the source.
-                    if (exclusions.IsExcludedDirectory(StripRoot(childRel))) continue;
+                    if (exclusions.IsExcludedDirectory(StripRoot(childRel), Path.Combine(real, sub.Name))) continue;
                     stack.Push((sub, Path.Combine(real, sub.Name), childRel));
                 }
                 else if (entry is FileInfo file)
@@ -130,7 +150,7 @@ public static class FileScanner
                         result.Warnings.Add($"Cannot read file info {Path.Combine(real, file.Name)}: {ex.Message}");
                         continue;
                     }
-                    if (exclusions.IsExcludedFile(StripRoot(childRel), length)) continue;
+                    if (exclusions.IsExcludedFile(StripRoot(childRel), length, Path.Combine(real, file.Name))) continue;
                     result.Files[childRel] = new ScannedFile(childRel, Path.Combine(real, file.Name), length, mtime);
                     bytes += length;
                 }

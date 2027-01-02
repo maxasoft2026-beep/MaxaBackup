@@ -52,6 +52,8 @@ public partial class TaskWindow : Window
     {
         JobPanel.DataContext = _job;
         PatternsBox.Text = string.Join(Environment.NewLine, _job.Exclusions.Patterns);
+        // The service of another computer lists only its folders; files are chosen only on this computer.
+        if (Channel.IsRemote) ExcludeFile.Visibility = AddFile.Visibility = Visibility.Collapsed;
         ShowChecks();
         RefreshTargets(_job.Targets.FirstOrDefault());
         UpdateHeader();
@@ -242,11 +244,47 @@ public partial class TaskWindow : Window
         SourcesList.Items.Refresh();
     }
 
+    private void AddFile_Click(object sender, RoutedEventArgs e)
+    {
+        var dialog = new OpenFileDialog { Multiselect = true };
+        if (dialog.ShowDialog(this) != true) return;
+        foreach (var file in dialog.FileNames)
+            if (!_job.Sources.Contains(file, StringComparer.OrdinalIgnoreCase)) _job.Sources.Add(file);
+        SourcesList.Items.Refresh();
+    }
+
     private void RemoveSource_Click(object sender, RoutedEventArgs e)
     {
         if (SourcesList.SelectedItem is not string folder) return;
         _job.Sources.Remove(folder);
         SourcesList.Items.Refresh();
+    }
+
+    private void ExcludeFolder_Click(object sender, RoutedEventArgs e)
+    {
+        var start = _job.Sources.Contains(SourcesList.SelectedItem as string ?? "") ? (string)SourcesList.SelectedItem : _job.Sources.FirstOrDefault();
+        if (RemoteFolderDialog.Pick(this, Channel, start) is { } folder) Exclude([folder], isFolder: true);
+    }
+
+    private void ExcludeFile_Click(object sender, RoutedEventArgs e)
+    {
+        var start = SourcesList.SelectedItem as string ?? _job.Sources.FirstOrDefault();
+        var dialog = new OpenFileDialog { Multiselect = true, DereferenceLinks = false };
+        if (System.IO.Directory.Exists(start)) dialog.InitialDirectory = start;
+        if (dialog.ShowDialog(this) == true) Exclude(dialog.FileNames, isFolder: false);
+    }
+
+    /// <summary>Adds the chosen ones to the rules, each on its own line; they are saved with the task.</summary>
+    private void Exclude(IEnumerable<string> paths, bool isFolder)
+    {
+        var lines = PatternsBox.Text.Split(['\r', '\n'], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries).ToList();
+        foreach (var path in paths)
+        {
+            if (Core.Scanning.ExclusionMatcher.RuleFor(path, isFolder, _job.Sources) is not { } rule) { ShowMessage(Loc.T("ErrExcludeOutside")); continue; }
+            if (!lines.Contains(rule, StringComparer.OrdinalIgnoreCase)) lines.Add(rule);
+        }
+        PatternsBox.Text = string.Join(Environment.NewLine, lines);
+        PatternsBox.ScrollToEnd();
     }
 
     // ---------- targets ----------

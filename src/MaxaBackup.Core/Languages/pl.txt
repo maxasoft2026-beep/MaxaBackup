@@ -7,12 +7,16 @@ Save¦Zapisz ustawienia
 TabFolders¦Foldery
 TabRestore¦Przywracanie
 TabHistory¦Historia
-Sources¦Foldery do kopii zapasowej
+Sources¦Foldery i pliki do kopii zapasowej
 AddFolder¦Dodaj folder…
+AddFile¦Dodaj plik…
 Remove¦Usuń
 Exclusions¦Wykluczenia
 UseDefaults¦Pomijaj pliki tymczasowe (pliki tymczasowe Office, Thumbs.db, Temp, node_modules, bin, obj …)
 Patterns¦Własne reguły, po jednej w wierszu (np. *.iso, Archiwum 2015/, Projekty/*/bin/)
+ExcludeFolder¦Wyklucz folder…
+ExcludeFile¦Wyklucz plik…
+ErrExcludeOutside¦Wybierz coś wewnątrz folderów tego zadania.
 MaxSize¦Pomijaj pliki większe niż (MB, puste = bez limitu)
 Targets¦Miejsca docelowe: gdzie i jak zadanie jest kopiowane. Jedno zadanie może mieć kilka miejsc docelowych z różnymi metodami.
 AddTarget¦Dodaj miejsce docelowe
@@ -275,7 +279,7 @@ SumTargets¦Miejsca docelowe
 SumChecks¦Sprawdzanie
 SumChecksValue¦starsze kopie co (dni): {0}, test przywracania co (dni): {1}
 SaveAndRun¦Zapisz i uruchom teraz
-ErrNoSources¦Dodaj co najmniej jeden folder.
+ErrNoSources¦Dodaj co najmniej jeden folder lub plik.
 ErrNoTargets¦Dodaj co najmniej jedno miejsce docelowe.
 EditTargetShort¦Zmień…
 RemoveTargetShort¦Usuń
@@ -307,6 +311,21 @@ StLargestFiles¦Największe pliki
 StLargestFolders¦Największe foldery
 StHistory¦Wcześniejsze uruchomienia tego miejsca docelowego
 StHistoryHint¦Nagły skok czasu lub rozmiaru może oznaczać problem – albo wirusa szyfrującego pliki.
+# duplicate files
+Duplicates¦Zduplikowane pliki
+DupTitle¦Zduplikowane pliki – {0}
+DupHint¦Pliki o tej samej zawartości według kopii z {0} ({1}). MaxaBackup tylko je pokazuje i niczego nie usuwa. Zanim usuniesz plik, sprawdź, czy nikt nie potrzebuje go w tym miejscu.
+DupSum¦Grupy: {0} · pliki: {1} · można zwolnić {2}
+DupFirst¦Pokazano tylko grupy zajmujące najwięcej miejsca: {0}.
+DupNone¦Nie znaleziono zduplikowanych plików.
+DupNoBackup¦Nie ma jeszcze kopii do porównania albo jej dysk nie jest podłączony. Najpierw uruchom zadanie.
+DupSmall¦Pokaż także pliki poniżej 1 MB
+DupGroup¦Pliki: {0} po {1} · można zwolnić {2}
+DupOpen¦Otwórz folder
+DupSave¦Zapisz dla Excela…
+DupSaved¦Zapisano: {0}
+DupGone¦Tego pliku już nie ma.
+DupFile¦Plik
 StColWhen¦Kiedy
 StColTime¦Czas
 StColSize¦Rozmiar
@@ -370,13 +389,13 @@ UpdateFailed¦Sprawdzenie nie powiodło się. Spróbuj później.
 H1_T¦Co robi MaxaBackup
 H1_B¦MaxaBackup przechowuje kopie Twoich folderów na innym dysku, dysku USB, w folderze sieciowym (NAS) lub w folderze Google Drive. Działa według harmonogramu, także gdy nikt nie jest zalogowany, ponieważ pracę wykonuje usługa Windows. Okno tylko pokazuje i ustawia; możesz je zamknąć.\nKażda nowa kopia jest odczytywana i porównywana z oryginałem.
 H2_T¦Pierwsze zadanie
-H2_B¦Naciśnij „Nowe zadanie” i przejdź pięć kroków: nazwa, foldery, dokąd trafią kopie, sprawdzanie i podsumowanie. „Zapisz i uruchom teraz” od razu wykonuje pierwszą kopię.\nAby później zmienić zadanie, naciśnij „Edytuj” lub kliknij je dwukrotnie. Usunięcie zadania nie usuwa jego kopii.
+H2_B¦Naciśnij „Nowe zadanie” i przejdź pięć kroków: nazwa, foldery, dokąd trafią kopie, sprawdzanie i podsumowanie. „Zapisz i uruchom teraz” od razu wykonuje pierwszą kopię.\nAby później zmienić zadanie, naciśnij „Edytuj” lub kliknij je dwukrotnie. Usunięcie zadania nie usuwa jego kopii. Przycisk „Dodaj plik…” pozwala wybrać pojedynczy plik zamiast całego folderu.
 H3_T¦Dokąd trafiają kopie
 H3_B¦Jedno zadanie może mieć kilka miejsc docelowych, na przykład drugi dysk i NAS.\nDysk tego komputera: chroni przed pomyłkami, ale nie wtedy, gdy zepsuje się ten sam dysk.\nDysk zewnętrzny: rozpoznawany po numerze seryjnym, więc jego litera może się zmieniać.\nFolder sieciowy (NAS): z własną nazwą użytkownika i bez litery dysku, dzięki czemu nie widzi go wirus szukający dysków. Nazwy zbyt długie dla NAS są tam skracane; przywracanie oddaje pełne nazwy.\nGoogle Drive: folder programu Google Drive na tym komputerze.\nPendrive: tylko jako dodatkowa kopia, nigdy jako jedyna; może się zepsuć bez ostrzeżenia.\nPo skopiowaniu na dysk zewnętrzny odłącz go i trzymaj w innym miejscu: wtedy nie dosięgnie go wirus ani pożar.
 H4_T¦Jak kopiuje
 H4_B¦Kopia plików: pliki takie, jakie są, można je otworzyć w Eksploratorze. Zmienione i usunięte pliki są przechowywane jako starsze wersje.\n7-Zip pełne: za każdym razem całe nowe archiwum.\n7-Zip przyrostowe: pełne archiwum, a potem tylko to, co zmieniło się od ostatniej kopii. Najmniejsze.\n7-Zip różnicowe: pełne archiwum, a potem wszystko, co zmieniło się od tego pełnego. Przywracanie wymaga tylko dwóch plików.\nWiększa kompresja zabiera więcej czasu i pamięci. Dla zdjęć, filmów i plików PDF wystarczy 1. Archiwum może mieć hasło; bez niego nikt, nawet my, go nie otworzy.\nPliki otwarte w innym programie są odczytywane z migawki, którą Windows tworzy na czas kopii. Działa to dla dysków wewnętrznych i zewnętrznych z NTFS lub ReFS; w innych miejscach pliki są czytane bezpośrednio. Opcja jest w ustawieniach miejsca docelowego.
 H5_T¦Harmonogram i wykluczenia
-H5_B¦Każde miejsce docelowe ma własny harmonogram: ręcznie, co N minut, codziennie, w wybrane dni lub po podłączeniu dysku zewnętrznego. Uruchomienie pominięte, bo komputer był wyłączony, rusza po jego włączeniu.\nZadania wykonywane są jedno po drugim. Pliki tymczasowe są pomijane; na karcie „Foldery” możesz dodać własne reguły i limit rozmiaru.
+H5_B¦Każde miejsce docelowe ma własny harmonogram: ręcznie, co N minut, codziennie, w wybrane dni lub po podłączeniu dysku zewnętrznego. Uruchomienie pominięte, bo komputer był wyłączony, rusza po jego włączeniu.\nZadania wykonywane są jedno po drugim. Pliki tymczasowe są pomijane; na karcie „Foldery” możesz dodać własne reguły i limit rozmiaru. Przyciski „Wyklucz folder…” i „Wyklucz plik…” pozwalają wybrać je myszą.
 H6_T¦Ekran startowy
 H6_B¦Każdy komputer jest pokazany ze swoimi zadaniami. „Uruchom” startuje zadanie od razu. „Wstrzymaj” zatrzymuje je na jakiś czas, a „Wznów” kontynuuje od tego samego miejsca; w tym czasie pozostałe zadania tego komputera czekają. Podczas pracy widać krok, procent i pozostały czas.\nWskaźniki na dole pokazują procesor i pamięć. Kliknij zadanie, aby zobaczyć, jak zapełniony jest dysk z jego kopiami i co poszło źle w ostatnich uruchomieniach; ten tekst można skopiować.\nPod nimi są dyski komputera. Nowy pojawia się sam. Dysk wewnętrzny lub miejsce sieciowe, którego brakuje, pozostaje na czerwono, dopóki nie wróci albo nie usuniesz go z listy przyciskiem ✕. Dyski zewnętrzne i pendrive’y są widoczne tylko wtedy, gdy są podłączone.
 H7_T¦Sprawdzanie
@@ -384,7 +403,7 @@ H7_B¦Kopia, której nie da się odczytać, jest gorsza niż żadna, bo na nią 
 H8_T¦Przywracanie plików
 H8_B¦Otwórz zadanie, kartę „Przywracanie”, wybierz miejsce docelowe i moment, a potem naciśnij „Przywróć do folderu…”. Pliki trafią do wybranego folderu, nigdy na miejsce oryginałów. Aby przywrócić tylko część, wpisz początek ścieżki.\nBez MaxaBackup: kopię plików otworzysz w Eksploratorze (folder „current”), a archiwum programem 7-Zip.
 H9_T¦Historia i statystyka
-H9_B¦Karta „Historia” zadania zawiera każde uruchomienie z komunikatami. „Statystyka” pokazuje czas każdego kroku, rozmiar i szybkość, użycie procesora i pamięci, wolne miejsce przed i po, największe pliki i foldery oraz wcześniejsze uruchomienia. Nagły skok rozmiaru lub czasu może oznaczać problem, nawet wirusa szyfrującego pliki.
+H9_B¦Karta „Historia” zadania zawiera każde uruchomienie z komunikatami. „Statystyka” pokazuje czas każdego kroku, rozmiar i szybkość, użycie procesora i pamięci, wolne miejsce przed i po, największe pliki i foldery oraz wcześniejsze uruchomienia. Nagły skok rozmiaru lub czasu może oznaczać problem, nawet wirusa szyfrującego pliki.\n„Zduplikowane pliki” obok nazwy wybranego zadania pokazuje pliki o tej samej zawartości według ostatniej kopii i ile miejsca zajmują. Tylko je pokazuje; nic nie jest usuwane.
 H10_T¦Zarządzanie innymi komputerami
 H10_B¦Z jednego okna możesz zarządzać MaxaBackup na innych komputerach, na przykład na serwerze.\n1. Na drugim komputerze: „Zdalne zarządzanie…” i „Pokaż kod parowania”.\n2. Tutaj: „Dodaj komputer…”, jego adres i kod.\nWtedy jego zadania pojawią się tutaj, a „Pulpit zdalny” pokaże jego ekran; na tamtym ekranie czerwony pasek informuje, kto jest połączony. Działa tylko w sieci lokalnej lub przez VPN i tylko między sparowanymi komputerami.
 H11_T¦Aktualizacje
@@ -525,7 +544,7 @@ Msg.NoDisk.do¦Podłącz dysk i uruchom kopię ponownie.
 Msg.NoServer.do¦Sprawdź, czy urządzenie sieciowe jest włączone i w sieci, oraz nazwę użytkownika i hasło miejsca docelowego.
 Msg.NoGoogle¦Nie ma folderu Google Drive: {p}
 Msg.NoGoogle.do¦Sprawdź, czy Google Drive na komputer działa i jest zalogowany.
-Msg.NoSource¦Nie ma folderu do skopiowania: {p}
+Msg.NoSource¦Nie znaleziono folderu lub pliku do kopii zapasowej: {p}
 Msg.NoSource.do¦Sprawdź, czy go nie przeniesiono, nie zmieniono mu nazwy lub czy nie brakuje jego dysku, i popraw zadanie.
 Msg.FolderUnread¦{f}: nie można odczytać folderu
 Msg.NothingToArchive¦Nie ma czego archiwizować: żadnego pliku w folderach nie da się odczytać.

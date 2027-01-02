@@ -7,12 +7,16 @@ Save¦Beállítások mentése
 TabFolders¦Mappák
 TabRestore¦Visszaállítás
 TabHistory¦Előzmények
-Sources¦Mentendő mappák
+Sources¦Mentendő mappák és fájlok
 AddFolder¦Mappa hozzáadása…
+AddFile¦Fájl hozzáadása…
 Remove¦Eltávolítás
 Exclusions¦Kizárások
 UseDefaults¦Ideiglenes fájlok kihagyása (Office ideiglenes fájljai, Thumbs.db, Temp, node_modules, bin, obj …)
 Patterns¦Saját szabályok, soronként egy (pl. *.iso, Archívum 2015/, Projektek/*/bin/)
+ExcludeFolder¦Mappa kizárása…
+ExcludeFile¦Fájl kizárása…
+ErrExcludeOutside¦Válasszon valamit a feladat mappáin belül.
 MaxSize¦Ennél nagyobb fájlok kihagyása (MB, üres = nincs korlát)
 Targets¦Célok: hová és hogyan másolódik ez a feladat. Egy feladatnak több célja is lehet, különböző módszerekkel.
 AddTarget¦Cél hozzáadása
@@ -275,7 +279,7 @@ SumTargets¦Célok
 SumChecks¦Ellenőrzések
 SumChecksValue¦régebbi másolatok {0} naponta, visszaállítási próba {1} naponta
 SaveAndRun¦Mentés és futtatás most
-ErrNoSources¦Adjon hozzá legalább egy mappát.
+ErrNoSources¦Adjon hozzá legalább egy mappát vagy fájlt.
 ErrNoTargets¦Adjon hozzá legalább egy célt.
 EditTargetShort¦Módosítás…
 RemoveTargetShort¦Eltávolítás
@@ -307,6 +311,21 @@ StLargestFiles¦Legnagyobb fájlok
 StLargestFolders¦Legnagyobb mappák
 StHistory¦A cél korábbi futtatásai
 StHistoryHint¦Az idő vagy a méret hirtelen megugrása hibát jelezhet – vagy fájlokat titkosító vírust.
+# duplicate files
+Duplicates¦Ismétlődő fájlok
+DupTitle¦Ismétlődő fájlok – {0}
+DupHint¦Azonos tartalmú fájlok a mentés szerint: {0} ({1}). A MaxaBackup csak megmutatja őket, és semmit sem töröl. Törlés előtt győződjön meg róla, hogy senkinek sincs szüksége a fájlra azon a helyen.
+DupSum¦Csoportok: {0} · fájlok: {1} · felszabadítható: {2}
+DupFirst¦Csak a legtöbb helyet foglaló csoportok láthatók: {0}.
+DupNone¦Nincsenek ismétlődő fájlok.
+DupNoBackup¦Még nincs mentés, amely alapján összehasonlíthatna, vagy a lemeze nincs csatlakoztatva. Először futtassa a feladatot.
+DupSmall¦Az 1 MB alatti fájlok is
+DupGroup¦Fájlok: {0}, egyenként {1} · felszabadítható: {2}
+DupOpen¦Mappa megnyitása
+DupSave¦Mentés Excelhez…
+DupSaved¦Mentve: {0}
+DupGone¦Ez a fájl már nincs meg.
+DupFile¦Fájl
 StColWhen¦Mikor
 StColTime¦Idő
 StColSize¦Méret
@@ -370,13 +389,13 @@ UpdateFailed¦A keresés nem sikerült. Próbálja meg később.
 H1_T¦Mit csinál a MaxaBackup
 H1_B¦A MaxaBackup másolatokat őriz a mappáiról egy másik lemezen, USB-lemezen, hálózati mappában (NAS) vagy a Google Drive mappájában. Ütemezés szerint dolgozik, akkor is, ha senki sincs bejelentkezve, mert a munkát egy Windows-szolgáltatás végzi. Az ablak csak megjeleníti és beállítja; bezárhatja.\nMinden új másolatot visszaolvas és összehasonlít az eredetivel.
 H2_T¦Az első feladat
-H2_B¦Nyomja meg az „Új feladat” gombot, és menjen végig az öt lépésen: név, mappák, a másolatok helye, ellenőrzések és összegzés. A „Mentés és futtatás most” azonnal elkészíti az első másolatot.\nHa később módosítaná a feladatot, nyomja meg a „Szerkesztés” gombot, vagy kattintson rá duplán. A feladat törlése nem törli a másolatait.
+H2_B¦Nyomja meg az „Új feladat” gombot, és menjen végig az öt lépésen: név, mappák, a másolatok helye, ellenőrzések és összegzés. A „Mentés és futtatás most” azonnal elkészíti az első másolatot.\nHa később módosítaná a feladatot, nyomja meg a „Szerkesztés” gombot, vagy kattintson rá duplán. A feladat törlése nem törli a másolatait. A „Fájl hozzáadása…” gombbal egész mappa helyett egyetlen fájlt is választhat.
 H3_T¦Hová kerülnek a másolatok
 H3_B¦Egy feladatnak több célja is lehet, például egy második lemez és egy NAS.\nEnnek a számítógépnek a lemeze: a tévedésektől véd, de nem akkor, ha ugyanaz a lemez hibásodik meg.\nKülső lemez: a sorozatszáma alapján ismeri fel, így a betűjele változhat.\nHálózati mappa (NAS): saját felhasználónévvel és meghajtóbetűjel nélkül, így a meghajtókat kereső vírus nem látja. A NAS számára túl hosszú neveket ott lerövidíti; a visszaállítás a teljes neveket adja vissza.\nGoogle Drive: a Google Drive program mappája ezen a számítógépen.\nPendrive: csak kiegészítő másolatnak, soha nem az egyetlennek; figyelmeztetés nélkül meghibásodhat.\nA külső lemezre másolás után válassza le a lemezt, és tartsa más helyen: így sem vírus, sem tűz nem éri el.
 H4_T¦Hogyan másol
 H4_B¦A fájlok másolata: a fájlok eredeti formájukban, a Fájlkezelőben megnyithatók. A módosított és törölt fájlok régebbi verzióként megmaradnak.\n7-Zip teljes: minden alkalommal egy teljesen új archívum.\n7-Zip növekményes: egy teljes archívum, majd csak az, ami az utolsó mentés óta változott. A legkisebb.\n7-Zip különbségi: egy teljes archívum, majd minden, ami azóta a teljes óta változott. A visszaállításhoz csak két fájl kell.\nA nagyobb tömörítés több időt és memóriát igényel. Fényképekhez, videókhoz és PDF-fájlokhoz elég az 1. Az archívumnak lehet jelszava; enélkül senki, mi sem tudjuk megnyitni.\nA más programban megnyitott fájlokat abból a pillanatképből olvassa, amelyet a Windows a mentés idejére készít. Ez NTFS vagy ReFS rendszerű belső és külső lemezeken működik; máshol közvetlenül olvassa a fájlokat. A jelölőnégyzet a cél beállításaiban van.
 H5_T¦Ütemezés és kizárások
-H5_B¦Minden célnak saját ütemezése van: kézzel, N percenként, minden nap, kiválasztott napokon vagy a külső lemez csatlakoztatásakor. A kikapcsolt számítógép miatt elmaradt futtatás a bekapcsolás után indul el.\nA feladatok egymás után futnak. Az ideiglenes fájlokat kihagyja; a „Mappák” lapon saját szabályokat és méretkorlátot adhat meg.
+H5_B¦Minden célnak saját ütemezése van: kézzel, N percenként, minden nap, kiválasztott napokon vagy a külső lemez csatlakoztatásakor. A kikapcsolt számítógép miatt elmaradt futtatás a bekapcsolás után indul el.\nA feladatok egymás után futnak. Az ideiglenes fájlokat kihagyja; a „Mappák” lapon saját szabályokat és méretkorlátot adhat meg. A „Mappa kizárása…” és a „Fájl kizárása…” gombbal egérrel is kiválaszthatja őket.
 H6_T¦A kezdőképernyő
 H6_B¦Minden számítógép a feladataival együtt látható. A „Futtatás” azonnal elindít egy feladatot. A „Szünet” egy időre megállítja, a „Folytatás” ugyanonnan viszi tovább; közben a számítógép többi feladata vár. Futás közben látja a lépést, a százalékot és a hátralévő időt.\nAz alsó mutatók a processzort és a memóriát jelzik. Kattintson egy feladatra, hogy lássa, mennyire van tele a másolatait tároló lemez, és mi nem sikerült az utolsó futtatásokban; ezt a szöveget ki is másolhatja.\nAlattuk a számítógép lemezei vannak. Az új magától megjelenik. Az eltűnt belső lemez vagy hálózati hely pirosan látható marad, amíg vissza nem tér, vagy amíg a ✕ gombbal nem törli a listából. A külső lemezek és pendrive-ok csak csatlakoztatva láthatók.
 H7_T¦Ellenőrzések
@@ -384,7 +403,7 @@ H7_B¦Az olvashatatlan másolat rosszabb, mint ha nem lenne, mert Ön számít r
 H8_T¦Fájlok visszaállítása
 H8_B¦Nyissa meg a feladat „Visszaállítás” lapját, válassza ki a célt és az időpontot, majd nyomja meg a „Visszaállítás mappába…” gombot. A fájlok a kiválasztott mappába kerülnek, soha nem az eredetiek helyére. Ha csak egy részt szeretne visszaállítani, írja be az útvonala elejét.\nMaxaBackup nélkül: a fájlok másolata a Fájlkezelőben nyitható meg („current” mappa), az archívum a 7-Zip programmal.
 H9_T¦Előzmények és statisztika
-H9_B¦A feladat „Előzmények” lapja minden futtatást felsorol az üzeneteivel. A „Statisztika” megmutatja az egyes lépések idejét, a méretet és a sebességet, a processzor- és memóriahasználatot, a szabad helyet előtte és utána, a legnagyobb fájlokat és mappákat, valamint a korábbi futtatásokat. A méret vagy az idő hirtelen megugrása hibát jelezhet, akár fájlokat titkosító vírust is.
+H9_B¦A feladat „Előzmények” lapja minden futtatást felsorol az üzeneteivel. A „Statisztika” megmutatja az egyes lépések idejét, a méretet és a sebességet, a processzor- és memóriahasználatot, a szabad helyet előtte és utána, a legnagyobb fájlokat és mappákat, valamint a korábbi futtatásokat. A méret vagy az idő hirtelen megugrása hibát jelezhet, akár fájlokat titkosító vírust is.\nAz „Ismétlődő fájlok” a kiválasztott feladat neve mellett az utolsó mentés alapján mutatja az azonos tartalmú fájlokat és a helyigényüket. Csak megmutatja őket; semmi sem törlődik.
 H10_T¦Más számítógépek kezelése
 H10_B¦Egyetlen ablakból más számítógépek MaxaBackup programját is kezelheti, például egy kiszolgálóét.\n1. A másik számítógépen: „Távoli kezelés…” és „Párosítási kód megjelenítése”.\n2. Itt: „Számítógép hozzáadása…”, a címe és a kód.\nEzután a feladatai itt is megjelennek, a „Távoli asztal” pedig megmutatja a képernyőjét; azon egy piros sáv jelzi, ki kapcsolódik. Csak a helyi hálózaton vagy VPN-en keresztül, és csak párosított számítógépek között működik.
 H11_T¦Frissítések
@@ -525,7 +544,7 @@ Msg.NoDisk.do¦Csatlakoztassa a lemezt, és indítsa újra a mentést.
 Msg.NoServer.do¦Ellenőrizze, hogy a hálózati eszköz be van-e kapcsolva és a hálózaton van-e, valamint a cél felhasználónevét és jelszavát.
 Msg.NoGoogle¦A Google Drive mappája nincs meg: {p}
 Msg.NoGoogle.do¦Ellenőrizze, hogy az asztali Google Drive fut-e, és be van-e jelentkezve.
-Msg.NoSource¦A mentendő mappa nincs meg: {p}
+Msg.NoSource¦A mentendő mappa vagy fájl nem található: {p}
 Msg.NoSource.do¦Ellenőrizze, nem helyezték-e át vagy nevezték-e át, illetve nem hiányzik-e a lemeze, és javítsa a feladatot.
 Msg.FolderUnread¦{f}: a mappa nem olvasható
 Msg.NothingToArchive¦Nincs mit archiválni: a mappák egyetlen fájlja sem olvasható.
